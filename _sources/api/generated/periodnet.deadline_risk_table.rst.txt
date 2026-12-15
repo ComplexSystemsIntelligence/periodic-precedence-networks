@@ -1,0 +1,12 @@
+﻿periodnet.deadline\_risk\_table
+===============================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: deadline_risk_table
+
+.. include:: periodnet.deadline_risk_table.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

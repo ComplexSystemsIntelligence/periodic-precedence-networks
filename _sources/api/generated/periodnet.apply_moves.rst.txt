@@ -1,0 +1,12 @@
+﻿periodnet.apply\_moves
+======================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: apply_moves
+
+.. include:: periodnet.apply_moves.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

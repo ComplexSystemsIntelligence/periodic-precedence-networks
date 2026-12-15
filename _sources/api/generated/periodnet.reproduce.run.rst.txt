@@ -1,0 +1,12 @@
+﻿periodnet.reproduce.run
+=======================
+
+.. currentmodule:: periodnet.reproduce
+
+.. autofunction:: run
+
+.. include:: periodnet.reproduce.run.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

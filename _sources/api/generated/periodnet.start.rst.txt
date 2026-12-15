@@ -1,0 +1,12 @@
+﻿periodnet.start
+===============
+
+.. currentmodule:: periodnet
+
+.. autofunction:: start
+
+.. include:: periodnet.start.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

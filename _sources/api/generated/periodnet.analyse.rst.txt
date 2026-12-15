@@ -1,0 +1,12 @@
+﻿periodnet.analyse
+=================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: analyse
+
+.. include:: periodnet.analyse.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

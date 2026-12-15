@@ -1,0 +1,12 @@
+﻿periodnet.experiments.per\_base\_correlations
+=============================================
+
+.. currentmodule:: periodnet.experiments
+
+.. autofunction:: per_base_correlations
+
+.. include:: periodnet.experiments.per_base_correlations.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

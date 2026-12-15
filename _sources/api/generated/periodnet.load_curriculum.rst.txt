@@ -1,0 +1,12 @@
+﻿periodnet.load\_curriculum
+==========================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: load_curriculum
+
+.. include:: periodnet.load_curriculum.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

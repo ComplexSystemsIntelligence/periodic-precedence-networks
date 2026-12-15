@@ -1,0 +1,12 @@
+﻿periodnet.experiments.competing\_risks
+======================================
+
+.. currentmodule:: periodnet.experiments
+
+.. autofunction:: competing_risks
+
+.. include:: periodnet.experiments.competing_risks.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

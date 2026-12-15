@@ -1,0 +1,12 @@
+﻿periodnet.experiments.held\_out\_prediction
+===========================================
+
+.. currentmodule:: periodnet.experiments
+
+.. autofunction:: held_out_prediction
+
+.. include:: periodnet.experiments.held_out_prediction.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

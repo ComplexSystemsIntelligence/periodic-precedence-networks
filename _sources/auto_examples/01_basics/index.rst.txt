@@ -1,0 +1,87 @@
+
+
+.. _sphx_glr_auto_examples_01_basics:
+
+Float of a curriculum
+---------------------
+
+Safety times, floats, critical courses and cut sets read directly from a recommended
+semester plan.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The method does not depend on courses. Any set of interdependent tasks that can be completed only in recurring windows, may fail and be repeated, and must meet a deadline fits the same model. This stylised release pipeline has weekly windows: code review every week, test-lab slots every second week and a change board that meets every fourth week. The pipeline is planned to finish in week 8.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_00_periodic_network_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_00_periodic_network`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A periodic precedence network from scratch</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The float of a course is the number of semesters its completion can slip without delaying graduation. Because a failed compulsory course can only be retaken when it is offered again (once a year), a course whose float is smaller than its offering period is critical: a single failure delays the degree. This example computes these quantities for the computer science engineering curriculum of the University of Pannonia (2023 curriculum, 2026 edition).">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_01_float_of_a_curriculum_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_01_float_of_a_curriculum`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Float and critical courses of a curriculum</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A curriculum is a table with one row per course: identifier, recommended semester, credits, assessment type (``K``/``V`` examination, otherwise continuous assessment) and the prerequisites separated by semicolons. This example builds a small seven-semester plan, finds its critical courses and shows how moving one course changes them.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_02_your_own_curriculum_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_02_your_own_curriculum`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Analysing your own curriculum</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/01_basics/plot_00_periodic_network
+   /auto_examples/01_basics/plot_01_float_of_a_curriculum
+   /auto_examples/01_basics/plot_02_your_own_curriculum
+

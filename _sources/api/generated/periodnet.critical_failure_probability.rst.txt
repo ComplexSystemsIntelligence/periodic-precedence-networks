@@ -1,0 +1,12 @@
+﻿periodnet.critical\_failure\_probability
+========================================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: critical_failure_probability
+
+.. include:: periodnet.critical_failure_probability.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

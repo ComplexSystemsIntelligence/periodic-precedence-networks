@@ -1,0 +1,12 @@
+﻿periodnet.experiments.edit\_statistics
+======================================
+
+.. currentmodule:: periodnet.experiments
+
+.. autofunction:: edit_statistics
+
+.. include:: periodnet.experiments.edit_statistics.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

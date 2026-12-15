@@ -1,0 +1,12 @@
+﻿periodnet.dag\_width
+====================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: dag_width
+
+.. include:: periodnet.dag_width.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

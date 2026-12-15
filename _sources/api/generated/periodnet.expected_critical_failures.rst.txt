@@ -1,0 +1,12 @@
+﻿periodnet.expected\_critical\_failures
+======================================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: expected_critical_failures
+
+.. include:: periodnet.expected_critical_failures.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

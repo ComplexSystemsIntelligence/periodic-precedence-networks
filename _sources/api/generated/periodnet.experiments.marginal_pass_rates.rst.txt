@@ -1,0 +1,12 @@
+﻿periodnet.experiments.marginal\_pass\_rates
+===========================================
+
+.. currentmodule:: periodnet.experiments
+
+.. autofunction:: marginal_pass_rates
+
+.. include:: periodnet.experiments.marginal_pass_rates.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

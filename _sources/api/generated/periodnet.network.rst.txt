@@ -1,0 +1,12 @@
+﻿periodnet.network
+=================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: network
+
+.. include:: periodnet.network.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

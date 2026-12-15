@@ -1,0 +1,12 @@
+﻿periodnet.write\_curriculum
+===========================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: write_curriculum
+
+.. include:: periodnet.write_curriculum.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

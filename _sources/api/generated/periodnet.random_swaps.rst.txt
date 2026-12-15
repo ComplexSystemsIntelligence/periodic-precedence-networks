@@ -1,0 +1,12 @@
+﻿periodnet.random\_swaps
+=======================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: random_swaps
+
+.. include:: periodnet.random_swaps.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

@@ -1,0 +1,12 @@
+﻿periodnet.birnbaum
+==================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: birnbaum
+
+.. include:: periodnet.birnbaum.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

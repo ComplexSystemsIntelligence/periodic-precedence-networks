@@ -1,0 +1,12 @@
+﻿periodnet.simplified\_deadline\_risk
+====================================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: simplified_deadline_risk
+
+.. include:: periodnet.simplified_deadline_risk.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

@@ -1,0 +1,12 @@
+﻿periodnet.tolerated\_failures
+=============================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: tolerated_failures
+
+.. include:: periodnet.tolerated_failures.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

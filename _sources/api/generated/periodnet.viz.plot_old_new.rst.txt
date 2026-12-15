@@ -1,0 +1,12 @@
+﻿periodnet.viz.plot\_old\_new
+============================
+
+.. currentmodule:: periodnet.viz
+
+.. autofunction:: plot_old_new
+
+.. include:: periodnet.viz.plot_old_new.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

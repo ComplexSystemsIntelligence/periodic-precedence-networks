@@ -1,0 +1,12 @@
+﻿periodnet.safety\_times
+=======================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: safety_times
+
+.. include:: periodnet.safety_times.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

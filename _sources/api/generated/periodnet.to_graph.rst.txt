@@ -1,0 +1,12 @@
+﻿periodnet.to\_graph
+===================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: to_graph
+
+.. include:: periodnet.to_graph.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

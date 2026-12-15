@@ -1,0 +1,50 @@
+
+
+.. _sphx_glr_auto_examples_03_design:
+
+Curriculum design
+-----------------
+
+Searching the schedule for slack: moves and swaps under credit bounds.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Admissible changes keep every prerequisite and every semester within 30 +/- 3 credits. The paper&#x27;s greedy search (20,000 students per candidate) accepted three swaps for the computer science engineering curriculum. Here we apply them and compare the zero-float courses and the simulated outcomes; pn.greedy_reschedule runs the search itself.">
+
+.. only:: html
+
+  .. image:: /auto_examples/03_design/images/thumb/sphx_glr_plot_01_rescheduling_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/03_design/plot_01_rescheduling`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Re-scheduling for float</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/03_design/plot_01_rescheduling
+

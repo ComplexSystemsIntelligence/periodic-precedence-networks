@@ -1,0 +1,288 @@
+:orphan:
+
+Example gallery
+===============
+
+Runnable examples of periodnet, from the float of a single curriculum to the analysis of
+a faculty-wide curriculum revision. Each example downloads as a Python script or a
+Jupyter notebook.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Float of a curriculum
+---------------------
+
+Safety times, floats, critical courses and cut sets read directly from a recommended
+semester plan.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The method does not depend on courses. Any set of interdependent tasks that can be completed only in recurring windows, may fail and be repeated, and must meet a deadline fits the same model. This stylised release pipeline has weekly windows: code review every week, test-lab slots every second week and a change board that meets every fourth week. The pipeline is planned to finish in week 8.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_00_periodic_network_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_00_periodic_network`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A periodic precedence network from scratch</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The float of a course is the number of semesters its completion can slip without delaying graduation. Because a failed compulsory course can only be retaken when it is offered again (once a year), a course whose float is smaller than its offering period is critical: a single failure delays the degree. This example computes these quantities for the computer science engineering curriculum of the University of Pannonia (2023 curriculum, 2026 edition).">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_01_float_of_a_curriculum_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_01_float_of_a_curriculum`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Float and critical courses of a curriculum</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A curriculum is a table with one row per course: identifier, recommended semester, credits, assessment type (``K``/``V`` examination, otherwise continuous assessment) and the prerequisites separated by semicolons. This example builds a small seven-semester plan, finds its critical courses and shows how moving one course changes them.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_02_your_own_curriculum_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_02_your_own_curriculum`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Analysing your own curriculum</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Student flow under study regulations
+------------------------------------
+
+Monte Carlo cohorts that pass and fail courses, retake them when offered and are
+dismissed by the rules of the regulations.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Students enrol in every course that is offered, whose recommended semester has come and whose prerequisites are passed. Each enrolment succeeds with a probability that depends on the assessment type and on the student&#x27;s latent ability. The rules of the University of Pannonia apply: three failed enrolments of a course, the first-semester courses not passed by the end of semester 3, fewer than 75 credits by the end of semester 5, or twice the nominal length end the studentship.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_simulation/images/thumb/sphx_glr_plot_01_student_flow_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_simulation/plot_01_student_flow`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Simulating a cohort</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The Birnbaum importance of a course is the difference in an outcome between students who pass and students who fail its first enrolment (common random numbers). Two kinds of critical courses appear: zero-float courses delay graduation, first-semester gateway courses drive attrition.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_simulation/images/thumb/sphx_glr_plot_02_course_importance_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_simulation/plot_02_course_importance`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Which courses matter</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Curriculum design
+-----------------
+
+Searching the schedule for slack: moves and swaps under credit bounds.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Admissible changes keep every prerequisite and every semester within 30 +/- 3 credits. The paper&#x27;s greedy search (20,000 students per candidate) accepted three swaps for the computer science engineering curriculum. Here we apply them and compare the zero-float courses and the simulated outcomes; pn.greedy_reschedule runs the search itself.">
+
+.. only:: html
+
+  .. image:: /auto_examples/03_design/images/thumb/sphx_glr_plot_01_rescheduling_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/03_design/plot_01_rescheduling`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Re-scheduling for float</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Application: the 2023 curriculum revision
+-----------------------------------------
+
+The eleven public curricula of the Faculty of Information Technology, University of
+Pannonia, analysed as in the paper.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Simulated attrition and graduation within N+2 semesters for the 2017 and 2023 curricula of five programmes, under identical pass probabilities. The paper uses 50,000 students per curriculum; this example uses 10,000.">
+
+.. only:: html
+
+  .. image:: /auto_examples/04_mik/images/thumb/sphx_glr_plot_01_curriculum_revision_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/04_mik/plot_01_curriculum_revision`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Before and after the 2023 revision</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The paper edits each base curriculum 60 times in three experiments: the schedule only, the prerequisites only, or both. Every indicator is correlated with the simulated outcomes within base plans, with 95% cluster-bootstrap intervals over base plans. The full experiments (3 x 610 plans, 10,000 students each) run with periodnet reproduce; here we read the stored results.">
+
+.. only:: html
+
+  .. image:: /auto_examples/04_mik/images/thumb/sphx_glr_plot_02_indicator_validity_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/04_mik/plot_02_indicator_validity`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">What the indicators reveal</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /auto_examples/01_basics/index.rst
+   /auto_examples/02_simulation/index.rst
+   /auto_examples/03_design/index.rst
+   /auto_examples/04_mik/index.rst
+
+
+.. only:: html
+
+  .. container:: sphx-glr-footer sphx-glr-footer-gallery
+
+    .. container:: sphx-glr-download sphx-glr-download-python
+
+      :download:`Download all examples in Python source code: auto_examples_python.zip </auto_examples/auto_examples_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: auto_examples_jupyter.zip </auto_examples/auto_examples_jupyter.zip>`
+
+
+.. only:: html
+
+ .. rst-class:: sphx-glr-signature
+
+    `Gallery generated by Sphinx-Gallery <https://sphinx-gallery.github.io>`_

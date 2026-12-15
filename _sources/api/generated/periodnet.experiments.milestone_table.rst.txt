@@ -1,0 +1,12 @@
+﻿periodnet.experiments.milestone\_table
+======================================
+
+.. currentmodule:: periodnet.experiments
+
+.. autofunction:: milestone_table
+
+.. include:: periodnet.experiments.milestone_table.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

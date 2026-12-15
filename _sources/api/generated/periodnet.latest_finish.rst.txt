@@ -1,0 +1,12 @@
+﻿periodnet.latest\_finish
+========================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: latest_finish
+
+.. include:: periodnet.latest_finish.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

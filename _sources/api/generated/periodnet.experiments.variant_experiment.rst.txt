@@ -1,0 +1,12 @@
+﻿periodnet.experiments.variant\_experiment
+=========================================
+
+.. currentmodule:: periodnet.experiments
+
+.. autofunction:: variant_experiment
+
+.. include:: periodnet.experiments.variant_experiment.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

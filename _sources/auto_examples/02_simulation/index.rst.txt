@@ -1,0 +1,69 @@
+
+
+.. _sphx_glr_auto_examples_02_simulation:
+
+Student flow under study regulations
+------------------------------------
+
+Monte Carlo cohorts that pass and fail courses, retake them when offered and are
+dismissed by the rules of the regulations.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Students enrol in every course that is offered, whose recommended semester has come and whose prerequisites are passed. Each enrolment succeeds with a probability that depends on the assessment type and on the student&#x27;s latent ability. The rules of the University of Pannonia apply: three failed enrolments of a course, the first-semester courses not passed by the end of semester 3, fewer than 75 credits by the end of semester 5, or twice the nominal length end the studentship.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_simulation/images/thumb/sphx_glr_plot_01_student_flow_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_simulation/plot_01_student_flow`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Simulating a cohort</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The Birnbaum importance of a course is the difference in an outcome between students who pass and students who fail its first enrolment (common random numbers). Two kinds of critical courses appear: zero-float courses delay graduation, first-semester gateway courses drive attrition.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_simulation/images/thumb/sphx_glr_plot_02_course_importance_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_simulation/plot_02_course_importance`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Which courses matter</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/02_simulation/plot_01_student_flow
+   /auto_examples/02_simulation/plot_02_course_importance
+

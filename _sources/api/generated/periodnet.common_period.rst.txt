@@ -1,0 +1,12 @@
+﻿periodnet.common\_period
+========================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: common_period
+
+.. include:: periodnet.common_period.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

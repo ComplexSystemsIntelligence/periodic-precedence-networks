@@ -1,0 +1,12 @@
+﻿periodnet.cut\_sets
+===================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: cut_sets
+
+.. include:: periodnet.cut_sets.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

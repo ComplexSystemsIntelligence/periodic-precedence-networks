@@ -1,0 +1,12 @@
+﻿periodnet.viz.plot\_validity
+============================
+
+.. currentmodule:: periodnet.viz
+
+.. autofunction:: plot_validity
+
+.. include:: periodnet.viz.plot_validity.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

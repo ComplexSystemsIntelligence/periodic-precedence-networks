@@ -1,0 +1,12 @@
+﻿periodnet.minimal\_failure\_vectors
+===================================
+
+.. currentmodule:: periodnet
+
+.. autofunction:: minimal_failure_vectors
+
+.. include:: periodnet.minimal_failure_vectors.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

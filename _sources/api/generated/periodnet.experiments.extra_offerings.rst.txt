@@ -1,0 +1,12 @@
+﻿periodnet.experiments.extra\_offerings
+======================================
+
+.. currentmodule:: periodnet.experiments
+
+.. autofunction:: extra_offerings
+
+.. include:: periodnet.experiments.extra_offerings.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

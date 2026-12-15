@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>periodnet.reproduce &#8212; periodnet</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=1accd86b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../_static/documentation_options.js?v=8d563738"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/periodnet/reproduce';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../../_static/new-tab.js?v=4c3773f5"></script>
+    <script async="async" data-goatcounter="https://complexsystemsintelligence.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="icon" href="../../_static/favicon.png"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0.0" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="../../_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">periodnet</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../concepts.html">
+    Concepts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../results.html">
+    Results of the paper
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../data.html">
+    Data
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../api/index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../citing.html">
+    Citing
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../changelog.html">
+    Changelog
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../concepts.html">
+    Concepts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../results.html">
+    Results of the paper
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../data.html">
+    Data
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api/index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../citing.html">
+    Citing
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../changelog.html">
+    Changelog
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">Module code</a></li>
+    
+    
+    <li class="breadcrumb-item"><a href="../periodnet.html" class="nav-link">periodnet</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">periodnet.reproduce</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for periodnet.reproduce</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Recompute every table and figure of the paper from the bundled curricula.</span>
+
+<span class="sd">``periodnet reproduce`` (or :func:`run`) writes CSV tables, PNG/PDF figures and the</span>
+<span class="sd">LaTeX rows of Tables 1, 2 and 6 to an output directory. The full run takes about</span>
+<span class="sd">6-10 minutes on a laptop; ``quick=True`` divides all simulation sizes by ten.</span>
+<span class="sd">"""</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy</span><span class="w"> </span><span class="kn">import</span> <span class="n">stats</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">.datasets</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_all</span><span class="p">,</span> <span class="n">LABELS</span><span class="p">,</span> <span class="n">PAIRS</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.structure</span><span class="w"> </span><span class="kn">import</span> <span class="n">to_graph</span><span class="p">,</span> <span class="n">delay_blocking</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.schedule</span><span class="w"> </span><span class="kn">import</span> <span class="n">completion_time</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">metrics</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.simulate</span><span class="w"> </span><span class="kn">import</span> <span class="n">Simulator</span><span class="p">,</span> <span class="n">params</span><span class="p">,</span> <span class="n">credit_scaled</span><span class="p">,</span> <span class="n">make_sim</span><span class="p">,</span> <span class="n">calibrate</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.design</span><span class="w"> </span><span class="kn">import</span> <span class="n">apply_moves</span><span class="p">,</span> <span class="n">greedy_reschedule</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.importance</span><span class="w"> </span><span class="kn">import</span> <span class="n">birnbaum</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">viz</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">experiments</span> <span class="k">as</span> <span class="n">E</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"run"</span><span class="p">,</span> <span class="s2">"SCENARIOS"</span><span class="p">,</span> <span class="s2">"within_programme_validity"</span><span class="p">]</span>
+
+<span class="c1">#: sensitivity scenarios of Table 6 (reference first)</span>
+<span class="n">SCENARIOS</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"base"</span><span class="p">,</span> <span class="s2">"credit_scaled"</span><span class="p">,</span> <span class="s2">"first_sem_every"</span><span class="p">,</span> <span class="s2">"every_semester"</span><span class="p">,</span> <span class="s2">"sd0.5"</span><span class="p">,</span> <span class="s2">"sd1.5"</span><span class="p">,</span>
+             <span class="s2">"h0.0"</span><span class="p">,</span> <span class="s2">"h0.2"</span><span class="p">,</span> <span class="s2">"cap33"</span><span class="p">,</span> <span class="s2">"cap99"</span><span class="p">]</span>
+<span class="n">ORDER</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"MI-2017"</span><span class="p">,</span> <span class="s2">"MI-2023a"</span><span class="p">,</span> <span class="s2">"MI-2023"</span><span class="p">,</span> <span class="s2">"PI-2017"</span><span class="p">,</span> <span class="s2">"PI-2023"</span><span class="p">,</span> <span class="s2">"GI-2017"</span><span class="p">,</span> <span class="s2">"GI-2023"</span><span class="p">,</span>
+         <span class="s2">"EE-2017"</span><span class="p">,</span> <span class="s2">"EE-2023"</span><span class="p">,</span> <span class="s2">"BP-2017"</span><span class="p">,</span> <span class="s2">"BP-2023"</span><span class="p">]</span>
+<span class="n">OUTCOMES</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"on_time"</span><span class="p">,</span> <span class="s2">"within_N2"</span><span class="p">,</span> <span class="s2">"mean_time"</span><span class="p">,</span> <span class="s2">"attrition"</span><span class="p">]</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_boot_rho</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">B</span><span class="o">=</span><span class="mi">1000</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+    <span class="n">r</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">y</span><span class="p">)</span>
+    <span class="n">bs</span> <span class="o">=</span> <span class="p">[</span><span class="n">stats</span><span class="o">.</span><span class="n">spearmanr</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">y</span><span class="p">[</span><span class="n">i</span><span class="p">])[</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">integers</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">B</span><span class="p">))]</span>
+    <span class="k">return</span> <span class="n">stats</span><span class="o">.</span><span class="n">spearmanr</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)[</span><span class="mi">0</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">percentile</span><span class="p">(</span><span class="n">bs</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">percentile</span><span class="p">(</span><span class="n">bs</span><span class="p">,</span> <span class="mf">97.5</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">within_programme_validity</span><span class="p">(</span><span class="n">dfV</span><span class="p">,</span> <span class="n">indicators</span><span class="p">,</span> <span class="n">outcomes</span><span class="o">=</span><span class="n">OUTCOMES</span><span class="p">,</span> <span class="n">B</span><span class="o">=</span><span class="mi">1000</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Spearman correlations between indicators and outcomes after subtracting the</span>
+<span class="sd">    programme means, with percentile bootstrap intervals."""</span>
+    <span class="n">cols</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">indicators</span><span class="p">)</span> <span class="o">+</span> <span class="nb">list</span><span class="p">(</span><span class="n">outcomes</span><span class="p">)</span>
+    <span class="n">W</span> <span class="o">=</span> <span class="n">dfV</span><span class="p">[</span><span class="n">cols</span><span class="p">]</span> <span class="o">-</span> <span class="n">dfV</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"base"</span><span class="p">)[</span><span class="n">cols</span><span class="p">]</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="s2">"mean"</span><span class="p">)</span>
+    <span class="n">res</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">mt</span> <span class="ow">in</span> <span class="n">indicators</span><span class="p">:</span>
+        <span class="n">d</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">metric</span><span class="o">=</span><span class="n">mt</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">outcomes</span><span class="p">:</span>
+            <span class="n">d</span><span class="p">[</span><span class="n">o</span><span class="p">],</span> <span class="n">d</span><span class="p">[</span><span class="n">o</span> <span class="o">+</span> <span class="s2">"_lo"</span><span class="p">],</span> <span class="n">d</span><span class="p">[</span><span class="n">o</span> <span class="o">+</span> <span class="s2">"_hi"</span><span class="p">]</span> <span class="o">=</span> <span class="n">_boot_rho</span><span class="p">(</span><span class="n">W</span><span class="p">[</span><span class="n">mt</span><span class="p">],</span> <span class="n">W</span><span class="p">[</span><span class="n">o</span><span class="p">],</span> <span class="n">B</span><span class="o">=</span><span class="n">B</span><span class="p">)</span>
+        <span class="n">res</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">d</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">res</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"metric"</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">run_scenario</span><span class="p">(</span><span class="n">G</span><span class="p">,</span> <span class="n">N</span><span class="p">,</span> <span class="n">P</span><span class="p">,</span> <span class="n">scn</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">7</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Simulate one curriculum under one scenario of Table 6."""</span>
+    <span class="n">kw</span><span class="p">,</span> <span class="n">fe</span> <span class="o">=</span> <span class="p">{},</span> <span class="kc">False</span>
+    <span class="k">if</span> <span class="n">scn</span> <span class="o">==</span> <span class="s2">"credit_scaled"</span><span class="p">:</span>
+        <span class="n">kw</span><span class="p">[</span><span class="s2">"p_override"</span><span class="p">]</span> <span class="o">=</span> <span class="n">credit_scaled</span><span class="p">(</span><span class="n">G</span><span class="p">,</span> <span class="n">P</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">scn</span> <span class="o">==</span> <span class="s2">"every_semester"</span><span class="p">:</span>
+        <span class="n">kw</span><span class="p">[</span><span class="s2">"yearly"</span><span class="p">]</span> <span class="o">=</span> <span class="kc">False</span>
+    <span class="k">if</span> <span class="n">scn</span> <span class="o">==</span> <span class="s2">"first_sem_every"</span><span class="p">:</span>
+        <span class="n">fe</span> <span class="o">=</span> <span class="kc">True</span>
+    <span class="k">if</span> <span class="n">scn</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"sd"</span><span class="p">):</span>
+        <span class="n">kw</span><span class="p">[</span><span class="s2">"ability_sd"</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">scn</span><span class="p">[</span><span class="mi">2</span><span class="p">:])</span>
+    <span class="k">if</span> <span class="n">scn</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"h"</span><span class="p">):</span>
+        <span class="n">kw</span><span class="p">[</span><span class="s2">"exit_hazard"</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">scn</span><span class="p">[</span><span class="mi">1</span><span class="p">:])</span>
+    <span class="k">if</span> <span class="n">scn</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"cap"</span><span class="p">):</span>
+        <span class="n">kw</span><span class="p">[</span><span class="s2">"credit_cap"</span><span class="p">]</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">scn</span><span class="p">[</span><span class="mi">3</span><span class="p">:])</span>
+    <span class="n">sim</span> <span class="o">=</span> <span class="n">make_sim</span><span class="p">(</span><span class="n">G</span><span class="p">,</span> <span class="n">N</span><span class="p">,</span> <span class="n">P</span><span class="p">,</span> <span class="n">first_every</span><span class="o">=</span><span class="n">fe</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">sim</span><span class="o">.</span><span class="n">summary</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">seed</span><span class="p">))</span>
+
+
+<div class="viewcode-block" id="run">
+<a class="viewcode-back" href="../../api/generated/periodnet.reproduce.run.html#periodnet.reproduce.run">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="n">out</span><span class="o">=</span><span class="s2">"results"</span><span class="p">,</span> <span class="n">quick</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">verbose</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Run the complete analysis of the paper and write all outputs to ``out``."""</span>
+    <span class="n">q</span> <span class="o">=</span> <span class="mi">10</span> <span class="k">if</span> <span class="n">quick</span> <span class="k">else</span> <span class="mi">1</span>
+    <span class="n">tab</span><span class="p">,</span> <span class="n">figd</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">out</span><span class="p">,</span> <span class="s2">"tables"</span><span class="p">),</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">out</span><span class="p">,</span> <span class="s2">"figures"</span><span class="p">)</span>
+    <span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="n">figd</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">viz</span><span class="o">.</span><span class="n">set_style</span><span class="p">()</span>
+    <span class="n">t0</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">log</span><span class="p">(</span><span class="o">*</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">verbose</span><span class="p">:</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"[</span><span class="si">{</span><span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">t0</span><span class="si">:</span><span class="s2">5.0f</span><span class="si">}</span><span class="s2">s]"</span><span class="p">,</span> <span class="o">*</span><span class="n">x</span><span class="p">,</span> <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="n">DATA</span> <span class="o">=</span> <span class="n">load_all</span><span class="p">()</span>
+    <span class="n">GR</span> <span class="o">=</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">to_graph</span><span class="p">(</span><span class="n">v</span><span class="p">[</span><span class="s2">"rows"</span><span class="p">])</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">DATA</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+
+    <span class="c1"># Proposition 1: deterministic propagation equals the simulator for single failures</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">DATA</span><span class="p">:</span>
+        <span class="n">G</span><span class="p">,</span> <span class="n">N</span> <span class="o">=</span> <span class="n">GR</span><span class="p">[</span><span class="n">k</span><span class="p">],</span> <span class="n">DATA</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="s2">"N"</span><span class="p">]</span>
+        <span class="n">sim</span> <span class="o">=</span> <span class="n">Simulator</span><span class="p">(</span><span class="n">G</span><span class="p">,</span> <span class="n">N</span><span class="p">,</span> <span class="n">p_exam</span><span class="o">=</span><span class="mf">0.999999</span><span class="p">,</span> <span class="n">p_cont</span><span class="o">=</span><span class="mf">0.999999</span><span class="p">,</span> <span class="n">p_elec</span><span class="o">=</span><span class="mf">0.999999</span><span class="p">,</span> <span class="n">exit_hazard</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">credit_cap</span><span class="o">=</span><span class="mi">99</span><span class="p">,</span> <span class="n">max_factor</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">G</span><span class="p">:</span>
+            <span class="n">g</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">unique</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">force</span><span class="o">=</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="kc">False</span><span class="p">))[</span><span class="s2">"grad_t"</span><span class="p">])</span>
+            <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">g</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">g</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">==</span> <span class="n">completion_time</span><span class="p">(</span><span class="n">G</span><span class="p">,</span> <span class="p">{</span><span class="n">v</span><span class="p">:</span> <span class="mi">1</span><span class="p">}),</span> <span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">v</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"single-failure propagation agrees with the simulator for all curricula"</span><span class="p">)</span>
+
+    <span class="c1"># calibration: 2017 CSE curriculum -&gt; 50 % attrition</span>
+    <span class="n">delta</span> <span class="o">=</span> <span class="n">calibrate</span><span class="p">(</span><span class="n">GR</span><span class="p">[</span><span class="s2">"MI-2017"</span><span class="p">],</span> <span class="n">DATA</span><span class="p">[</span><span class="s2">"MI-2017"</span><span class="p">][</span><span class="s2">"N"</span><span class="p">],</span> <span class="n">target</span><span class="o">=</span><span class="mf">0.50</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">20000</span> <span class="o">//</span> <span class="n">q</span><span class="p">)</span>
+    <span class="n">P0</span> <span class="o">=</span> <span class="n">params</span><span class="p">(</span><span class="n">delta</span><span class="p">)</span>
+    <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">delta</span><span class="o">=</span><span class="n">delta</span><span class="p">,</span> <span class="o">**</span><span class="n">P0</span><span class="p">,</span> <span class="o">**</span><span class="n">E</span><span class="o">.</span><span class="n">marginal_pass_rates</span><span class="p">(</span><span class="n">P0</span><span class="p">)))</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"calibration.csv"</span><span class="p">),</span> <span class="n">header</span><span class="o">=</span><span class="p">[</span><span class="s2">"value"</span><span class="p">])</span>
+    <span class="n">log</span><span class="p">(</span><span class="sa">f</span><span class="s2">"calibration: p_exam=</span><span class="si">{</span><span class="n">P0</span><span class="p">[</span><span class="s1">'p_exam'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">, p_cont=</span><span class="si">{</span><span class="n">P0</span><span class="p">[</span><span class="s1">'p_cont'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="c1"># Table 1</span>
+    <span class="n">dfM</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="n">k</span><span class="p">:</span> <span class="n">metrics</span><span class="p">(</span><span class="n">GR</span><span class="p">[</span><span class="n">k</span><span class="p">],</span> <span class="n">DATA</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="s2">"N"</span><span class="p">])</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">DATA</span><span class="p">})</span><span class="o">.</span><span class="n">T</span>
+    <span class="n">dfM</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s2">"curriculum"</span>
+    <span class="n">dfM</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"table1_indicators.csv"</span><span class="p">))</span>
+
+    <span class="c1"># Table 2, Figure 3, Table 6</span>
+    <span class="n">dfS</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span><span class="nb">dict</span><span class="p">(</span><span class="n">curr</span><span class="o">=</span><span class="n">k</span><span class="p">,</span> <span class="n">scenario</span><span class="o">=</span><span class="n">s</span><span class="p">,</span> <span class="o">**</span><span class="n">run_scenario</span><span class="p">(</span><span class="n">GR</span><span class="p">[</span><span class="n">k</span><span class="p">],</span> <span class="n">DATA</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="s2">"N"</span><span class="p">],</span> <span class="n">P0</span><span class="p">,</span> <span class="n">s</span><span class="p">,</span>
+                                                               <span class="p">(</span><span class="mi">50000</span> <span class="k">if</span> <span class="n">s</span> <span class="o">==</span> <span class="s2">"base"</span> <span class="k">else</span> <span class="mi">20000</span><span class="p">)</span> <span class="o">//</span> <span class="n">q</span><span class="p">))</span>
+                        <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">DATA</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">SCENARIOS</span><span class="p">])</span>
+    <span class="n">dfS</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"scenario_outcomes.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"scenarios done"</span><span class="p">)</span>
+
+    <span class="c1"># schedule-aware verification: tolerance profiles and deadline risk</span>
+    <span class="n">E</span><span class="o">.</span><span class="n">tolerance_table</span><span class="p">(</span><span class="n">DATA</span><span class="p">)</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"tolerance_profiles.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">E</span><span class="o">.</span><span class="n">risk_table</span><span class="p">(</span><span class="n">DATA</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">200000</span> <span class="o">//</span> <span class="n">q</span><span class="p">)</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"deadline_risk.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">E</span><span class="o">.</span><span class="n">milestone_table</span><span class="p">(</span><span class="n">DATA</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">scenarios</span><span class="o">=</span><span class="n">dfS</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">200000</span> <span class="o">//</span> <span class="n">q</span><span class="p">)</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"milestone_risk.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"tolerance profiles and deadline risk done"</span><span class="p">)</span>
+
+    <span class="c1"># variant experiments (Figure 2): schedule and prerequisites edited, schedule only, prerequisites only</span>
+    <span class="n">dfV</span> <span class="o">=</span> <span class="n">E</span><span class="o">.</span><span class="n">variant_experiment</span><span class="p">(</span><span class="n">DATA</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"both"</span><span class="p">,</span> <span class="n">n_students</span><span class="o">=</span><span class="mi">10000</span> <span class="o">//</span> <span class="n">q</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2026</span><span class="p">)</span>
+    <span class="n">dfV</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"variant_experiment.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">R</span> <span class="o">=</span> <span class="n">within_programme_validity</span><span class="p">(</span><span class="n">dfV</span><span class="p">,</span> <span class="nb">list</span><span class="p">(</span><span class="n">viz</span><span class="o">.</span><span class="n">INDICATOR_LABELS</span><span class="p">))</span>
+    <span class="n">R</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"metric_validity_spearman.csv"</span><span class="p">))</span>
+    <span class="n">VARS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"both"</span><span class="p">:</span> <span class="n">dfV</span><span class="p">,</span>
+            <span class="s2">"schedule"</span><span class="p">:</span> <span class="n">E</span><span class="o">.</span><span class="n">variant_experiment</span><span class="p">(</span><span class="n">DATA</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"schedule"</span><span class="p">,</span> <span class="n">n_students</span><span class="o">=</span><span class="mi">10000</span> <span class="o">//</span> <span class="n">q</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2027</span><span class="p">),</span>
+            <span class="s2">"edges"</span><span class="p">:</span> <span class="n">E</span><span class="o">.</span><span class="n">variant_experiment</span><span class="p">(</span><span class="n">DATA</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"edges"</span><span class="p">,</span> <span class="n">n_students</span><span class="o">=</span><span class="mi">10000</span> <span class="o">//</span> <span class="n">q</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">2028</span><span class="p">)}</span>
+    <span class="n">VARS</span><span class="p">[</span><span class="s2">"schedule"</span><span class="p">]</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"variant_experiment_schedule_only.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">VARS</span><span class="p">[</span><span class="s2">"edges"</span><span class="p">]</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"variant_experiment_prerequisites_only.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="n">e</span><span class="p">:</span> <span class="n">E</span><span class="o">.</span><span class="n">edit_statistics</span><span class="p">(</span><span class="n">d</span><span class="p">)</span> <span class="k">for</span> <span class="n">e</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">VARS</span><span class="o">.</span><span class="n">items</span><span class="p">()})</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"variant_edit_statistics.csv"</span><span class="p">))</span>
+    <span class="n">inds</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">viz</span><span class="o">.</span><span class="n">INDICATOR_LABELS</span><span class="p">)</span>
+    <span class="n">cb</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">E</span><span class="o">.</span><span class="n">cluster_bootstrap</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">inds</span><span class="p">,</span> <span class="p">[</span><span class="s2">"within_N2"</span><span class="p">,</span> <span class="s2">"mean_time"</span><span class="p">,</span> <span class="s2">"attrition"</span><span class="p">],</span> <span class="n">B</span><span class="o">=</span><span class="mi">1000</span> <span class="o">//</span> <span class="n">q</span><span class="p">)</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">experiment</span><span class="o">=</span><span class="n">e</span><span class="p">)</span>
+                    <span class="k">for</span> <span class="n">e</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">VARS</span><span class="o">.</span><span class="n">items</span><span class="p">()])</span>
+    <span class="n">cb</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"indicator_validity_clustered.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">E</span><span class="o">.</span><span class="n">per_base_correlations</span><span class="p">(</span><span class="n">dfV</span><span class="p">,</span> <span class="n">inds</span><span class="p">,</span> <span class="s2">"within_N2"</span><span class="p">)</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"per_base_correlations_within_N2.csv"</span><span class="p">))</span>
+    <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">E</span><span class="o">.</span><span class="n">held_out_prediction</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">o</span><span class="p">)</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">experiment</span><span class="o">=</span><span class="n">e</span><span class="p">)</span> <span class="k">for</span> <span class="n">e</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">VARS</span><span class="o">.</span><span class="n">items</span><span class="p">()</span>
+               <span class="k">for</span> <span class="n">o</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"within_N2"</span><span class="p">,</span> <span class="s2">"mean_time"</span><span class="p">,</span> <span class="s2">"attrition"</span><span class="p">)])</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"held_out_prediction.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"variant experiments done"</span><span class="p">)</span>
+
+    <span class="c1"># Figure 4</span>
+    <span class="n">dfI</span> <span class="o">=</span> <span class="n">birnbaum</span><span class="p">(</span><span class="n">GR</span><span class="p">[</span><span class="s2">"MI-2023"</span><span class="p">],</span> <span class="mi">7</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">20000</span> <span class="o">//</span> <span class="n">q</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+    <span class="n">dfI</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"importance_MI2023.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">E</span><span class="o">.</span><span class="n">importance_vs_centrality</span><span class="p">(</span><span class="n">GR</span><span class="p">[</span><span class="s2">"MI-2023"</span><span class="p">],</span> <span class="mi">7</span><span class="p">,</span> <span class="n">dfI</span><span class="p">,</span> <span class="n">B</span><span class="o">=</span><span class="mi">1000</span> <span class="o">//</span> <span class="n">q</span><span class="p">)</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span>
+        <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"importance_vs_centrality.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"importance done"</span><span class="p">)</span>
+
+    <span class="c1"># Table 3: re-scheduling search and verification</span>
+    <span class="n">_</span><span class="p">,</span> <span class="n">hist</span> <span class="o">=</span> <span class="n">greedy_reschedule</span><span class="p">(</span><span class="n">DATA</span><span class="p">[</span><span class="s2">"MI-2023"</span><span class="p">][</span><span class="s2">"rows"</span><span class="p">],</span> <span class="mi">7</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">20000</span> <span class="o">//</span> <span class="n">q</span><span class="p">,</span> <span class="n">verbose</span><span class="o">=</span><span class="n">verbose</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">verify</span><span class="p">(</span><span class="n">rws</span><span class="p">,</span> <span class="n">scn</span><span class="o">=</span><span class="s2">"base"</span><span class="p">):</span>
+        <span class="n">Gv</span> <span class="o">=</span> <span class="n">to_graph</span><span class="p">(</span><span class="n">rws</span><span class="p">)</span>
+        <span class="n">kw</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"p_override"</span><span class="p">:</span> <span class="n">credit_scaled</span><span class="p">(</span><span class="n">Gv</span><span class="p">,</span> <span class="n">P0</span><span class="p">)}</span> <span class="k">if</span> <span class="n">scn</span> <span class="o">==</span> <span class="s2">"credit_scaled"</span> <span class="k">else</span> <span class="p">{}</span>
+        <span class="n">sim</span> <span class="o">=</span> <span class="n">Simulator</span><span class="p">(</span><span class="n">Gv</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="o">**</span><span class="n">P0</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span>
+        <span class="n">s</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">summary</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="mi">100000</span> <span class="o">//</span> <span class="n">q</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">999</span><span class="p">))</span>
+        <span class="n">m</span> <span class="o">=</span> <span class="n">metrics</span><span class="p">(</span><span class="n">Gv</span><span class="p">,</span> <span class="mi">7</span><span class="p">)</span>
+        <span class="k">return</span> <span class="p">{</span><span class="o">**</span><span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">s</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"on_time"</span><span class="p">,</span> <span class="s2">"within_N2"</span><span class="p">,</span> <span class="s2">"attrition"</span><span class="p">,</span> <span class="s2">"mean_time"</span><span class="p">]},</span>
+                <span class="o">**</span><span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">m</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"crit_N"</span><span class="p">,</span> <span class="s2">"exp_crit_fail_N"</span><span class="p">,</span> <span class="s2">"cut2_N2"</span><span class="p">]}}</span>
+    <span class="n">VER</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">scn</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"base"</span><span class="p">,</span> <span class="s2">"credit_scaled"</span><span class="p">]:</span>
+        <span class="n">VER</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">version</span><span class="o">=</span><span class="s2">"2026 edition (current)"</span><span class="p">,</span> <span class="n">scn</span><span class="o">=</span><span class="n">scn</span><span class="p">,</span> <span class="o">**</span><span class="n">verify</span><span class="p">(</span><span class="n">DATA</span><span class="p">[</span><span class="s2">"MI-2023"</span><span class="p">][</span><span class="s2">"rows"</span><span class="p">],</span> <span class="n">scn</span><span class="p">)))</span>
+        <span class="n">VER</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">version</span><span class="o">=</span><span class="s2">"2024 edition"</span><span class="p">,</span> <span class="n">scn</span><span class="o">=</span><span class="n">scn</span><span class="p">,</span> <span class="o">**</span><span class="n">verify</span><span class="p">(</span><span class="n">DATA</span><span class="p">[</span><span class="s2">"MI-2023a"</span><span class="p">][</span><span class="s2">"rows"</span><span class="p">],</span> <span class="n">scn</span><span class="p">)))</span>
+        <span class="n">cum</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">mv</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">hist</span><span class="p">):</span>
+            <span class="n">cum</span> <span class="o">+=</span> <span class="n">mv</span>
+            <span class="n">VER</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">version</span><span class="o">=</span><span class="sa">f</span><span class="s2">"step </span><span class="si">{</span><span class="n">i</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2">: "</span> <span class="o">+</span> <span class="s2">"; "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">a</span><span class="si">}</span><span class="s2">-&gt;</span><span class="si">{</span><span class="n">b</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">c</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">mv</span><span class="p">),</span> <span class="n">scn</span><span class="o">=</span><span class="n">scn</span><span class="p">,</span>
+                            <span class="o">**</span><span class="n">verify</span><span class="p">(</span><span class="n">apply_moves</span><span class="p">(</span><span class="n">DATA</span><span class="p">[</span><span class="s2">"MI-2023"</span><span class="p">][</span><span class="s2">"rows"</span><span class="p">],</span> <span class="n">cum</span><span class="p">),</span> <span class="n">scn</span><span class="p">)))</span>
+    <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">VER</span><span class="p">)</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"proposal_verification.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"proposal verified"</span><span class="p">)</span>
+
+    <span class="c1"># Table 4: policy scenarios</span>
+    <span class="n">prop</span> <span class="o">=</span> <span class="n">apply_moves</span><span class="p">(</span><span class="n">DATA</span><span class="p">[</span><span class="s2">"MI-2023"</span><span class="p">][</span><span class="s2">"rows"</span><span class="p">],</span> <span class="nb">sum</span><span class="p">(</span><span class="n">hist</span><span class="p">,</span> <span class="p">[]))</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">run_rows</span><span class="p">(</span><span class="n">rws</span><span class="p">,</span> <span class="n">first_every</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">every</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">every</span><span class="p">:</span>
+            <span class="n">kw</span><span class="p">[</span><span class="s2">"yearly"</span><span class="p">]</span> <span class="o">=</span> <span class="kc">False</span>
+        <span class="n">sim</span> <span class="o">=</span> <span class="n">make_sim</span><span class="p">(</span><span class="n">to_graph</span><span class="p">(</span><span class="n">rws</span><span class="p">),</span> <span class="mi">7</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">first_every</span><span class="o">=</span><span class="n">first_every</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span>
+        <span class="n">s</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">summary</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="mi">100000</span> <span class="o">//</span> <span class="n">q</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">999</span><span class="p">))</span>
+        <span class="k">return</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">s</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"on_time"</span><span class="p">,</span> <span class="s2">"within_N2"</span><span class="p">,</span> <span class="s2">"attrition"</span><span class="p">,</span> <span class="s2">"mean_time"</span><span class="p">,</span> <span class="s2">"exit_first_semester"</span><span class="p">,</span>
+                                  <span class="s2">"exit_attempts"</span><span class="p">,</span> <span class="s2">"exit_voluntary"</span><span class="p">]}</span>
+    <span class="n">cur</span> <span class="o">=</span> <span class="n">DATA</span><span class="p">[</span><span class="s2">"MI-2023"</span><span class="p">][</span><span class="s2">"rows"</span><span class="p">]</span>
+    <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span><span class="nb">dict</span><span class="p">(</span><span class="n">case</span><span class="o">=</span><span class="s2">"Current curriculum (2026 edition)"</span><span class="p">,</span> <span class="o">**</span><span class="n">run_rows</span><span class="p">(</span><span class="n">cur</span><span class="p">)),</span>
+                  <span class="nb">dict</span><span class="p">(</span><span class="n">case</span><span class="o">=</span><span class="s2">"Re-scheduling proposal"</span><span class="p">,</span> <span class="o">**</span><span class="n">run_rows</span><span class="p">(</span><span class="n">prop</span><span class="p">)),</span>
+                  <span class="nb">dict</span><span class="p">(</span><span class="n">case</span><span class="o">=</span><span class="s2">"Semester-1 courses offered every semester"</span><span class="p">,</span> <span class="o">**</span><span class="n">run_rows</span><span class="p">(</span><span class="n">cur</span><span class="p">,</span> <span class="n">first_every</span><span class="o">=</span><span class="kc">True</span><span class="p">)),</span>
+                  <span class="nb">dict</span><span class="p">(</span><span class="n">case</span><span class="o">=</span><span class="s2">"Semester-1 deadline of four semesters"</span><span class="p">,</span> <span class="o">**</span><span class="n">run_rows</span><span class="p">(</span><span class="n">cur</span><span class="p">,</span> <span class="n">first_sem_deadline</span><span class="o">=</span><span class="mi">4</span><span class="p">)),</span>
+                  <span class="nb">dict</span><span class="p">(</span><span class="n">case</span><span class="o">=</span><span class="s2">"Proposal and semester-1 courses every semester"</span><span class="p">,</span> <span class="o">**</span><span class="n">run_rows</span><span class="p">(</span><span class="n">prop</span><span class="p">,</span> <span class="n">first_every</span><span class="o">=</span><span class="kc">True</span><span class="p">)),</span>
+                  <span class="nb">dict</span><span class="p">(</span><span class="n">case</span><span class="o">=</span><span class="s2">"All courses offered every semester"</span><span class="p">,</span> <span class="o">**</span><span class="n">run_rows</span><span class="p">(</span><span class="n">cur</span><span class="p">,</span> <span class="n">every</span><span class="o">=</span><span class="kc">True</span><span class="p">))]</span>
+                 <span class="p">)</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"policy_MI2023.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"policy scenarios done"</span><span class="p">)</span>
+
+    <span class="c1"># interventions with an explicit cost: extra offerings and random re-scheduling</span>
+    <span class="n">ref</span><span class="p">,</span> <span class="n">single</span><span class="p">,</span> <span class="n">bud</span> <span class="o">=</span> <span class="n">E</span><span class="o">.</span><span class="n">extra_offerings</span><span class="p">(</span><span class="n">DATA</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">20000</span> <span class="o">//</span> <span class="n">q</span><span class="p">,</span> <span class="n">n_random</span><span class="o">=</span><span class="mi">20</span><span class="p">)</span>
+    <span class="n">single</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"extra_offerings_single.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">bud</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">ref_within_N2</span><span class="o">=</span><span class="n">ref</span><span class="p">[</span><span class="s2">"within_N2"</span><span class="p">],</span> <span class="n">ref_attrition</span><span class="o">=</span><span class="n">ref</span><span class="p">[</span><span class="s2">"attrition"</span><span class="p">])</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span>
+        <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"extra_offerings_budget.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">E</span><span class="o">.</span><span class="n">random_rescheduling</span><span class="p">(</span><span class="n">DATA</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">20000</span> <span class="o">//</span> <span class="n">q</span><span class="p">)</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"random_rescheduling.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"interventions done"</span><span class="p">)</span>
+
+    <span class="c1"># competing outcomes by semester</span>
+    <span class="n">cr</span> <span class="o">=</span> <span class="n">E</span><span class="o">.</span><span class="n">competing_risks</span><span class="p">(</span><span class="n">DATA</span><span class="p">,</span> <span class="n">P0</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">50000</span> <span class="o">//</span> <span class="n">q</span><span class="p">)</span>
+    <span class="n">cr</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"competing_risks.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+
+    <span class="c1"># calibration robustness: recalibrated Latin-hypercube parameter vectors</span>
+    <span class="n">E</span><span class="o">.</span><span class="n">calibration_robustness</span><span class="p">(</span><span class="n">DATA</span><span class="p">,</span> <span class="n">n_vectors</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">n_cal</span><span class="o">=</span><span class="mi">5000</span> <span class="o">//</span> <span class="n">q</span><span class="p">,</span> <span class="n">n_sim</span><span class="o">=</span><span class="mi">10000</span> <span class="o">//</span> <span class="n">q</span><span class="p">)</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span>
+        <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"calibration_robustness.csv"</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"calibration robustness done"</span><span class="p">)</span>
+
+    <span class="c1"># figures</span>
+    <span class="n">tol</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"tolerance_profiles.csv"</span><span class="p">))</span>
+    <span class="n">viz</span><span class="o">.</span><span class="n">plot_network</span><span class="p">(</span><span class="n">GR</span><span class="p">[</span><span class="s2">"MI-2023"</span><span class="p">],</span> <span class="mi">7</span><span class="p">,</span> <span class="n">out</span><span class="o">=</span><span class="n">figd</span><span class="p">)</span>
+    <span class="n">viz</span><span class="o">.</span><span class="n">plot_validity_clustered</span><span class="p">(</span><span class="n">cb</span><span class="p">,</span> <span class="n">out</span><span class="o">=</span><span class="n">figd</span><span class="p">)</span>
+    <span class="n">viz</span><span class="o">.</span><span class="n">plot_old_new</span><span class="p">(</span><span class="n">dfS</span><span class="p">,</span> <span class="n">out</span><span class="o">=</span><span class="n">figd</span><span class="p">)</span>
+    <span class="n">viz</span><span class="o">.</span><span class="n">plot_importance</span><span class="p">(</span><span class="n">dfI</span><span class="p">,</span> <span class="n">out</span><span class="o">=</span><span class="n">figd</span><span class="p">)</span>
+    <span class="n">viz</span><span class="o">.</span><span class="n">plot_competing</span><span class="p">(</span><span class="n">cr</span><span class="p">,</span> <span class="n">out</span><span class="o">=</span><span class="n">figd</span><span class="p">)</span>
+    <span class="n">viz</span><span class="o">.</span><span class="n">plot_tolerance</span><span class="p">(</span><span class="n">tol</span><span class="p">,</span> <span class="n">ORDER</span><span class="p">,</span> <span class="n">LABELS</span><span class="p">,</span> <span class="n">out</span><span class="o">=</span><span class="n">figd</span><span class="p">)</span>
+
+    <span class="c1"># LaTeX rows of Tables 1, 2 and 6</span>
+    <span class="n">base</span> <span class="o">=</span> <span class="n">dfS</span><span class="p">[</span><span class="n">dfS</span><span class="o">.</span><span class="n">scenario</span> <span class="o">==</span> <span class="s2">"base"</span><span class="p">]</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"curr"</span><span class="p">)</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="s2">"latex_table_rows.tex"</span><span class="p">),</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"% Table 1</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">ORDER</span><span class="p">:</span>
+            <span class="n">m</span> <span class="o">=</span> <span class="n">dfM</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">k</span><span class="p">]</span>
+            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">LABELS</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="n">DATA</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="s1">'N'</span><span class="p">]</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">courses</span><span class="p">)</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="p">[</span><span class="s1">'items'</span><span class="p">]</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">m</span><span class="o">.</span><span class="n">courses</span><span class="p">)</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">edges</span><span class="p">)</span><span class="si">}</span><span class="s2"> &amp; "</span>
+                    <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">chain</span><span class="p">)</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">complexity</span><span class="p">)</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">width</span><span class="p">)</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">disjoint_paths</span><span class="p">)</span><span class="si">}</span><span class="s2"> &amp; "</span>
+                    <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">m</span><span class="o">.</span><span class="n">mean_safety</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">crit_N</span><span class="p">)</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">cut2_N2</span><span class="p">)</span><span class="si">}</span><span class="s2"> </span><span class="se">\\\\\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"% Table 2</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">ORDER</span><span class="p">:</span>
+            <span class="n">b</span> <span class="o">=</span> <span class="n">base</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">k</span><span class="p">]</span>
+            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">LABELS</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="mi">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="o">.</span><span class="n">on_time</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="mi">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="o">.</span><span class="n">within_N2</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="mi">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="o">.</span><span class="n">attrition</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> &amp; "</span>
+                    <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">b</span><span class="o">.</span><span class="n">mean_time</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="mi">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="o">.</span><span class="n">exit_first_semester</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="mi">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="o">.</span><span class="n">exit_attempts</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> &amp; "</span>
+                    <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="mi">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="p">(</span><span class="n">b</span><span class="o">.</span><span class="n">exit_credit_filter</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">b</span><span class="o">.</span><span class="n">exit_time_limit</span><span class="p">)</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> &amp; </span><span class="si">{</span><span class="mi">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">b</span><span class="o">.</span><span class="n">exit_voluntary</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> </span><span class="se">\\\\\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"% Table 6: 2023 minus 2017 (pp); attrition CSE CS BI EE EI | within N+2 CSE CS BI EE EI</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">SCENARIOS</span><span class="p">:</span>
+            <span class="n">t</span> <span class="o">=</span> <span class="n">dfS</span><span class="p">[</span><span class="n">dfS</span><span class="o">.</span><span class="n">scenario</span> <span class="o">==</span> <span class="n">s</span><span class="p">]</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"curr"</span><span class="p">)</span>
+            <span class="n">d</span> <span class="o">=</span> <span class="p">[</span><span class="mi">100</span> <span class="o">*</span> <span class="p">(</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">b</span><span class="p">,</span> <span class="n">o</span><span class="p">]</span> <span class="o">-</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">a</span><span class="p">,</span> <span class="n">o</span><span class="p">])</span> <span class="k">for</span> <span class="n">o</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"attrition"</span><span class="p">,</span> <span class="s2">"within_N2"</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">PAIRS</span><span class="p">]</span>
+            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">s</span> <span class="o">+</span> <span class="s2">" &amp; "</span> <span class="o">+</span> <span class="s2">" &amp; "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">+.1f</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">d</span><span class="p">)</span> <span class="o">+</span> <span class="s2">" </span><span class="se">\\\\\n</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">log</span><span class="p">(</span><span class="s2">"all outputs written to"</span><span class="p">,</span> <span class="n">out</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">P</span><span class="o">=</span><span class="n">P0</span><span class="p">,</span> <span class="n">indicators</span><span class="o">=</span><span class="n">dfM</span><span class="p">,</span> <span class="n">scenarios</span><span class="o">=</span><span class="n">dfS</span><span class="p">,</span> <span class="n">variants</span><span class="o">=</span><span class="n">dfV</span><span class="p">,</span> <span class="n">validity</span><span class="o">=</span><span class="n">R</span><span class="p">,</span> <span class="n">importance</span><span class="o">=</span><span class="n">dfI</span><span class="p">,</span> <span class="n">proposal</span><span class="o">=</span><span class="n">hist</span><span class="p">)</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, Gábor Bohár, László Gadár, János Abonyi.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

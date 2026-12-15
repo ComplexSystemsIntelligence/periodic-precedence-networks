@@ -1,0 +1,12 @@
+﻿periodnet.lag
+=============
+
+.. currentmodule:: periodnet
+
+.. autofunction:: lag
+
+.. include:: periodnet.lag.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

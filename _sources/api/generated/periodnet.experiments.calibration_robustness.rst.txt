@@ -1,0 +1,12 @@
+﻿periodnet.experiments.calibration\_robustness
+=============================================
+
+.. currentmodule:: periodnet.experiments
+
+.. autofunction:: calibration_robustness
+
+.. include:: periodnet.experiments.calibration_robustness.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>
