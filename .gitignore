@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+docs/_build/
+docs/auto_examples/
+docs/api/generated/
+docs/sg_execution_times.rst
+curricula_pdf/
+.ipynb_checkpoints/
+.DS_Store

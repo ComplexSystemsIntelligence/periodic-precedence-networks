@@ -1,0 +1,1 @@
+curfloat @ git+https://github.com/ComplexSystemsIntelligence/curriculum-float

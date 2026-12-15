@@ -1,0 +1,22 @@
+# Recompute all results of the paper and check that they equal the stored ones.
+name: reproduce
+
+on:
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: curfloat reproduce --out fresh
+        env:
+          MPLBACKEND: Agg
+      - run: |
+          for f in results/tables/*.csv; do
+            cmp "$f" "fresh/tables/$(basename "$f")" && echo "identical: $f"
+          done

@@ -1,0 +1,59 @@
+{
+  "title": "curfloat: calendar-constrained reliability analysis of curriculum prerequisite networks",
+  "upload_type": "software",
+  "description": "<p><b>curfloat</b> measures how much a recommended semester plan forgives under a periodic offering calendar and a completion deadline. It computes the failure tolerance of every course (how many failed enrolments the plan can absorb before a deadline is missed), critical courses, minimal failure vectors and the deadline risk, and embeds them in a Monte Carlo student-flow model that applies attempt limits, first-semester completion rules, credit filters and maximum study duration.</p><p>The package contains the eleven public curricula of the Faculty of Information Technology, University of Pannonia (2017 and 2023 generations of five programmes), three variant experiments with clustered uncertainty and held-out prediction, recalibrated parameter sweeps, course importance as a coupled intervention, extra-offering and re-scheduling experiments, and the scripts that recompute every table and figure of the accompanying paper.</p>",
+  "notes": "Code: MIT License. Documentation: https://complexsystemsintelligence.github.io/curriculum-float. Supported by the National Research, Development and Innovation Office of Hungary (NKFIH) through the project ADVANCED_26 157695.",
+  "creators": [
+    {
+      "name": "Bohár, Gábor",
+      "affiliation": "University of Pannonia, Veszprém, Hungary"
+    },
+    {
+      "name": "Gadár, László",
+      "affiliation": "HUN-REN–PE Complex Systems Monitoring Research Group, Department of Process Engineering, University of Pannonia, Veszprém, Hungary",
+      "orcid": "0000-0003-2581-7917"
+    },
+    {
+      "name": "Abonyi, János",
+      "affiliation": "HUN-REN–PE Complex Systems Monitoring Research Group, Department of Process Engineering, University of Pannonia, Veszprém, Hungary",
+      "orcid": "0000-0001-8593-1493"
+    }
+  ],
+  "language": "eng",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "curricular analytics",
+    "prerequisite network",
+    "student attrition",
+    "dropout",
+    "critical path method",
+    "float",
+    "reliability",
+    "failure tolerance",
+    "deadline risk",
+    "student flow simulation",
+    "Python"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://complexsystemsintelligence.github.io/curriculum-float",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "identifier": "https://github.com/ComplexSystemsIntelligence/curriculum-float",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "10.1109/TLT.2020.2981331",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/1460299.1460318",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "version": "1.0.0"
+}

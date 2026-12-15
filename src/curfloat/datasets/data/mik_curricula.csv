@@ -1,0 +1,541 @@
+curriculum,programme,N,id,name,sem,credit,exam,elective,dept,prereq,coreq,source_document,page
+MI-2017,Computer Science Engineering BSc,7,MIMAB143A,Az informatika logikai és algebrai alapjai Logical and Algebraic Foundation of Informatics,1,3,V,False,MA,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MKMA1143V,Lineáris algebra Linear Algebra,1,3,V,False,MA,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MIMAB144A,Matematikai analízis I. Mathematical analysis I,1,4,V,False,MA,,MIMAB122A,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MIMAB122A,Matematikai alapozó Mathematical Primer,1,0,A,False,MA,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MKFIB112F,Fizika I. Physics I,1,2,K,False,MK,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MISAB144A,A programozás alapjai Foundations of Programming,1,5,K,False,RSZ,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MISAB154R,Programozás I. Programming I,1,5,V,False,RSZ,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MIVIB132W,Web programozás I. Web programing I,1,3,F,False,VIR,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MISAB122E,Elemi algoritmusok Elementary Algorithms,1,3,F,False,RSZ,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MIVIB112A,A számítástechnika alapjai Fundamentals of Computer Technology,1,2,F,False,VIR,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MKLE1120A,Angol nyelv I. English Language I,1,0,F,False,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+MI-2017,Computer Science Engineering BSc,7,MIMAB244M,Matematikai analízis II. Mathematical Analysis II,2,4,K,False,MA,MIMAB144A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,TKMA1243D,Diszkrét matematika Discrete Mathematics,2,3,K,False,MA,MIMAB143A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,MISAB243A,Adatstruktúrák és algoritmusok I. Data Structures and Algorithms I,2,3,F,False,RSZ,MIMAB144A;MISAB144A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,MIKN1252P,Számítógépes perifériák Computer Peripherals,2,2,K,False,IN,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,MISAB254C,Programozás II. Programming II,2,5,V,False,RSZ,MISAB144A;MISAB154R,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,MIVIB232W,Web programozás II. Web Programming II,2,3,F,False,VIR,MIVIB132W,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,MIVI1112D,Digitális technika Digital Technics,2,2,F,False,VIR,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,MIVI2144E,Elektromosságtan Electrical Engineering,2,4,V,False,VIR,MIMAB144A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,GTGAB144A,Vállalati gazdaságtan Corporate Economics,2,5,K,False,GA,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,MKLE1220A,Angol nyelv II. English Language II,2,0,F,False,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,MKLE12X0A,Angol nyelvi kollokvium English Language Exam,2,0,K,False,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+MI-2017,Computer Science Engineering BSc,7,MISAB154K,Korszerű programozási technikák I. Advanced Programming Techniques I,3,4,V,False,RSZ,MISAB254C,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+MI-2017,Computer Science Engineering BSc,7,MIVIB134J,Java programozás I. Java Programming I,3,5,F,False,VIR,MISAB254C,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+MI-2017,Computer Science Engineering BSc,7,MISAB244S,Szoftvertechnológia Software Engineering,3,5,K,False,RSZ,MISAB254C,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+MI-2017,Computer Science Engineering BSc,7,MIVIB174E,Elektronikus elemek és áramkörök Electronic Elements and Circuits,3,4,F,False,VIR,MIVI2144E,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+MI-2017,Computer Science Engineering BSc,7,MIVIB112J,Jelek és rendszerek Signals and Systems,3,2,V,False,VIR,MIMAB244M;MKMA1143V,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+MI-2017,Computer Science Engineering BSc,7,MIINB154H,Számítógép hálózatok I. Computer Networks I,3,5,F,False,IN,MIVIB112A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+MI-2017,Computer Science Engineering BSc,7,MISAB154B,Adatbáziskezelő rendszerek I. Database Management Systems I,3,5,K,False,RSZ,MIMAB143A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+MI-2017,Computer Science Engineering BSc,7,MKLE2120A,Angol nyelv III. English Language III,3,0,F,False,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+MI-2017,Computer Science Engineering BSc,7,MKLE22X0A,Angol nyelvi záróvizsga English Language Final Exam,3,0,K,False,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+MI-2017,Computer Science Engineering BSc,7,MKMA1344B,Valószínűségszámítás és matematikai statisztika Probability Theory and mathematical statistics,4,4,F,False,MA,MIMAB144A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,TKMA1244O,Operációkutatás Operations Research,4,4,F,False,MA,MKMA1143V,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,MIVIB232A,Adatbázis-kezelő rendszerek II. Database Management Systems II,4,2,F,False,VIR,MISAB154B,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,MKKN3214A,Digitális rendszerek és számítógép architektúrák Digital Systems and Computer Architectures,4,4,V,False,VIR,MIVI1112D,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,MISA3242M,Mesterséges intelligencia alapjai Artificial Intelligence,4,2,K,False,RSZ,MISAB243A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,MISAB144O,Operációs rendszerek Operating Systems,4,5,K,False,RSZ,MISAB144A;MIVIB112A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,MIVIB242I,Irányításelmélet és technika I. Control Theory and Techniques I,4,2,V,False,VIR,MIVIB112J,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,MISAB244M,A rendszerfejlesztés korszerű módszerei Advanced System Design,4,5,F,False,RSZ,MISAB154K;MISAB244S,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,ELEC1,Kötelezően választható humán tárgy,4,2,F,True,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,MKLE2220A,Angol nyelv IV. English Language IV,4,0,F,False,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+MI-2017,Computer Science Engineering BSc,7,MIIR5354I,Informatikai rendszerek konfigurálása és üzemeltetése Configuration and Operation of Information Systems,5,4,F,False,IN,MISAB144O,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+MI-2017,Computer Science Engineering BSc,7,MIAIB154M,Mobil programozás Mobile programming,5,5,F,False,AI (VIR),MIVIB134J,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+MI-2017,Computer Science Engineering BSc,7,MIVIB112H,Távközlési hálózatok Telecommunications networks,5,2,K,False,VIR,MIINB154H,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+MI-2017,Computer Science Engineering BSc,7,MIINB354B,Informatikai biztonság (angol nyelven) Computer Security,5,5,F,False,IN,MIINB154H;MISAB144O;MKLE12X0A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+MI-2017,Computer Science Engineering BSc,7,MISA3136P,Projekt labor Project Laboratory,5,6,É,False,IN,MISAB154B;MISAB244S,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+MI-2017,Computer Science Engineering BSc,7,GTGAB244V,Vállalkozói ismeretek Entrepreneurship,5,5,K,False,GA,GTGAB144A,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+MI-2017,Computer Science Engineering BSc,7,ELEC2,Kötelezően választható szakmai tárgy,5,3,F,True,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+MI-2017,Computer Science Engineering BSc,7,MIVI2212M,Méréselmélet Measurement Theory,6,2,V,False,VIR,,MKMA1344B,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+MI-2017,Computer Science Engineering BSc,7,MISAB253G,Gyártásoptimalizálás Production optimization,6,3,K,False,RSZ,TKMA1244O,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+MI-2017,Computer Science Engineering BSc,7,MIMIB23xT,Tervezés I. Design I,6,10,É,False,IN,MISAB154B;MISAB244S,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+MI-2017,Computer Science Engineering BSc,7,ELEC3,Kötelezően választható szakmai tárgy,6,7,F,True,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+MI-2017,Computer Science Engineering BSc,7,ELEC4,Kötelezően választható human tárgy,6,3,F,True,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+MI-2017,Computer Science Engineering BSc,7,ELEC5,Szabadon választható tárgy,6,5,F,True,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+MI-2017,Computer Science Engineering BSc,7,ELEC6,Kötelezően választható szakmai tárgy,7,9,F,True,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+MI-2017,Computer Science Engineering BSc,7,ELEC7,Szabadon választható tárgy,7,5,F,True,,,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+MI-2017,Computer Science Engineering BSc,7,MIMIB13xT,Tervezés II. Design II,7,15,É,False,IN,MIMIB23xT,,240801-mernokinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,MIMAB144IN,Az informatika logikai és algebrai alapjai Logical and algebraic foundation of informatics,1,4,K,False,MIMA,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023,Computer Science Engineering BSc,7,MIMAB122MA,Matematikai alapismeretek Fundamentals of mathematics,1,2,F,False,MIMA,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023,Computer Science Engineering BSc,7,MIMAB346MA,Matematikai analízis I. Mathematical analysis I,1,6,V,False,MIMA,,MIMAB122MA,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023,Computer Science Engineering BSc,7,MKFIB113MI,Fizika I. Physics I,1,3,K,False,MKTK,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023,Computer Science Engineering BSc,7,MIVIB113IN,Információs technológia Information technology,1,3,F,False,MIVIR,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023,Computer Science Engineering BSc,7,MISAB146AP,A programozás alapjai Programming fundamentals,1,6,V,False,MISA,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023,Computer Science Engineering BSc,7,MISAB156PI,Programozás I. Programming I,1,6,F,False,MISA,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023,Computer Science Engineering BSc,7,TKDMI120MK,Tanulásmódszertan** Learning methodology,1,0,É,False,TKPMI,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023,Computer Science Engineering BSc,7,MIMAB244DI,Diszkrét matematika Discrete mathematics,2,4,K,False,MIMA,MIMAB144IN,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023,Computer Science Engineering BSc,7,MIMAB344LI,Lineáris algebra Linear algebra,2,4,V,False,MIMA,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023,Computer Science Engineering BSc,7,MIMAB246TV,Matematikai analízis II. Mathematical analysis II,2,6,V,False,MIMA,MIMAB346MA,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023,Computer Science Engineering BSc,7,MISAB244DF,Adatstruktúrák és algoritmusok I. Data structures and algorithms I,2,4,F,False,MISA,MISAB146AP,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023,Computer Science Engineering BSc,7,MIVIB244EV,Elektromosságtan Electrical engineering,2,4,V,False,MIVIR,MIMAB346MA,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023,Computer Science Engineering BSc,7,MISAB256SF,Programozás II. Programming II,2,6,F,False,MISA,MISAB146AP;MISAB156PI,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023,Computer Science Engineering BSc,7,MIVIB213SF,Számítógép-architektúrák I. Computer architectures I,2,3,F,False,MIVIR,MIVIB113IN,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023,Computer Science Engineering BSc,7,MKLE12X0A,Angol nyelvi kollokvium English language exam,2,0,K,False,TKAN,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023,Computer Science Engineering BSc,7,MISAB156AV,Adatbázis-kezelő rendszerek I. Database management systems I,3,6,V,False,MISA,MIMAB144IN,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,MIVIB174EF,Elektronikus elemek és áramkörök Electronic elements and circuits,3,4,F,False,MIVIR,MIVIB244EV,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,MISAB154MÜ,Haladó programozási technikák I. Advanced programming techniques I,3,4,V,False,MISA,MISAB256SF,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,MIVIB143JV,Jelek és rendszerek Signals and systems,3,3,V,False,MIVIR,MIMAB246TV,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,MISAB254ZF,Python programozás* Python programming,3,4,F,False,MISA,MISAB256SF,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,MISAB144SV,Szoftvertechnológia Software engineering,3,4,V,False,MISA,MISAB256SF,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,MIVIB153WB,Web programozás I. Web programming I,3,3,F,False,MIVIR,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,ELEC1,Kötelezően választható szakmai tárgy,3,3,F,True,,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,MKLE22X0A,Angol nyelvi záróvizsga English language final exam,3,0,K,False,TKAN,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023,Computer Science Engineering BSc,7,MISAB223RF,A rendszerfejlesztés haladó módszerei Advanced methods of system development,4,3,F,False,MISA,MISAB154MÜ;MISAB156AV,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023,Computer Science Engineering BSc,7,MISAB254MV,Mesterséges intelligencia alapjai Fundamentals of artificial intelligence,4,4,V,False,MISA,MISAB244DF,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023,Computer Science Engineering BSc,7,MISAB244OK,Operációs rendszerek Operating systems,4,4,K,False,MISA,MISAB146AP;MIVIB113IN,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023,Computer Science Engineering BSc,7,MIVIB256SF,Számítógép-hálózatok I. Computer networks I,4,6,F,False,MIVIR,MIVIB113IN;MKLE12X0A,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023,Computer Science Engineering BSc,7,MIVIB344ZV,Számítógép-architektúrák II. Computer architectures II,4,4,V,False,MIVIR,MIVIB213SF,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023,Computer Science Engineering BSc,7,MIVIB343SP,Számítógépes perifériák Computer peripherals,4,3,K,False,MIVIR,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023,Computer Science Engineering BSc,7,GTGAB144A,Vállalati gazdaságtan Corporate Economics,4,6,K,False,GTGA,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023,Computer Science Engineering BSc,7,MIMAB346VF,Valószínűségszámítás és matematikai statisztika Probability theory and mathematical statistics,5,6,F,False,MIMA,MIMAB346MA,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,16
+MI-2023,Computer Science Engineering BSc,7,MIVIB153BV,Bevezetés a digitális jelfeldolgozásba Introduction to digital signal processing,5,3,V,False,MIVIR,MIVIB143JV,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,16
+MI-2023,Computer Science Engineering BSc,7,MIVIB133RF,Informatikai rendszerek konfigurálása és üzemeltetése Configuration and operation of information systems,5,3,F,False,MIVIR,MISAB244OK,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,16
+MI-2023,Computer Science Engineering BSc,7,MIINB336PL,Projekt labor Project laboratory,5,6,É,False,MIIN,MISAB154MÜ;MISAB156AV,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,16
+MI-2023,Computer Science Engineering BSc,7,GTGAB244V,Vállalkozói ismeretek Entrepreneurship,5,6,V,False,GTGA,GTGAB144A,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,16
+MI-2023,Computer Science Engineering BSc,7,ELEC2,Kötelezően választható szakmai tárgy,5,3,F,True,,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,16
+MI-2023,Computer Science Engineering BSc,7,ELEC3,Szabadon választható tárgy,5,5,F,True,,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,16
+MI-2023,Computer Science Engineering BSc,7,MIVIB256CF,Informatikai biztonság Computer security,6,6,F,False,MIVIR,MISAB244OK;MIVIB256SF,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023,Computer Science Engineering BSc,7,MIVIB254MV,Mobil robotika Mobile robotics,6,4,V,False,MIVIR,MIMAB344LI,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023,Computer Science Engineering BSc,7,MIMAB244FO,Operációkutatás Operations research,6,4,F,False,MIMA,MIMAB344LI,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023,Computer Science Engineering BSc,7,MIVIB213KT,Távközlési hálózatok Telecommunications networks,6,3,K,False,MISA,MIVIB256SF,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023,Computer Science Engineering BSc,7,MIMIB10xT,Tervezés I. Thesis I,6,5,É,False,MIIN,MISAB144SV;MISAB156AV,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023,Computer Science Engineering BSc,7,ELEC4,Kötelezően választható szakmai tárgy,6,7,F,True,,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023,Computer Science Engineering BSc,7,ELEC5,Kötelezően választható szakmai tárgy,7,9,F,True,,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023,Computer Science Engineering BSc,7,ELEC6,Szabadon választható tárgy,7,5,F,True,,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023,Computer Science Engineering BSc,7,ELEC7,Kötelezően választható humán tárgy,7,3,F,True,,,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023,Computer Science Engineering BSc,7,MIMIB20xT,Tervezés II. Thesis II,7,10,É,False,MIIN,MIMIB10xT,,261110-mernokinfo-BSc-uj-kepzes-KTutan.pdf,17
+MI-2023a,Computer Science Engineering BSc,7,MIMAB144IN,Az informatika logikai és algebrai alapjai Logical and algebraic foundation of informatics,1,4,K,False,MA,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,10
+MI-2023a,Computer Science Engineering BSc,7,MIMAB122MA,Matematikai alapismeretek Fundamentals of mathematics,1,2,F,False,MA,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,10
+MI-2023a,Computer Science Engineering BSc,7,MIMAB346MA,Matematikai analízis I. Mathematical analysis I,1,6,V,False,MA,,MIMAB122MA,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,10
+MI-2023a,Computer Science Engineering BSc,7,MKFIB113MI,Fizika I. Physics I,1,3,K,False,MKTK,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,10
+MI-2023a,Computer Science Engineering BSc,7,MIVIB113IN,Információs technológia Information technology,1,3,F,False,VIR,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,10
+MI-2023a,Computer Science Engineering BSc,7,MISAB146AP,A programozás alapjai Programming fundamentals,1,6,V,False,RSZ,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,10
+MI-2023a,Computer Science Engineering BSc,7,MISAB156PI,Programozás I. Programming I,1,6,F,False,RSZ,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,10
+MI-2023a,Computer Science Engineering BSc,7,ELEC1,Szabadon választható tárgyak,1,3,F,True,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,10
+MI-2023a,Computer Science Engineering BSc,7,MIMAB244DI,Diszkrét matematika Discrete mathematics,2,4,K,False,MA,MIMAB144IN,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,11
+MI-2023a,Computer Science Engineering BSc,7,MIMAB344LI,Lineáris algebra Linear algebra,2,4,V,False,MA,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,11
+MI-2023a,Computer Science Engineering BSc,7,MIMAB246TV,Matematikai analízis II. Mathematical analysis II,2,6,V,False,MA,MIMAB346MA,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,11
+MI-2023a,Computer Science Engineering BSc,7,MISAB244DF,Adatstruktúrák és algoritmusok I. Data structures and algorithms I,2,4,F,False,RSZ,MISAB146AP,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,11
+MI-2023a,Computer Science Engineering BSc,7,MIVIB244EV,Elektromosságtan Electrical engineering,2,4,V,False,VIR,MIMAB346MA,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,11
+MI-2023a,Computer Science Engineering BSc,7,MISAB256SF,Programozás II. Programming II,2,6,F,False,RSZ,MISAB146AP;MISAB156PI,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,11
+MI-2023a,Computer Science Engineering BSc,7,MIVIB213SF,Számítógép-architektúrák I. Computer architectures I,2,3,F,False,VIR,MIVIB113IN,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,11
+MI-2023a,Computer Science Engineering BSc,7,MKLE12X0A,Angol nyelvi kollokvium English language exam,2,0,K,False,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,11
+MI-2023a,Computer Science Engineering BSc,7,MISAB156AV,Adatbázis-kezelő rendszerek I. Database management systems I,3,6,V,False,RSZ,MIMAB144IN,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023a,Computer Science Engineering BSc,7,MIVIB174EF,Elektronikus elemek és áramkörök Electronic elements and circuits,3,4,F,False,VIR,MIVIB244EV,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023a,Computer Science Engineering BSc,7,MISAB154MÜ,Haladó programozási technikák I. Advanced programming techniques I,3,4,F,False,RSZ,MISAB256SF,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023a,Computer Science Engineering BSc,7,MIVIB143JV,Jelek és rendszerek Signals and systems,3,3,V,False,VIR,MIMAB246TV,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023a,Computer Science Engineering BSc,7,MIVIB256SF,Számítógép-hálózatok I. Computer networks I,3,6,F,False,VIR,MIVIB113IN;MKLE12X0A,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023a,Computer Science Engineering BSc,7,MISAB144SV,Szoftvertechnológia Software engineering,3,4,V,False,RSZ,MISAB256SF,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023a,Computer Science Engineering BSc,7,MIVIB153WB,Web programozás I. Web programming I,3,3,F,False,VIR,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023a,Computer Science Engineering BSc,7,MKLE22X0A,Angol nyelvi záróvizsga English language final exam,3,0,K,False,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,12
+MI-2023a,Computer Science Engineering BSc,7,MISAB223RF,A rendszerfejlesztés haladó módszerei Advanced methods of system development,4,3,F,False,RSZ,MISAB154MÜ;MISAB156AV,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023a,Computer Science Engineering BSc,7,MISAB254MV,Mesterséges intelligencia alapjai Fundamentals of artificial intelligence,4,4,V,False,RSZ,MISAB244DF,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023a,Computer Science Engineering BSc,7,MISAB244OK,Operációs rendszerek Operating systems,4,4,K,False,RSZ,MISAB146AP;MIVIB113IN,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023a,Computer Science Engineering BSc,7,MISAB254ZF,Python programozás Python programming,4,4,F,False,RSZ,MISAB256SF,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023a,Computer Science Engineering BSc,7,MIVIB344ZV,Számítógép-architektúrák II. Computer architectures II,4,4,V,False,VIR,MIVIB213SF,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023a,Computer Science Engineering BSc,7,MIVIB343SP,Számítógépes perifériák Computer peripherals,4,3,K,False,VIR,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023a,Computer Science Engineering BSc,7,GTGAB144A,Vállalati gazdaságtan Corporate Economics,4,6,K,False,GA,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023a,Computer Science Engineering BSc,7,ELEC2,Kötelezően választható szakmai tárgy,4,3,F,True,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,13
+MI-2023a,Computer Science Engineering BSc,7,MIMAB346VF,Valószínűségszámítás és matematikai statisztika Probability theory and mathematical statistics,5,6,F,False,MA,MIMAB346MA,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023a,Computer Science Engineering BSc,7,MIVIB153BV,Bevezetés a digitális jelfeldolgozásba Introduction to digital signal processing,5,3,V,False,VIR,MIVIB143JV,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023a,Computer Science Engineering BSc,7,MIVIB133RF,Informatikai rendszerek konfigurálása és üzemeltetése Configuration and operation of information systems,5,3,F,False,VIR,MISAB244OK,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023a,Computer Science Engineering BSc,7,MIINB336PL,Projekt labor Project laboratory,5,6,É,False,IN,MISAB154MÜ;MISAB156AV,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023a,Computer Science Engineering BSc,7,GTGAB244V,Vállalkozói ismeretek Entrepreneurship,5,6,V,False,GA,GTGAB144A,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023a,Computer Science Engineering BSc,7,ELEC3,Kötelezően választható szakmai tárgy,5,3,F,True,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023a,Computer Science Engineering BSc,7,ELEC4,Szabadon választható tárgy,5,2,F,True,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,14
+MI-2023a,Computer Science Engineering BSc,7,MIVIB256CF,Informatikai biztonság Computer security,6,6,F,False,VIR,MISAB244OK;MIVIB256SF,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023a,Computer Science Engineering BSc,7,MIVIB254MV,Mobil robotika Mobile robotics,6,4,V,False,VIR,MIMAB344LI,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023a,Computer Science Engineering BSc,7,MIMAB244FO,Operációkutatás Operations research,6,4,F,False,MA,MIMAB344LI,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023a,Computer Science Engineering BSc,7,MIVIB213KT,Távközlési hálózatok Telecommunications networks,6,3,K,False,RSZ,MIVIB256SF,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023a,Computer Science Engineering BSc,7,MIMIB10xT,Tervezés I. Thesis I,6,5,É,False,IN,MISAB144SV;MISAB156AV,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023a,Computer Science Engineering BSc,7,ELEC5,Kötelezően választható szakmai tárgy,6,7,F,True,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023a,Computer Science Engineering BSc,7,ELEC6,Kötelezően választható szakmai tárgy,7,9,F,True,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023a,Computer Science Engineering BSc,7,ELEC7,Szabadon választható tárgy,7,5,F,True,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023a,Computer Science Engineering BSc,7,ELEC8,Kötelezően választható humán tárgy,7,3,F,True,,,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+MI-2023a,Computer Science Engineering BSc,7,MIMIB20xT,Tervezés II. Thesis II,7,10,É,False,IN,MIMIB10xT,,240801-mernokinfo-BSc-uj-kepzes-KTutan.pdf,15
+PI-2017,Computer Science BSc,6,MIMAB122A,Matematikai alapozó Mathematical Primer,1,0,A,False,MA,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+PI-2017,Computer Science BSc,6,MIMAB144A,Matematikai analízis I. Mathematical Analysis I,1,4,V,False,MA,,MIMAB122A,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+PI-2017,Computer Science BSc,6,MIMAB143A,Az informatika logikai és algebrai alapjai Logical and Algebraic Foundation of Informatics,1,3,V,False,MA,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+PI-2017,Computer Science BSc,6,MKMA1143V,Lineáris algebra Linear Algebra,1,3,V,False,MA,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+PI-2017,Computer Science BSc,6,MIVIB112A,A számítástechnika alapjai Foundation of Computer Technology,1,2,F,False,VIR,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+PI-2017,Computer Science BSc,6,MISAB144A,A programozás alapjai Fundamentals of Programming,1,5,K,False,RSZ,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+PI-2017,Computer Science BSc,6,MISAB154R,Programozás I. Programming I,1,5,V,False,RSZ,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+PI-2017,Computer Science BSc,6,MISAB122E,Elemi algoritmusok Elementary Algorithms,1,3,F,False,RSZ,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+PI-2017,Computer Science BSc,6,MIVIB132W,Web programozás I. Web Programming I,1,3,F,False,VIR,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+PI-2017,Computer Science BSc,6,MKLE1120A,Angol nyelv I. English Language I,1,0,F,False,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+PI-2017,Computer Science BSc,6,MIMAB244M,Matematikai analízis II. Mathematical Analysis II,2,4,K,False,MA,MIMAB144A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,TKMA1243D,Diszkrét matematika Discrete Mathematics,2,3,K,False,MA,MIMAB143A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,TKMA1244O,Operációkutatás Operations Research,2,4,F,False,MA,MKMA1143V,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,MISAB243A,Adatstruktúrák és algoritmusok I. Data Structures and Algorithms I,2,3,F,False,RSZ,MIMAB144A;MISAB144A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,MISAB243E,A digitális számítás elmélete Theory of Computation,2,3,V,False,RSZ,MIMAB143A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,MISAB254C,Programozás II. Programming II,2,5,V,False,RSZ,MISAB144A;MISAB154R,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,MIKNB113A,Számítógép- architektúrák Computer Architectures,2,3,V,False,VIR,MIVIB112A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,MIVIB232W,Web programozás II. Web Programming II,2,3,F,False,VIR,MIVIB132W,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,MIGAB512J,Iparjogvédelem és innovációmenedzsment Industrial Law and Innovation Management,2,2,F,False,IN,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,MKLE1220A,Angol nyelv II. English Language II,2,0,F,False,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,MKLE12X0A,Angol nyelvi kollokvium English Language Exam,2,0,K,False,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+PI-2017,Computer Science BSc,6,MKMA1344B,Valószínűségszámítás és matematikai statisztika Probability Theory and Mathematical Statistics,3,4,F,False,MA,MIMAB144A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+PI-2017,Computer Science BSc,6,MISAB154B,Adatbáziskezelő rendszerek I. Database Management Systems I,3,5,K,False,RSZ,MIMAB143A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+PI-2017,Computer Science BSc,6,MISAB112A,Adatstruktúrák és algoritmusok II. Data Structures and Algorithms II,3,2,V,False,RSZ,MISAB243A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+PI-2017,Computer Science BSc,6,MISAB244S,Szoftvertechnológia Software Engineering,3,5,K,False,RSZ,MISAB254C,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+PI-2017,Computer Science BSc,6,MISAB154K,Korszerű programozási technikák I. Advanced Programming Techniques I,3,4,V,False,RSZ,MISAB254C,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+PI-2017,Computer Science BSc,6,MIINB154H,Számítógép hálózatok I. Computer Networks I,3,5,F,False,IN,MIVIB112A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+PI-2017,Computer Science BSc,6,MIVIB134J,Java programozás I. Java Programming I,3,5,F,False,VIR,MISAB254C,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+PI-2017,Computer Science BSc,6,MKLE2120A,Angol nyelv III. English Language III,3,0,F,False,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+PI-2017,Computer Science BSc,6,MKLE22X0A,Angol nyelvi záróvizsga English Language Final Exam,3,0,K,False,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+PI-2017,Computer Science BSc,6,MIVIB234Z,Párhuzamos programozás Parallel Programming,4,5,V,False,VIR,MIKNB113A;MIVIB134J,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,MIMAB223F,Szoftverfejlesztés Software Development,4,4,F,False,MA,MISAB254C,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,MIVIB232A,Adatbáziskezelő rendszerek II. Database Management Systems II,4,2,F,False,VIR,MISAB154B,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,MISAB212M,Szoftvermodellezés és tesztelés Methodology of Software Modelling and Testing,4,2,F,False,RSZ,MISAB244S,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,MISAB144O,Operációs rendszerek Operating Systems,4,5,K,False,RSZ,MISAB144A;MIVIB112A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,MISA3242M,Mesterséges intelligencia alapjai Fundamentals of Artificial Intelligence,4,2,K,False,RSZ,MISAB243A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,MISAB244M,A rendszerfejlesztés korszerű módszerei Advanced System Design,4,5,F,False,RSZ,MISAB154K;MISAB244S,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,ELEC1,Szabadon választható tárgyak,4,2,F,True,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,ELEC2,Differenciált szakmai ismeretek,4,4,F,True,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,MKLE2220A,Angol nyelv IV. English Language IV,4,0,F,False,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+PI-2017,Computer Science BSc,6,MKMA1144C,Numerikus módszerek Numerical Mathematics,5,4,F,False,MA,MIMAB244M;MKMA1143V,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+PI-2017,Computer Science BSc,6,MIKN5344K,Képfeldolgozás Image Processing,5,4,V,False,VIR,MKMA1344B,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+PI-2017,Computer Science BSc,6,MIAIB154M,Mobil programozás Mobile Programming,5,5,F,False,AI (VIR),MIVIB134J,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+PI-2017,Computer Science BSc,6,MIINB354B,Informatikai biztonság (angol nyelven) Computer Security,5,5,F,False,IN,MIINB154H;MISAB144O;MKLE12X0A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+PI-2017,Computer Science BSc,6,MIVIB132A,Korszerű adatbázis technológiák Modern Database Management Technologies,5,3,F,False,VIR,MIVIB232A,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+PI-2017,Computer Science BSc,6,ELEC3,Szabadon választható tárgyak,5,2,F,True,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+PI-2017,Computer Science BSc,6,ELEC4,Differenciált szakmai ismeretek,5,4,F,True,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+PI-2017,Computer Science BSc,6,MIPIB13xT,Tervezés I. Design I,5,4,É,False,IN,MISAB154B;MISAB244S,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+PI-2017,Computer Science BSc,6,MISAB254K,Korszerű programozási technikák II. Advanced Programming Techniques II,6,4,V,False,RSZ,MISAB154K,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,15
+PI-2017,Computer Science BSc,6,MIPIB23xT,Tervezés II. Design II,6,16,É,False,IN,MIPIB13xT,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,15
+PI-2017,Computer Science BSc,6,ELEC5,Szabadon választható tárgyak,6,6,F,True,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,15
+PI-2017,Computer Science BSc,6,ELEC6,Differenciált szakmai ismeretek,6,4,F,True,,,,250120-proginfo-BSc-atmeneti-kepzes-KTutan.pdf,15
+PI-2023,Computer Science BSc,6,MIMAB144IN,Az informatika logikai és algebrai alapjai Logical and algebraic foundation of informatics,1,4,K,False,MIMA,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,15
+PI-2023,Computer Science BSc,6,MIMAB344LI,Lineáris algebra Linear algebra,1,4,V,False,MIMA,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,15
+PI-2023,Computer Science BSc,6,MIMAB122MA,Matematikai alapismeretek Fundamentals of mathematics,1,2,F,False,MIMA,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,15
+PI-2023,Computer Science BSc,6,MISAB146AP,A programozás alapjai Programming fundamentals,1,6,V,False,MISA,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,15
+PI-2023,Computer Science BSc,6,MIVIB113IN,Információs technológia Information technology,1,3,F,False,MIVIR,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,15
+PI-2023,Computer Science BSc,6,MISAB156PI,Programozás I. Programming I,1,6,F,False,MISA,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,15
+PI-2023,Computer Science BSc,6,MIVIB153WB,Web programozás I. Web programming I,1,3,F,False,MIVIR,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,15
+PI-2023,Computer Science BSc,6,TKDMI120MK,Tanulásmódszertan* Learning methodology,1,0,É,False,TKPMI,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,15
+PI-2023,Computer Science BSc,6,MIMAB244DI,Diszkrét matematika Discrete mathematics,2,4,K,False,MIMA,MIMAB144IN,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,16
+PI-2023,Computer Science BSc,6,MIMAB346MA,Matematikai analízis I. Mathematical analysis I,2,6,V,False,MIMA,MIMAB122MA,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,16
+PI-2023,Computer Science BSc,6,MISAB244AV,A digitális számítás elmélete Elements of the theory of digital computation,2,4,V,False,MISA,MIMAB144IN,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,16
+PI-2023,Computer Science BSc,6,MISAB244DF,Adatstruktúrák és algoritmusok I. Data structures and algorithms I,2,4,F,False,MISA,MISAB146AP,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,16
+PI-2023,Computer Science BSc,6,MISAB256PF,Programozás II. Programming II,2,6,F,False,MISA,MISAB146AP;MISAB156PI,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,16
+PI-2023,Computer Science BSc,6,MIVIB213SA,Számítógép architektúrák Computer architectures,2,3,F,False,MIVIR,MIVIB113IN,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,16
+PI-2023,Computer Science BSc,6,MIVIB233WF,Web programozás II. Web programming II,2,3,F,False,MIVIR,MIVIB153WB,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,16
+PI-2023,Computer Science BSc,6,MIMAB144AF,Alkalmazott statisztika Applied statistics,3,4,F,False,MIMA,MIMAB346MA,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,17
+PI-2023,Computer Science BSc,6,MIMAB123MF,Matematikai analízis II. Mathematical analysis II,3,3,F,False,MIMA,MIMAB346MA,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,17
+PI-2023,Computer Science BSc,6,MISAB156AV,Adatbázis-kezelő rendszerek I. Database management systems I,3,6,V,False,MISA,MIMAB144IN,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,17
+PI-2023,Computer Science BSc,6,MISAB113AV,Adatstruktúrák és algoritmusok II. Data structures and algorithms II,3,3,V,False,MISA,MISAB244DF,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,17
+PI-2023,Computer Science BSc,6,MISAB154HF,Haladó programozási technikák I. Advanced programming techniques I,3,4,V,False,MISA,MISAB256PF,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,17
+PI-2023,Computer Science BSc,6,MIVIB146JF,Java programozás I. Java programming I,3,6,F,False,MIVIR,MISAB256PF,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,17
+PI-2023,Computer Science BSc,6,MISAB144SV,Szoftvertechnológia Software engineering,3,4,V,False,MISA,MISAB256PF,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,17
+PI-2023,Computer Science BSc,6,MKLE12X0A,Angol nyelvi kollokvium English language exam,3,0,K,False,TKAN,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,17
+PI-2023,Computer Science BSc,6,MISAB223RF,A rendszerfejlesztés haladó módszerei Advanced methods of system development,4,3,F,False,MISA,MISAB154HF;MISAB156AV,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,18
+PI-2023,Computer Science BSc,6,MIVIB233FA,Adatbázis-kezelő rendszerek II. Database management systems II,4,3,F,False,MIVIR,MISAB156AV,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,18
+PI-2023,Computer Science BSc,6,MISAB254HF,Haladó programozási technikák II. Advanced programming techniques II,4,4,V,False,MISA,MISAB154HF,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,18
+PI-2023,Computer Science BSc,6,MISAB254MV,Mesterséges intelligencia alapjai Fundamentals of artificial intelligence,4,4,V,False,MISA,MISAB244DF,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,18
+PI-2023,Computer Science BSc,6,MIAIB256MO,Mobil programozás Mobile programming,4,6,F,False,MIVIR,MISAB256PF,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,18
+PI-2023,Computer Science BSc,6,MISAB244OK,Operációs rendszerek Operating systems,4,4,K,False,MISA,MISAB146AP;MIVIB113IN,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,18
+PI-2023,Computer Science BSc,6,MIVIB256SF,Számítógép-hálózatok I. Computer networks I,4,6,F,False,MIVIR,MIVIB113IN;MKLE12X0A,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,18
+PI-2023,Computer Science BSc,6,MKLE22X0A,Angol nyelvi záróvizsga English language final exam,4,0,K,False,TKAN,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,18
+PI-2023,Computer Science BSc,6,MIMAB176LF,Alkalmazott matematika Applied mathematics,5,6,F,False,MIMA,MIMAB344LI;MIMAB346MA,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,19
+PI-2023,Computer Science BSc,6,MIINB336PL,Projekt labor Project laboratory,5,6,É,False,MIIN,MISAB154HF;MISAB156AV,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,19
+PI-2023,Computer Science BSc,6,MISAB154RF,Rendszertesztelés System testing,5,4,F,False,MISA,MISAB144SV,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,19
+PI-2023,Computer Science BSc,6,ELEC1,Szabadon választható tárgyak,5,5,F,True,,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,19
+PI-2023,Computer Science BSc,6,ELEC2,Differenciált szakmai ismeretek,5,7,F,True,,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,19
+PI-2023,Computer Science BSc,6,MIPIB13xT,Tervezés I. Thesis I,5,4,É,False,MIIN,MISAB144SV;MISAB156AV,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,19
+PI-2023,Computer Science BSc,6,MIPIB23xT,Tervezés II. Thesis II,6,16,É,False,MIIN,MIPIB13xT,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,20
+PI-2023,Computer Science BSc,6,ELEC3,Szabadon választható tárgyak,6,5,F,True,,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,20
+PI-2023,Computer Science BSc,6,ELEC4,Differenciált szakmai ismeretek,6,9,F,True,,,,261110-proginfo-BSc-uj-kepzes-KTutan.pdf,20
+GI-2017,Business Informatics BSc,7,MIMAB143A,Az informatika logikai és algebrai alapjai Logical and Algebraic Foundation of Informatics,1,3,V,False,MA,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,MIVIB112A,A számítástechnika alapjai Foundation of Computer Technology,1,2,F,False,VIR,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,MIMAB122A,Matematikai alapozó Mathematical Primer,1,0,A,False,MA,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,MKMA1143V,Lineáris algebra Linear Algebra,1,3,V,False,MA,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,GTKGB114Ö,Makroökonómia Macroeconomics,1,5,V,False,KG,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,MIMAB144A,Matematikai analízis I. Mathematical analysis I,1,4,V,False,MA,,MIMAB122A,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,MISAB154R,Programozás I. Programming I,1,5,V,False,RSZ,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,MISAB144A,A programozás alapjai Fundamentals of Programming,1,5,K,False,RSZ,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,MIVIB132W,Web programozás I. Web programing I,1,3,F,False,VIR,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,MKLE1120A,Angol nyelv I. English Language I,1,0,F,False,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,9
+GI-2017,Business Informatics BSc,7,MISAB254J,Programozás II. Programming II,2,5,V,False,RSZ,MISAB144A;MISAB154R,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MISAB243A,Adatstruktúrák és algoritmusok I. Data Structures and Algorithms I,2,3,F,False,RSZ,MIMAB144A;MISAB144A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,TKMA1243D,Diszkrét matematika Discrete Mathematics,2,3,K,False,MA,MIMAB143A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MIMAB244M,Matematikai analízis II. Mathematical Analysis II,2,4,K,False,MA,MIMAB144A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,GTGAB144A,Vállalati gazdaságtan Corporate Economics,2,5,K,False,GA,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,TKMA1244O,Operációkutatás Operations Research,2,4,F,False,MA,MKMA1143V,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MIVIB232W,Web programozás II. Web programming II,2,3,F,False,VIR,MIVIB132W,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MIKNB113A,Számítógép-architektúrák Computer Architectures,2,3,V,False,VIR,MIVIB112A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MKLE1220A,Angol nyelv II. English Language II,2,0,F,False,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MKLE12X0A,Angol nyelvi kollokvium English Language Exam,2,0,K,False,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MISAB154B,Adatbáziskezelő rendszerek I. Database Management Systems I,3,5,K,False,RSZ,MIMAB143A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MISAB154T,Korszerű programozási technikák I. Advanced Programming Techniques I,3,4,V,False,VIR,MISAB254J,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MIINB154H,Számítógép hálózatok I. Computer Networks I,3,5,F,False,IN,MIVIB112A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,GTPTB112P,Pénzügytan (makrogazdasági pénzügyek),3,3,K,False,PT,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,10
+GI-2017,Business Informatics BSc,7,MISAB244S,Szoftvertechnológia Software Engineering,3,5,K,False,RSZ,MISAB254J,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,MIVIB153D,Döntéstámogatás Decision Support,3,4,F,False,VIR,MIMAB143A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,MKMA1344B,Valószínűségszámítás és matematikai statisztika Probability Theory and Mathematical Statistics,3,4,F,False,MA,MIMAB144A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,MKLE2120A,Angol nyelv III. English Language III,3,0,F,False,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,MKLE22X0A,Angol nyelvi záróvizsga English Language Final Exam,3,0,K,False,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,MIVIB232A,Adatbáziskezelő rendszerek II. Database Management Systems II,4,2,F,False,VIR,MISAB154B,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,MISA3242M,Mesterséges intelligencia alapjai Fundamentals of Artificial Intelligence,4,2,K,False,RSZ,MISAB243A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,MKMAB212S,Statisztika Statistics,4,2,F,False,MA,MKMA1344B,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,MISAB144O,Operációs rendszerek Operating Systems,4,5,K,False,RSZ,MISAB144A;MIVIB112A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,GTVEB344P,Projekt menedzsment Project Management,4,5,V,False,VE,GTGAB144A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,GTSCB244I,Számvitel Accountary,4,5,V,False,SC,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,MIVIB253A,Az információ vizuális megjelenítésének és mérésének alapjai Principles of visualization and measurement of visual,4,3,F,False,VIR,MIVIB112A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,11
+GI-2017,Business Informatics BSc,7,ELEC1,Kötelezően választható szakmai tárgy,4,6,F,True,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+GI-2017,Business Informatics BSc,7,MKLE2220A,Angol nyelv IV. English Language IV,4,0,F,False,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,12
+GI-2017,Business Informatics BSc,7,GTSCB222S,Számvitelszervezés Methodology of the Analysis,5,3,F,False,SC,GTSCB244I,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,GTVEM122I,Integrált információs rendszerek ERP System,5,3,É,False,KM,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,MISA3136P,Projekt labor Project Laboratory,5,6,É,False,IN,MISAB154B;MISAB244S,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,MISAB152A,A Data Science alapjai Fundamentals of Data Science,5,2,F,False,RSZ,MIMAB143A;MISAB154B,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,MIAIB154M,Mobil programozás Mobile programming,5,5,F,False,AI (VIR),MISAB154T,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,GTGAB244V,Vállalkozói ismeretek Entrepreneurship,5,5,K,False,GA,GTGAB144A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,MIVIB154A,A multimédia alapjai Fundamentals of multimedia,5,5,F,False,VIR,MISAB154R;MIVIB112A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,ELEC2,Kötelezően választható szakmai tárgy,5,2,F,True,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,MIVIB212A,Minőségbiztosítás és audit Quality Management and Audit,6,2,V,False,VIR,,MKMA1344B,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,MISAB253G,Gyártásoptimalizálás Production Optimization,6,3,K,False,RSZ,TKMA1244O,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,MIVIB232T,Adattárház technológiák Data Warehouses Technologies,6,2,F,False,VIR,MISAB154B,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,MISAB232A,Adatbányászat Data Mining,6,4,F,False,RSZ,MISAB152A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,13
+GI-2017,Business Informatics BSc,7,MIINB354B,Informatikai biztonság (angol nyelven) Computer Security,6,5,F,False,IN,MIINB154H;MISAB144O;MKLE12X0A,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+GI-2017,Business Informatics BSc,7,MIGIB23XT,Tervezés I. Design I,6,5,É,False,IN,MISAB154B;MISAB244S,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+GI-2017,Business Informatics BSc,7,ELEC3,Kötelezően választható szakmai tárgy,6,5,F,True,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+GI-2017,Business Informatics BSc,7,ELEC4,Szabadon választható tárgy,6,4,F,True,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+GI-2017,Business Informatics BSc,7,MISAB132G,Riportgenerálás és adatvizualizáció Reporting and data visualization,7,3,F,False,RSZ,MISAB152A;MISAB154B,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+GI-2017,Business Informatics BSc,7,ELEC5,Kötelezően választható szakmai tárgy,7,10,F,True,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+GI-2017,Business Informatics BSc,7,ELEC6,Szabadon választható tárgy,7,6,F,True,,,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+GI-2017,Business Informatics BSc,7,MIGIB13XT,Tervezés II. Design II,7,10,É,False,IN,MIGIB23XT,,240619-gazdinfo-BSc-atmeneti-kepzes-KTutan.pdf,14
+GI-2023,Business Informatics BSc,7,MIMAB144IN,Az informatika logikai és algebrai alapjai Logical and algebraic foundation of informatics,1,4,K,False,MIMA,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,11
+GI-2023,Business Informatics BSc,7,MIMAB144M,Közgazdaságtan matematikai alapjai Mathematical foundations of economics,1,6,F,False,MIMA,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,11
+GI-2023,Business Informatics BSc,7,MIMAB122MA,Matematikai alapismeretek Mathematical primer,1,2,F,False,,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,11
+GI-2023,Business Informatics BSc,7,MISAB146AP,A programozás alapjai Programming fundamentals,1,6,V,False,MISA,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,11
+GI-2023,Business Informatics BSc,7,MISAB156GF,Programozás I. Programming I,1,6,F,False,MISA,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,11
+GI-2023,Business Informatics BSc,7,GTKGB114Ö,Makroökonómia Macroeconomics,1,6,V,False,KG,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,11
+GI-2023,Business Informatics BSc,7,TKDMI120MK,Tanulásmódszertan ** Learning methodology,1,0,É,False,TKPMI,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,11
+GI-2023,Business Informatics BSc,7,MIMAB244DI,Diszkrét matematika Discrete mathematics,2,4,K,False,MIMA,MIMAB144IN,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,12
+GI-2023,Business Informatics BSc,7,MIMAB344LI,Lineáris algebra Linear algebra,2,4,V,False,MIMA,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,12
+GI-2023,Business Informatics BSc,7,MISAB244DF,Adatstruktúrák és algoritmusok I. Data structures and algorithms I,2,4,F,False,MISA,MISAB146AP,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,12
+GI-2023,Business Informatics BSc,7,MISAB256GF,Programozás II. Programming II,2,6,F,False,MISA,MISAB146AP;MISAB156GF,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,12
+GI-2023,Business Informatics BSc,7,MIVIB256GB,Web programozás Web programming,2,6,F,False,MIVIR,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,12
+GI-2023,Business Informatics BSc,7,GTGAB144A,Vállalati gazdaságtan Corporate economics,2,6,K,False,GTGA,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,12
+GI-2023,Business Informatics BSc,7,MIMAB346VF,Valószínűségszámítás és matematikai statisztika Probability theory and mathematical statistics,3,6,F,False,MIMA,MIMAB144M,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,13
+GI-2023,Business Informatics BSc,7,MISAB156AV,Adatbázis-kezelő rendszerek I. Database management systems I,3,6,V,False,MISA,MIMAB144IN,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,13
+GI-2023,Business Informatics BSc,7,MIMAB133CF,C# programozás C# programming,3,3,F,False,MIMA,MISAB256GF,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,13
+GI-2023,Business Informatics BSc,7,MISAB154GB,Haladó programozási technikák I. Advanced programming techniques I,3,4,V,False,MISA,MISAB256GF,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,13
+GI-2023,Business Informatics BSc,7,MIVIB113IN,Információs technológia Information technology,3,3,F,False,MIVIR,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,13
+GI-2023,Business Informatics BSc,7,GTVEM122I,Integrált információs rendszerek ERP system,3,3,É,False,GTKM,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,13
+GI-2023,Business Informatics BSc,7,MISAB144SV,Szoftvertechnológia Software engineering,3,4,V,False,MISA,MISAB256GF,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,13
+GI-2023,Business Informatics BSc,7,GTPTB112P,Pénzügytan (makrogazdasági pénzügyek) Finance,3,3,K,False,GTSP,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,13
+GI-2023,Business Informatics BSc,7,MKLE12X0A,Angol nyelvi kollokvium English language exam,3,0,K,False,TKAN,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,13
+GI-2023,Business Informatics BSc,7,MISAB223RF,A rendszerfejlesztés haladó módszerei Advanced methods of system development,4,3,F,False,MISA,MISAB154GB;MISAB156AV,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,14
+GI-2023,Business Informatics BSc,7,MIVIB233FA,Adatbázis-kezelő rendszerek II. Database management systems II,4,3,F,False,MIVIR,MISAB156AV,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,14
+GI-2023,Business Informatics BSc,7,MISAB254MV,Mesterséges intelligencia alapjai Fundamentals of artificial intelligence,4,4,V,False,MISA,MISAB244DF,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,14
+GI-2023,Business Informatics BSc,7,MISAB244OK,Operációs rendszerek Operating systems,4,4,K,False,MISA,MISAB146AP;MIVIB113IN,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,14
+GI-2023,Business Informatics BSc,7,MIVIB256SF,Számítógép-hálózatok I. Computer networks I,4,6,F,False,MIVIR,MIVIB113IN;MKLE12X0A,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,14
+GI-2023,Business Informatics BSc,7,GTVEB344P,Projekt menedzsment Project management,4,6,V,False,GTVE,GTGAB144A,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,14
+GI-2023,Business Informatics BSc,7,GTSPB246GI,Számvitel Accountary,4,6,V,False,GTSP,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,14
+GI-2023,Business Informatics BSc,7,MKLE22X0A,Angol nyelvi záróvizsga English language final exam,4,0,K,False,TKAN,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,14
+GI-2023,Business Informatics BSc,7,MIMAB123SF,Statisztika Statistics,5,3,F,False,MIMA,MIMAB346VF,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,15
+GI-2023,Business Informatics BSc,7,MISAB153DS,A Data Science alapjai Fundamentals of data science,5,3,F,False,MISA,MIMAB344LI;MISAB156AV,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,15
+GI-2023,Business Informatics BSc,7,MIVIB133TF,Adattárház technológiák Datawarehouse technologies,5,3,F,False,MIVIR,MISAB156AV,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,15
+GI-2023,Business Informatics BSc,7,MIINB336PL,Projekt labor Project laboratory,5,6,É,False,MIIN,MISAB154GB;MISAB156AV,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,15
+GI-2023,Business Informatics BSc,7,GTSCB222S,Számvitelszervezés Methodology of the analysis,5,3,F,False,GTSP,GTSPB246GI,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,15
+GI-2023,Business Informatics BSc,7,GTGAB244V,Vállalkozói ismeretek Entrepreneurship,5,6,V,False,GTGA,GTGAB144A,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,15
+GI-2023,Business Informatics BSc,7,ELEC1,Kötelezően választható szakmai tárgy,5,4,F,True,,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,15
+GI-2023,Business Informatics BSc,7,ELEC2,Szabadon választható tárgy,5,3,F,True,,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,15
+GI-2023,Business Informatics BSc,7,MIMAB244FO,Operációkutatás Operations research,6,4,F,False,MIMA,MIMAB344LI,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+GI-2023,Business Informatics BSc,7,MISAB254AB,Adatbányászat Data mining,6,4,F,False,MISA,MISAB153DS,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+GI-2023,Business Informatics BSc,7,MIVIB213MA,Minőségbiztosítás és audit Quality assurance and audit,6,3,K,False,MIVIR,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+GI-2023,Business Informatics BSc,7,MIGIB23XT,Tervezés I. Thesis I,6,5,É,False,MIIN,MISAB144SV;MISAB156AV,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+GI-2023,Business Informatics BSc,7,ELEC3,Kötelezően választható szakmai tárgy,6,9,F,True,,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+GI-2023,Business Informatics BSc,7,ELEC4,Szabadon választható tárgy,6,3,F,True,,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+GI-2023,Business Informatics BSc,7,MISAB133RA,Riportgenerálás és adatvizualizáció Reporting and data visualization,7,3,F,False,MISA,MISAB153DS;MISAB156AV,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+GI-2023,Business Informatics BSc,7,ELEC5,Kötelezően választható szakmai tárgy,7,10,F,True,,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+GI-2023,Business Informatics BSc,7,ELEC6,Szabadon választható tárgy,7,4,F,True,,,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+GI-2023,Business Informatics BSc,7,MIGIB13XT,Tervezés II. Thesis II,7,10,É,False,MIIN,MIGIB23XT,,261110-gazdinfo-BSc-uj-kepzes-KTutan.pdf,16
+EE-2017,Electrical Engineering BSc,7,MIMAB346M,Matematikai analízis I. Mathematical Analysis I,1,6,V,False,MA,,MIMAB122A,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MIMAB122A,Matematikai alapozó Mathematical Primer,1,0,A,False,MA,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MKMA1143V,Lineáris algebra Linear Algebra,1,3,V,False,MA,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MKFIB112F,Fizika I. Physics I,1,2,K,False,FI,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MIVIB112A,A számítástechnika alapjai Introduction to Computer Technology,1,2,F,False,VIR,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MIVIB155P,Programozás I. Programming I,1,6,F,False,VIR,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MIVIB145V,Villamosságtan I. Electrical Circuit Theory I,1,5,V,False,VIR,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MIVIB112M,Villamosipari anyagismeret Electrical Engineering Materials Science,1,2,F,False,VIR,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MIVI2312E,"Mikroelektronika, elektronikai technológia Microelectronics, Electronic Technology",1,2,V,False,VIR,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MKGE1212V,Műszaki ábrázolás Technical Drawing,1,2,É,False,GE,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MKLE1120A,Angol nyelv I. English Language I,1,0,F,False,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,11
+EE-2017,Electrical Engineering BSc,7,MIMAB246M,Matematikai analízis II. Mathematical Analysis II,2,6,V,False,MA,MIMAB346M,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,12
+EE-2017,Electrical Engineering BSc,7,MIVIB255P,Programozás II. Programming II,2,5,F,False,VIR,MIVIB155P,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,12
+EE-2017,Electrical Engineering BSc,7,MIVIB248V,Villamosságtan II. Electrical Circuit Theory II.,2,8,V,False,VIR,MIMAB346M;MIVIB145V,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,12
+EE-2017,Electrical Engineering BSc,7,MIVIB243A,Analóg áramkörök I. Analog Circuits I,2,3,V,False,VIR,MIVIB145V,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,12
+EE-2017,Electrical Engineering BSc,7,MIVIB244D,Digitális áramkörök I. Digital Circuits I,2,4,V,False,VIR,MIVIB112A,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,12
+EE-2017,Electrical Engineering BSc,7,MKVI2212A,Méréstechnika Measurement Techniques,2,2,V,False,VIR,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,12
+EE-2017,Electrical Engineering BSc,7,ELEC1,Köt. vál. humán tárgy,2,2,F,True,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,12
+EE-2017,Electrical Engineering BSc,7,MKLE1220A,Angol nyelv II. English Language II,2,0,F,False,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,12
+EE-2017,Electrical Engineering BSc,7,MKMA1344B,Valószínűségszámítás és matematikai statisztika Probability Theory and Mathematical Statistics,3,4,F,False,MA,MIMAB346M,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVIB154P,Programozás III. Programming III,3,4,F,False,VIR,MIVIB255P,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVIB147V,Villamosságtan III. Electrical Circuit Theory III,3,7,V,False,VIR,MIMAB246M;MIVIB248V,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVIB143A,Analóg áramkörök II. Analog Circuits II,3,3,V,False,VIR,MIVIB243A,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVIB344D,Digitális áramkörök II. Digital Circuits II,3,4,V,False,VIR,MIVIB244D,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVIB134D,Analóg és digitális áramkörök labor I. Analog and digital circuits laboratory I,3,4,F,False,VIR,MIVIB243A;MIVIB244D,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVIB112J,Jelek és rendszerek Signals and systems,3,2,V,False,VIR,MIMAB246M;MKMA1143V,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVIB112E,Villamos energetika és Smart Grid Electrical Energetics and Smart Grid,3,2,V,False,VIR,MIVIB145V,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MKLE2120A,Angol nyelv III. English Language III,3,0,F,False,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MKLE22X0A,Angol nyelvi záróvizsga English Language Final Exam,3,0,K,False,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVIB1X0V,Villamosságtan szigorlat Electrical Circuit Theory comprehensive examination,3,0,F,False,VIR,,MIVIB147V,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVIB1X0A,Analóg és digitális áramkörök szigorlat* Analog Circuits comprehensive examination,3,0,F,False,VIR,,MIVIB143A;MIVIB344D,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,13
+EE-2017,Electrical Engineering BSc,7,MIVI2212M,Méréselmélet Measurement Theory,4,2,V,False,VIR,,MKMA1344B,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,14
+EE-2017,Electrical Engineering BSc,7,MIVIB234D,Analóg és digitális áramkörök labor II. Analog and Digital Circuits Laboratory II,4,4,F,False,VIR,MIVIB134D;MIVIB143A;MIVIB344D,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,14
+EE-2017,Electrical Engineering BSc,7,MIVIB242I,Irányításelmélet és technika I. Control Theory and Techniques I,4,2,V,False,VIR,MIVIB112J,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,14
+EE-2017,Electrical Engineering BSc,7,MIVI3214V,Villamos gépek Electric Machines,4,4,V,False,VIR,MIVIB143A;MIVIB248V,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,14
+EE-2017,Electrical Engineering BSc,7,MIVI4214V,Vezérléstechnika Control Techniques,4,4,V,False,VIR,MIVIB244D,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,14
+EE-2017,Electrical Engineering BSc,7,MIVI4214T,Teljesítményelektronika Power Electronics,4,4,V,False,VIR,MIVIB143A;MIVIB248V,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,14
+EE-2017,Electrical Engineering BSc,7,MIVI3244V,Villamos műszerek és mérések Electrical Instruments and Measurements,4,4,F,False,VIR,MIVIB143A;MIVIB248V,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,14
+EE-2017,Electrical Engineering BSc,7,GTGAB144A,Vállalati gazdaságtan Enterprise Economics,4,5,K,False,GA,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,14
+EE-2017,Electrical Engineering BSc,7,MKLE2220A,Angol nyelv IV. English Language IV,4,0,F,False,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,14
+EE-2017,Electrical Engineering BSc,7,MKVI3134E,Érzékelés és méréstechnika lab. gyak. Measurement Techniques Laboratory,5,4,F,False,VIR,MIVI3244V;MIVIB234D,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,15
+EE-2017,Electrical Engineering BSc,7,MIVIB234P,Projekt labor Project Laboratory,5,4,É,False,VIR,MIVIB143A;MIVIB154P;MIVIB344D,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,15
+EE-2017,Electrical Engineering BSc,7,MKVI2144I,Irányításelmélet és technika II. Control Theory and Techniques II,5,4,V,False,VIR,MIVIB242I,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,15
+EE-2017,Electrical Engineering BSc,7,GTGAB244V,Vállalkozói ismeretek Entrepreneurship,5,5,K,False,GA,GTGAB144A,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,15
+EE-2017,Electrical Engineering BSc,7,ELEC2,Kötelezően választandó differenciált szakmai tárgy,5,8,F,True,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,15
+EE-2017,Electrical Engineering BSc,7,ELEC3,Villamosmérnöki választható tárgy,5,6,F,True,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,15
+EE-2017,Electrical Engineering BSc,7,MIVIB1X0I,Irányításelmélet és technika szigorlat* Control Theory and Techniques comprehensive examination,5,0,F,False,VIR,,MKVI2144I,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,15
+EE-2017,Electrical Engineering BSc,7,MIVIB212A,Minőségbiztosítás és audit Quality Assurance and Audit,6,2,V,False,VIR,,MKMA1344B,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,16
+EE-2017,Electrical Engineering BSc,7,MKVI2234I,Irányításelmélet és technika II. lab. gyak. Control Theory and Technique II Laboratory,6,4,F,False,VIR,MKVI2144I,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,16
+EE-2017,Electrical Engineering BSc,7,MKKVB222B,"Biztonságtechnika, munkavédelem és kockázatelemzés Safety and Security Techniques",6,2,V,False,KV,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,16
+EE-2017,Electrical Engineering BSc,7,MIINB3X4T,Mérnöki tervezés Engineering Design,6,4,É,False,VIR,MIVIB1X0V,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,16
+EE-2017,Electrical Engineering BSc,7,ELEC4,Kötelezően választandó differenciált szakmai tárgy,6,8,F,True,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,16
+EE-2017,Electrical Engineering BSc,7,ELEC5,Villamosmérnöki választható tárgy,6,5,F,True,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,16
+EE-2017,Electrical Engineering BSc,7,ELEC6,Szabadon választható tárgy,6,5,F,True,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,16
+EE-2017,Electrical Engineering BSc,7,ELEC7,Villamosmérnöki választható tárgy,7,10,F,True,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,17
+EE-2017,Electrical Engineering BSc,7,ELEC8,Szabadon választható tárgy,7,5,F,True,,,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,17
+EE-2017,Electrical Engineering BSc,7,MIVI31X15,Szakdolgozat Thesis,7,15,É,False,VIR,MIINB3X4T,,230628-vill-BSc-atmeneti-kepzes-KTutan.pdf,17
+EE-2023,Electrical Engineering BSc,7,MIMAB346MA,Matematikai analízis I. Mathematical analysis I,1,6,V,False,MA,,MIMAB122MA,260317-vill-BSc-uj-kepzes-KTutan.pdf,11
+EE-2023,Electrical Engineering BSc,7,MIMAB122MA,Matematikai alapismeretek Fundamentals of mathematics,1,2,F,False,MA,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,11
+EE-2023,Electrical Engineering BSc,7,MIMAB344LI,Lineáris algebra Linear algebra,1,4,V,False,MA,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,11
+EE-2023,Electrical Engineering BSc,7,MIVIB113IN,Információs technológia Information technology,1,3,F,False,VIR,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,11
+EE-2023,Electrical Engineering BSc,7,MIVIB144IF,Informatika I. Informatics I,1,4,F,False,VIR,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,11
+EE-2023,Electrical Engineering BSc,7,MIVIB147VV,Villamosságtan I. Electrical circuit theory I,1,7,V,False,VIR,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,11
+EE-2023,Electrical Engineering BSc,7,MIVIB114AE,"Villamosipari anyagismeret, elektronikai technológia Electrical engineering materials science, electronic technology",1,4,F,False,VIR,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,11
+EE-2023,Electrical Engineering BSc,7,TKDMI120MK,Tanulásmódszertan** Learning methodology,1,0,F,False,TKPMI,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,11
+EE-2023,Electrical Engineering BSc,7,MIMAB246TV,Matematikai analízis II. Mathematical analysis II,2,6,V,False,MA,MIMAB346MA,,260317-vill-BSc-uj-kepzes-KTutan.pdf,12
+EE-2023,Electrical Engineering BSc,7,MIVIB254FF,Informatika II. Informatics II,2,4,F,False,VIR,MIVIB144IF,,260317-vill-BSc-uj-kepzes-KTutan.pdf,12
+EE-2023,Electrical Engineering BSc,7,MIVIB244VI,Villamosságtan II. Electrical circuit theory II,2,4,V,False,VIR,MIMAB346MA;MIVIB147VV,,260317-vill-BSc-uj-kepzes-KTutan.pdf,12
+EE-2023,Electrical Engineering BSc,7,MIVIB233VL,Villamosságtan labor Electrical circuit laboratory,2,3,F,False,VIR,MIVIB147VV,,260317-vill-BSc-uj-kepzes-KTutan.pdf,12
+EE-2023,Electrical Engineering BSc,7,MIVIB244AK,Analóg áramkörök I. Analog circuits I,2,4,V,False,VIR,MIVIB147VV,,260317-vill-BSc-uj-kepzes-KTutan.pdf,12
+EE-2023,Electrical Engineering BSc,7,MIVIB244DA,Digitális áramkörök I. Digital circuits I,2,4,V,False,VIR,MIVIB113IN,,260317-vill-BSc-uj-kepzes-KTutan.pdf,12
+EE-2023,Electrical Engineering BSc,7,GTGAB144A,Vállalati gazdaságtan Corporate economics,2,6,K,False,GA,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,12
+EE-2023,Electrical Engineering BSc,7,MIVIB154FI,Informatika III. Informatics III,3,4,F,False,VIR,MIVIB254FF,,260317-vill-BSc-uj-kepzes-KTutan.pdf,13
+EE-2023,Electrical Engineering BSc,7,MIVIB147IV,Villamosságtan III. Electrical circuit theory III,3,7,V,False,VIR,MIVIB244VI,,260317-vill-BSc-uj-kepzes-KTutan.pdf,13
+EE-2023,Electrical Engineering BSc,7,MIVIB144AV,Analóg áramkörök II. Analog circuits II,3,4,V,False,VIR,MIVIB244AK;MIVIB244VI,,260317-vill-BSc-uj-kepzes-KTutan.pdf,13
+EE-2023,Electrical Engineering BSc,7,MIVIB144DA,Digitális áramkörök II. Digital circuits II,3,4,V,False,VIR,MIVIB244DA,,260317-vill-BSc-uj-kepzes-KTutan.pdf,13
+EE-2023,Electrical Engineering BSc,7,MIVIB134AD,Analóg és digitális áramkörök labor I. Analog and digital circuits laboratory I,3,4,F,False,VIR,MIVIB233VL;MIVIB244AK;MIVIB244DA,,260317-vill-BSc-uj-kepzes-KTutan.pdf,13
+EE-2023,Electrical Engineering BSc,7,MIVIB143JV,Jelek és rendszerek Signals and systems,3,3,V,False,VIR,MIMAB246TV,,260317-vill-BSc-uj-kepzes-KTutan.pdf,13
+EE-2023,Electrical Engineering BSc,7,MIVIB144VS,Villamos energetika és Smart Grid Electrical energetics and Smart Grid,3,4,V,False,VIR,MIVIB147VV,,260317-vill-BSc-uj-kepzes-KTutan.pdf,13
+EE-2023,Electrical Engineering BSc,7,MIVIB244MT,Méréselmélet és -technika Measurement theory and techniques,4,4,V,False,VIR,MIMAB346MA,,260317-vill-BSc-uj-kepzes-KTutan.pdf,14
+EE-2023,Electrical Engineering BSc,7,MIVIB234DL,Analóg és digitális áramkörök labor II. Analog and digital circuits laboratory II,4,4,F,False,VIR,MIVIB134AD;MIVIB144AV;MIVIB144DA,,260317-vill-BSc-uj-kepzes-KTutan.pdf,14
+EE-2023,Electrical Engineering BSc,7,MIVIB343IT,Irányításelmélet és -technika I. Control engineering I,4,3,V,False,VIR,MIMAB344LI;MIVIB143JV,,260317-vill-BSc-uj-kepzes-KTutan.pdf,14
+EE-2023,Electrical Engineering BSc,7,MIVIB216VG,Villamos gépek Electric machines,4,6,V,False,VIR,MIVIB244VI,,260317-vill-BSc-uj-kepzes-KTutan.pdf,14
+EE-2023,Electrical Engineering BSc,7,MIVIB214VT,Vezérléstechnika Control techniques,4,4,V,False,VIR,MIVIB244DA,,260317-vill-BSc-uj-kepzes-KTutan.pdf,14
+EE-2023,Electrical Engineering BSc,7,MIVIB216VE,Teljesítményelektronika Power electronics,4,6,V,False,VIR,MIVIB144AV;MIVIB244VI,,260317-vill-BSc-uj-kepzes-KTutan.pdf,14
+EE-2023,Electrical Engineering BSc,7,MIVIB214VM,Villamos műszerek és mérések Electrical instruments and measurements,4,4,F,False,VIR,MIVIB144AV;MIVIB244VI,,260317-vill-BSc-uj-kepzes-KTutan.pdf,14
+EE-2023,Electrical Engineering BSc,7,MKLE22X0A,Angol nyelvi záróvizsga,4,0,K,False,TKAN,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,14
+EE-2023,Electrical Engineering BSc,7,MIVIB134EM,Érzékelés és méréstechnika labor Measurement techniques laboratory,5,4,F,False,VIR,MIVIB214VM;MIVIB234DL,,260317-vill-BSc-uj-kepzes-KTutan.pdf,15
+EE-2023,Electrical Engineering BSc,7,MIVIB153BV,Bevezetés a digitális jelfeldolgozásba Introduction to digital signal processing,5,3,V,False,VIR,MIVIB143JV,,260317-vill-BSc-uj-kepzes-KTutan.pdf,15
+EE-2023,Electrical Engineering BSc,7,GTGAB244V,Vállalkozói ismeretek Entrepreneurship,5,6,K,False,GA,GTGAB144A,,260317-vill-BSc-uj-kepzes-KTutan.pdf,15
+EE-2023,Electrical Engineering BSc,7,MKGEB113VI,Műszaki ábrázolás Technical drawing,5,3,F,False,MKMK,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,15
+EE-2023,Electrical Engineering BSc,7,MIVIB144CE,Irányításelmélet és -technika II. Control engineering II,5,4,V,False,VIR,MIVIB343IT,,260317-vill-BSc-uj-kepzes-KTutan.pdf,15
+EE-2023,Electrical Engineering BSc,7,ELEC1,Villamosmérnöki választható tárgy,5,4,F,True,,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,15
+EE-2023,Electrical Engineering BSc,7,ELEC2,Kötelezően választandó differenciált szakmai tárgy,5,6,F,True,,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,15
+EE-2023,Electrical Engineering BSc,7,MIVIB213MA,Minőségbiztosítás és audit Quality assurance and audit,6,3,K,False,VIR,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,16
+EE-2023,Electrical Engineering BSc,7,MIVIB234TL,Irányításelmélet és -technika labor Control Theory and techniquelaboratory,6,4,F,False,VIR,MIVIB144CE;MIVIB234DL,,260317-vill-BSc-uj-kepzes-KTutan.pdf,16
+EE-2023,Electrical Engineering BSc,7,MIIN335SZ,Szakdolgozat I. Thesis I,6,5,É,False,VIR,MIVIB147IV;MIVIB234DL,,260317-vill-BSc-uj-kepzes-KTutan.pdf,16
+EE-2023,Electrical Engineering BSc,7,ELEC3,Kötelezően választandó differenciált szakmai tárgy,6,9,F,True,,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,16
+EE-2023,Electrical Engineering BSc,7,ELEC4,Villamosmérnöki választható tárgy,6,3,F,True,,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,16
+EE-2023,Electrical Engineering BSc,7,ELEC5,Szabadon választható tárgy,6,5,F,True,,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,16
+EE-2023,Electrical Engineering BSc,7,ELEC6,Villamosmérnöki választható tárgy,7,14,F,True,,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,16
+EE-2023,Electrical Engineering BSc,7,ELEC7,Szabadon választható tárgy,7,5,F,True,,,,260317-vill-BSc-uj-kepzes-KTutan.pdf,16
+EE-2023,Electrical Engineering BSc,7,MIIN3210SZ,Szakdolgozat II. Thes is II,7,10,É,False,VIR,MIIN335SZ,,260317-vill-BSc-uj-kepzes-KTutan.pdf,16
+BP-2017,Engineering Informatics BProf,6,MIMAP122A,Matematikai alapozó Mathematical Primer,1,0,A,False,MA,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MIMAP146B,Bevezetés a matematikába I. Introduction to Mathematics I,1,6,V,False,MA,,MIMAP122A,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MISAP144A,A programozás alapjai Foundations of Programming,1,5,K,False,RSZ,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MISAP154R,Programozás I. Programming I,1,5,V,False,RSZ,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MIVIP132W,Web programozás I. Web programming I,1,3,F,False,VIR,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MISAP122E,Elemi algoritmusok Elementary Algorithms,1,3,F,False,RSZ,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MIVIP112M,Villamosipari anyagismeret Electrical Engineering Materials Science,1,2,F,False,VIR,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MIVIP312E,"Mikroelektronika, elektronikai technológia Microelectronics, Electronic Technology",1,2,V,False,VIR,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MIVIP112A,A számítástechnika alapjai Fundamentals of Computer Technology,1,2,F,False,VIR,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MKLE1120A,Angol nyelv I. English Language I,1,0,F,False,,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,9
+BP-2017,Engineering Informatics BProf,6,MIMAP243B,Bevezetés a matematikába II. Introduction to Mathematics II,2,3,F,False,MA,MIMAP146B,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,10
+BP-2017,Engineering Informatics BProf,6,MISAP243A,Adatstruktúrák és algoritmusok I. Data Structures and Algorithms I,2,3,F,False,RSZ,MIMAP146B;MISAP144A,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,10
+BP-2017,Engineering Informatics BProf,6,MISAP256P,Programozás II. Programming II,2,7,V,False,RSZ,MISAP144A;MISAP154R,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,10
+BP-2017,Engineering Informatics BProf,6,MIVIP232W,Web programozás II. Web Programming II,2,3,F,False,VIR,MIVIP132W,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,10
+BP-2017,Engineering Informatics BProf,6,MIVIP212D,Digitális technika Digital Technics,2,2,F,False,VIR,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,10
+BP-2017,Engineering Informatics BProf,6,MIINP242P,Számítógépes perifériák Computer Peripherals,2,2,K,False,IN,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,10
+BP-2017,Engineering Informatics BProf,6,MISAP244O,Operációs rendszerek Operating Systems,2,5,K,False,RSZ,MISAP144A;MIVIP112A,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,10
+BP-2017,Engineering Informatics BProf,6,MIVIP244E,Elektromosságtan Electrical Engineering,2,4,V,False,VIR,MIMAP146B,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,10
+BP-2017,Engineering Informatics BProf,6,MKLE1220A,Angol nyelv II. English Language II,2,0,F,False,,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,10
+BP-2017,Engineering Informatics BProf,6,MISAP154K,Korszerű programozási technikák I. Advanced Programming Techniques I,3,4,V,False,RSZ,MISAP256P,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,11
+BP-2017,Engineering Informatics BProf,6,MIVIP134J,Java programozás I. Java Programming I,3,5,F,False,VIR,MISAP256P,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,11
+BP-2017,Engineering Informatics BProf,6,MISAP144S,Szoftvertechnológia Software Engineering,3,5,K,False,RSZ,MISAP256P,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,11
+BP-2017,Engineering Informatics BProf,6,MIVIP174E,Elektronikus elemek és áramkörök Electronic Elements and Circuits,3,4,F,False,VIR,MIVIP244E,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,11
+BP-2017,Engineering Informatics BProf,6,MIINP154H,Számítógép hálózatok I. Computer Networks I,3,5,F,False,IN,MIVIP112A,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,11
+BP-2017,Engineering Informatics BProf,6,MISAP154B,Adatbázis-kezelő rendszerek I. Database Management Systems I,3,5,K,False,RSZ,MIMAP146B,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,11
+BP-2017,Engineering Informatics BProf,6,ELEC1,Szabadon választható tárgy,3,3,F,True,,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,11
+BP-2017,Engineering Informatics BProf,6,MKLE2120A,Angol nyelv III. English Language III,3,0,F,False,,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,11
+BP-2017,Engineering Informatics BProf,6,MKLE22X0A,Angol nyelvi záróvizsga English Language Final Exam,3,0,K,False,,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,11
+BP-2017,Engineering Informatics BProf,6,MIVIP232A,Adatbázis-kezelő rendszerek II. Database Management Systems II,4,2,F,False,VIR,MISAP154B,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,12
+BP-2017,Engineering Informatics BProf,6,MIVIP244A,Digitális rendszerek és számítógép architektúrák Digital Systems and Computer Architectures,4,4,V,False,VIR,MIVIP212D,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,12
+BP-2017,Engineering Informatics BProf,6,MIVIP212I,Felhasználói interfészek tervezése User Interface Design,4,2,V,False,VIR,MISAP144S,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,12
+BP-2017,Engineering Informatics BProf,6,MISAP244M,A rendszerfejlesztés korszerű módszerei Advanced System Design,4,5,F,False,RSZ,MISAP144S;MISAP154K,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,12
+BP-2017,Engineering Informatics BProf,6,MISAP212M,Szoftvermodellezés és tesztelés Software modelling and testing,4,2,F,False,RSZ,MISAP144S,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,12
+BP-2017,Engineering Informatics BProf,6,MIINP354B,Informatikai biztonság Computer Security,4,5,F,False,IN,MIINP154H;MISAP244O,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,12
+BP-2017,Engineering Informatics BProf,6,GTGAB144A,Vállalati gazdaságtan Corporate Economics,4,5,K,False,GA,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,12
+BP-2017,Engineering Informatics BProf,6,ELEC2,Kötelezően választható szakmai tárgy,4,6,F,True,,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,12
+BP-2017,Engineering Informatics BProf,6,MKLE2220A,Angol nyelv IV. English Language IV,4,0,F,False,,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,12
+BP-2017,Engineering Informatics BProf,6,GTGAB244V,Vállalkozói ismeretek Entrepreneurship,5,5,K,False,GA,GTGAB144A,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,13
+BP-2017,Engineering Informatics BProf,6,MIINP13xP,Tervezési és fejlesztési projektfeladat I. Development project I,5,10,É,False,IN,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,13
+BP-2017,Engineering Informatics BProf,6,ELEC3,Kötelezően választható szakmai tárgy,5,10,F,True,,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,13
+BP-2017,Engineering Informatics BProf,6,MIMIP13xT,Tervezés I. Design I,5,5,É,False,IN,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,13
+BP-2017,Engineering Informatics BProf,6,MIINP23xP,Tervezési és fejlesztési projektfeladat II. Development project II,6,14,É,False,IN,,MIINP13xP,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,14
+BP-2017,Engineering Informatics BProf,6,MIMIP23xT,Tervezés II. Design II,6,10,É,False,IN,MIMIP13xT,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,14
+BP-2017,Engineering Informatics BProf,6,ELEC4,Szabadon választható tárgy,6,7,F,True,,,,240801-uzemmernok-informatikus-BProf-atmeneti-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,MIMAB144IM,Az informatika matematikai alapjai Mathematical foundation of informatics,1,4,F,False,MIMA,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,11
+BP-2023,Engineering Informatics BProf,6,MIMAB144MI,Matematika I. Mathematics I,1,4,V,False,MIMA,,MIMAB122MA,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,11
+BP-2023,Engineering Informatics BProf,6,MIMAB122MA,Matematikai alapismeretek Fundamentals of mathematics,1,2,F,False,MIMA,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,11
+BP-2023,Engineering Informatics BProf,6,MISAB146AP,A programozás alapjai Programming fundamentals,1,6,V,False,MISA,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,11
+BP-2023,Engineering Informatics BProf,6,MIVIB113IN,Információs technológia Information Technology,1,3,F,False,MIVIR,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,11
+BP-2023,Engineering Informatics BProf,6,MISAB156PI,Programozás I. Programming I,1,6,F,False,MISA,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,11
+BP-2023,Engineering Informatics BProf,6,MIVIB114AE,"Villamosipari anyagismeret, elektronikai technológia Electrical engineering materials science, electronic technology",1,4,F,False,MIVIR,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,11
+BP-2023,Engineering Informatics BProf,6,TKDMI120MK,Tanulásmódszertan* Learning methodology,1,0,É,False,TKPMI,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,11
+BP-2023,Engineering Informatics BProf,6,MIMAB244MF,Matematika II. Mathematics II,2,4,F,False,MIMA,MIMAB144MI,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,12
+BP-2023,Engineering Informatics BProf,6,MISAB244DF,Adatstruktúrák és algoritmusok I. Data structures and algorithms I,2,4,F,False,MISA,MISAB146AP,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,12
+BP-2023,Engineering Informatics BProf,6,MIVIB244EV,Elektromosságtan Electrical engineering,2,4,V,False,MIVIR,MIMAB144MI,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,12
+BP-2023,Engineering Informatics BProf,6,MISAB244OK,Operációs rendszerek Operating Systems,2,4,K,False,MISA,MISAB146AP;MIVIB113IN,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,12
+BP-2023,Engineering Informatics BProf,6,MISAB256SF,Programozás II. Programming II,2,6,F,False,MISA,MISAB146AP;MISAB156PI,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,12
+BP-2023,Engineering Informatics BProf,6,MIVIB213SF,Számítógép-architektúrák I. Computer architectures I,2,3,F,False,MIVIR,MIVIB113IN,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,12
+BP-2023,Engineering Informatics BProf,6,MIVIB256GB,Web programozás Web programming,2,6,F,False,MIVIR,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,12
+BP-2023,Engineering Informatics BProf,6,MKLE12X0A,Angol nyelvi kollokvium English language exam,2,0,K,False,TKAN,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,12
+BP-2023,Engineering Informatics BProf,6,MISAB156AV,Adatbázis-kezelő rendszerek I. Database management systems I,3,6,V,False,MISA,MIMAB144IM,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,13
+BP-2023,Engineering Informatics BProf,6,MIVIB174EF,Elektronikus elemek és áramkörök Electronics elements and circuits,3,4,F,False,MIVIR,MIVIB244EV,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,13
+BP-2023,Engineering Informatics BProf,6,MISAB154MÜ,Haladó programozási technikák I. Advanced programming techniques I,3,4,V,False,MISA,MISAB256SF,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,13
+BP-2023,Engineering Informatics BProf,6,MIVIB256SF,Számítógép-hálózatok I. Computer networks I,3,6,F,False,MIVIR,MIVIB113IN;MKLE12X0A,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,13
+BP-2023,Engineering Informatics BProf,6,MISAB144SV,Szoftvertechnológia Software engineering,3,4,V,False,MISA,MISAB256SF,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,13
+BP-2023,Engineering Informatics BProf,6,ELEC1,Kötelezően választható tárgy,3,5,F,True,,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,13
+BP-2023,Engineering Informatics BProf,6,MIVIB233FA,Adatbázis-kezelő rendszerek II. Database management systems II,4,3,F,False,MIVIR,MISAB156AV,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,MISAB223RF,A rendszerfejlesztés haladó módszerei Advanced methods of system development,4,3,F,False,MISA,MISAB154MÜ;MISAB156AV,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,MISAB254ZF,Python programozás Python programming,4,4,F,False,MISA,MISAB256SF,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,MIVIB344ZV,Számítógép-architektúrák II. Computer architectures II,4,4,V,False,MIVIR,MIVIB213SF,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,MIVIB343SP,Számítógépes perifériák Computer peripherals,4,3,K,False,MIVIR,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,GTGAB144A,Vállalati gazdaságtan Corporate economics,4,6,K,False,GTGA,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,ELEC2,Szabadon választható tárgy,4,4,F,True,,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,ELEC3,Kötelezően választható tárgy,4,4,F,True,,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,MKLE22X0A,Angol nyelvi záróvizsga English language final exam,4,0,K,False,TKAN,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,14
+BP-2023,Engineering Informatics BProf,6,MIINP13xP,Tervezési és fejlesztési projektfeladat I. Development project I,5,10,É,False,MIIN,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,15
+BP-2023,Engineering Informatics BProf,6,MIMIP13xT,Tervezés I. Thesis I,5,5,É,False,MIIN,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,15
+BP-2023,Engineering Informatics BProf,6,GTGAB244V,Vállalkozói ismeretek Entrepreneurship,5,6,V,False,GTGA,GTGAB144A,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,15
+BP-2023,Engineering Informatics BProf,6,ELEC4,Kötelezően választható szakmai tárgy,5,6,F,True,,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,15
+BP-2023,Engineering Informatics BProf,6,ELEC5,Szabadon választható tárgy,5,3,F,True,,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,15
+BP-2023,Engineering Informatics BProf,6,MIINP23xP,Tervezési és fejlesztési projektfeladat II. Development project II,6,14,É,False,MIIN,,MIINP13xP,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,16
+BP-2023,Engineering Informatics BProf,6,MIMIP23xT,Tervezés II. Thesis II,6,10,É,False,MIIN,MIMIP13xT,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,16
+BP-2023,Engineering Informatics BProf,6,ELEC6,Szabadon választható tárgy,6,3,F,True,,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,16
+BP-2023,Engineering Informatics BProf,6,ELEC7,Kötelezően választható tárgy,6,3,F,True,,,,261110-uzemmernok-informatikus-BProf-uj-kepzes-KTutan.pdf,16

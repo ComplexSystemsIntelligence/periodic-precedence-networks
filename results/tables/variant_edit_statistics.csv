@@ -1,0 +1,11 @@
+,both,schedule,edges
+add_done,1178.0,,2512.0
+add_tried,1480.0,,3124.0
+duplicates,11.0,12.0,8.0
+mean_edge_changes,4.39,0.0,8.775
+mean_moved_courses,2.795,5.031666666666666,0.0
+move_done,1865.0,3737.0,
+move_tried,3108.0,6400.0,
+remove_done,1548.0,,3141.0
+remove_tried,1548.0,,3141.0
+variants,600.0,600.0,600.0

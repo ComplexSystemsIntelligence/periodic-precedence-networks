@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use curfloat, please cite the paper and the software as below."
+type: software
+title: "curfloat: calendar-constrained reliability analysis of curriculum prerequisite networks"
+version: "1.0.0"
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/ComplexSystemsIntelligence/curriculum-float"
+url: "https://complexsystemsintelligence.github.io/curriculum-float"
+authors:
+  - family-names: Bohár
+    given-names: Gábor
+    affiliation: "University of Pannonia, Veszprém, Hungary"
+  - family-names: Gadár
+    given-names: László
+    affiliation: "HUN-REN–PE Complex Systems Monitoring Research Group, Department of Process Engineering, University of Pannonia, Veszprém, Hungary"
+    orcid: "https://orcid.org/0000-0003-2581-7917"
+  - family-names: Abonyi
+    given-names: János
+    affiliation: "HUN-REN–PE Complex Systems Monitoring Research Group, Department of Process Engineering, University of Pannonia, Veszprém, Hungary"
+    orcid: "https://orcid.org/0000-0001-8593-1493"
+keywords:
+  - curricular analytics
+  - prerequisite network
+  - student attrition
+  - critical path method
+  - reliability
+  - student flow simulation
+preferred-citation:
+  type: article
+  title: "Calendar-constrained reliability of course-prerequisite networks: failure tolerance, deadline risk and attrition"
+  authors:
+    - family-names: Bohár
+      given-names: Gábor
+    - family-names: Gadár
+      given-names: László
+    - family-names: Abonyi
+      given-names: János
+  year: 2026
+  notes: "Submitted to Applied Network Science"

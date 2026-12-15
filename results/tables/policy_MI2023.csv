@@ -1,0 +1,7 @@
+case,on_time,within_N2,attrition,mean_time,exit_first_semester,exit_attempts,exit_voluntary
+Current curriculum (2026 edition),0.13191,0.39537,0.46501,8.748238284827753,0.29947,0.12339,0.03754
+Re-scheduling proposal,0.16783,0.43403,0.46315,8.532550991897178,0.29897,0.12291,0.03723
+Semester-1 courses offered every semester,0.13763,0.43021,0.39078,8.870161846295263,0.0,0.3324,0.04722
+Semester-1 deadline of four semesters,0.13191,0.39537,0.46501,8.748238284827753,0.2909,0.12339,0.04611
+Proposal and semester-1 courses every semester,0.17646,0.47684,0.38873,8.645426734503575,0.0,0.33282,0.04566
+All courses offered every semester,0.34664,0.61166,0.38057,7.548907866909901,0.0,0.34514,0.0353
