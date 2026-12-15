@@ -1,7 +1,7 @@
 """Verification, robustness and intervention experiments of the paper.
 
 Every function takes the bundled curricula (``load_all()``) and calibrated pass
-probabilities and returns DataFrames; :func:`curfloat.reproduce.run` writes them to
+probabilities and returns DataFrames; :func:`periodnet.reproduce.run` writes them to
 ``results/tables``."""
 import random
 
@@ -14,13 +14,13 @@ from .schedule import tolerated_failures, critical_items, floats
 from .metrics import metrics, pass_prob
 from .simulate import Simulator, params, credit_scaled, calibrate
 from .design import first_year_load, variant, signature, apply_moves, random_swaps
-from .risk import deadline_risk_table
+from .risk import deadline_risk_table, milestone_risk
 from .datasets import PAIRS
 
 __all__ = ["tolerance_table", "risk_table", "variant_experiment", "edit_statistics", "per_base_correlations",
            "cluster_bootstrap", "held_out_prediction", "calibration_robustness", "marginal_pass_rates",
            "competing_risks", "extra_offerings", "random_rescheduling", "importance_vs_centrality",
-           "FEATURE_SETS"]
+           "milestone_table", "FEATURE_SETS"]
 
 #: equal-size feature sets compared in the held-out experiment
 FEATURE_SETS = {
@@ -299,7 +299,7 @@ def random_rescheduling(DATA, P, key="MI-2023", k=3, draws=30, n=20000, seed=999
 
 def importance_vs_centrality(G, N, imp, B=1000, seed=0):
     """Spearman correlation between the simulated importance of the courses (output of
-    :func:`curfloat.birnbaum`) and network centralities, with bootstrap intervals over
+    :func:`periodnet.birnbaum`) and network centralities, with bootstrap intervals over
     courses. Centralities: out- and in-degree, betweenness, PageRank on the reversed
     graph (prerequisites inherit the weight of their successors), blocking and delay
     factors and their sum, the negative float for on-time completion, and a
@@ -333,4 +333,29 @@ def importance_vs_centrality(G, N, imp, B=1000, seed=0):
                 if np.ptp(x[i]) > 0 and np.ptp(y[i]) > 0:
                     bs.append(stats.spearmanr(x[i], y[i])[0])
             out.append(dict(outcome=o, indicator=c, rho=rho, lo=np.percentile(bs, 2.5), hi=np.percentile(bs, 97.5)))
+    return pd.DataFrame(out)
+
+
+def milestone_table(DATA, P, scenarios=None, deadline=3, n=200000):
+    """First-semester rule as a milestone: tolerance of the milestone courses and the
+    simplified-model probability of missing the milestone, under yearly offering and
+    with the milestone courses offered in every period. ``scenarios`` (optional, the
+    scenario_outcomes table) adds the simulated first-semester dismissals."""
+    from .schedule import start
+    out = []
+    for k, d in DATA.items():
+        G = to_graph(d["rows"])
+        ms = {v: deadline for v in G if start(G, v) == 1 and not G.nodes[v].get("elective")}
+        r = milestone_risk(G, P, ms, n=n)
+        G2 = G.copy()
+        for v in ms:
+            G2.nodes[v]["period"] = 1
+        r2 = milestone_risk(G2, P, ms, n=n)
+        row = dict(curriculum=k, milestone_courses=len(ms), tolerance_min=r["min_tolerance"],
+                   tolerance_max=r["max_tolerance"], risk=r["risk"], risk_se=r["risk_se"],
+                   tolerance_every=r2["min_tolerance"], risk_every=r2["risk"])
+        if scenarios is not None:
+            b = scenarios[(scenarios.scenario == "base") & (scenarios.curr == k)].iloc[0]
+            row.update(sim_first_semester_exits=b["exit_first_semester"], sim_attrition=b["attrition"])
+        out.append(row)
     return pd.DataFrame(out)

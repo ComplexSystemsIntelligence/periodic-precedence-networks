@@ -12,17 +12,17 @@ twice the nominal length end the studentship.
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import curfloat as cf
+import periodnet as pn
 
-rows, N = cf.load_curriculum("MI-2023")
-G = cf.to_graph(rows)
-sim = cf.Simulator(G, N, **cf.PAPER_PARAMS)
+rows, N = pn.load_curriculum("MI-2023")
+G = pn.to_graph(rows)
+sim = pn.Simulator(G, N, **pn.PAPER_PARAMS)
 res = sim.run(20000, seed=7)
 pd.Series(sim.summary(res)).round(3).to_frame("share / semesters")
 
 # %%
 # Semester of graduation and the causes of attrition.
-cf.viz.set_style()
+pn.viz.set_style()
 g, cause = res["grad_t"], res["cause"]
 fig, axs = plt.subplots(1, 2, figsize=(7, 2.8))
 t = np.arange(N, 2 * N + 1)
@@ -37,6 +37,6 @@ fig.tight_layout()
 # %%
 # The first-semester rule and yearly offering interact: re-offering the
 # first-semester courses every semester gives a third attempt before the deadline.
-alt = cf.make_sim(G, N, cf.PAPER_PARAMS, first_every=True)
+alt = pn.make_sim(G, N, pn.PAPER_PARAMS, first_every=True)
 pd.DataFrame({"yearly": sim.summary(res), "semester 1 every term": alt.summary(alt.run(20000, seed=7))}).loc[
     ["within_N2", "attrition", "exit_first_semester", "exit_attempts"]].round(3)

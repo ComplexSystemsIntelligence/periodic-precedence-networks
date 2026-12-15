@@ -1,18 +1,16 @@
-curfloat: failure tolerance, deadline risk and attrition in curricula
-=====================================================================
+periodnet: failure tolerance and deadline risk in periodic precedence networks
+==============================================================================
 
 .. image:: _static/banner.png
-   :alt: curfloat
+   :alt: periodnet
    :class: fc-banner
 
-Prerequisite networks decide how students move through a degree programme, but whether a
-failed course costs a semester, a year or the studentship depends on when courses are
-scheduled, how often they are offered and which study regulations apply. **curfloat**
-treats the recommended semester plan as a schedule under a periodic offering calendar and
-a completion deadline. It computes the *failure tolerance* of every course (how many
-failed enrolments the plan can absorb before a deadline is missed), the critical courses,
-the minimal failure vectors and the deadline risk, and links them to graduation and
-attrition with a student-flow simulation that applies the rules of the university.
+Many processes consist of interdependent tasks that can be attempted only in recurring
+windows: a course offered once a year, a clinical service on fixed weekdays, a board that
+meets monthly. **periodnet** models them as *periodic precedence networks* with deadlines and
+milestones. It computes how many failures every task tolerates, the critical tasks and the
+minimal combinations of failures that make a deadline unreachable, the exact deadline and
+milestone risk, rule-aware flows through the network and the importance of each task.
 
 The package comes with the eleven public curricula of the Faculty of Information
 Technology, University of Pannonia, before and after its 2023 revision, and with the
@@ -20,7 +18,7 @@ scripts that recompute every table and figure of the accompanying paper.
 
 .. code-block:: bash
 
-   pip install git+https://github.com/ComplexSystemsIntelligence/curriculum-float
+   pip install git+https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks
 
 .. grid:: 1 2 2 3
    :gutter: 3
@@ -47,7 +45,7 @@ scripts that recompute every table and figure of the accompanying paper.
       and a re-scheduling proposal, with all numbers recomputed.
 
    .. grid-item-card:: Tour notebook
-      :link: https://colab.research.google.com/github/ComplexSystemsIntelligence/curriculum-float/blob/main/notebooks/curfloat_tour.ipynb
+      :link: https://colab.research.google.com/github/ComplexSystemsIntelligence/periodic-precedence-networks/blob/main/notebooks/periodnet_tour.ipynb
 
       The complete implementation in readable cells, run on the paper's data in Google
       Colab.

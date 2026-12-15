@@ -3,7 +3,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
-from curfloat.datasets import mik, CURRICULA  # noqa: E402
+from periodnet.datasets import mik, CURRICULA  # noqa: E402
 
 pdf_dir = sys.argv[1] if len(sys.argv) > 1 else "curricula_pdf"
 for k, (prog, fn) in CURRICULA.items():

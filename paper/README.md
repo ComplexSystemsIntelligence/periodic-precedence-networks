@@ -1,14 +1,14 @@
 # Paper: tables and figures
 
-*Calendar-constrained reliability of course-prerequisite networks: failure tolerance,
-deadline risk and attrition* (G. Bohár, L. Gadár, J. Abonyi). Every number of the
+*Failure tolerance and deadline risk in periodic precedence networks, with an
+application to course curricula* (G. Bohár, L. Gadár, J. Abonyi). Every number of the
 paper is produced by
 
 ```bash
-curfloat reproduce --out results       # or: bash paper/run_all.sh
+periodnet reproduce --out results       # or: bash paper/run_all.sh
 ```
 
-which runs `curfloat.reproduce.run` on the bundled curricula and writes the files below
+which runs `periodnet.reproduce.run` on the bundled curricula and writes the files below
 (about 10 minutes on a laptop; `--quick` divides all simulation sizes by ten).
 
 | Paper | File in `results/` | Content |

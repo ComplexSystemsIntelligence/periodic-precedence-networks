@@ -9,7 +9,11 @@ __all__ = ["pass_prob", "metrics"]
 
 
 def pass_prob(G, v, p_exam, p_cont, p_elec):
+    """Success probability of one attempt of v at reference ability: the node
+    attribute ``p`` when present; for curricula, by assessment type."""
     nd = G.nodes[v]
+    if nd.get('p') is not None:
+        return float(nd['p'])
     if nd.get('elective'):
         return p_elec
     return p_exam if nd.get('exam') in ('K', 'V') else p_cont

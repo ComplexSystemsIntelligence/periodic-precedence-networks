@@ -1,14 +1,14 @@
 Citing
 ======
 
-If you use curfloat, please cite the paper and the software (see ``CITATION.cff``):
+If you use periodnet, please cite the paper and the software (see ``CITATION.cff``):
 
-   G. Bohár, L. Gadár, J. Abonyi, Calendar-constrained reliability of course-prerequisite
-   networks: failure tolerance, deadline risk and attrition (submitted to Applied Network
+   G. Bohár, L. Gadár, J. Abonyi, Failure tolerance and deadline risk in periodic precedence
+   networks, with an application to course curricula (submitted to Applied Network
    Science, 2026).
 
-   G. Bohár, L. Gadár, J. Abonyi, *curfloat: calendar-constrained reliability analysis of
-   curriculum prerequisite networks*, version 1.0.0, 2026. https://github.com/ComplexSystemsIntelligence/curriculum-float
+   G. Bohár, L. Gadár, J. Abonyi, *periodnet: reliability of periodic precedence
+   networks*, version 1.0.0, 2026. https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks
 
 Acknowledgments
 ---------------

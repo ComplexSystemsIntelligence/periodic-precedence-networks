@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -e .
-      - run: curfloat reproduce --out fresh
+      - run: periodnet reproduce --out fresh
         env:
           MPLBACKEND: Agg
       - run: |

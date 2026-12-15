@@ -1,1 +1,1 @@
-curfloat @ git+https://github.com/ComplexSystemsIntelligence/curriculum-float
+periodnet @ git+https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks

@@ -9,10 +9,10 @@ horizon H if the failure vector k (failed enrolments per item) satisfies T(k) > 
 import numpy as np
 
 from .metrics import pass_prob
-from .schedule import critical_items, minimal_failure_vectors, completion_times
+from .schedule import critical_items, minimal_failure_vectors, completion_times, late_matrix, tolerated_failures
 
 __all__ = ["expected_critical_failures", "critical_failure_probability", "order2_union_bound",
-           "simplified_deadline_risk", "deadline_risk_table"]
+           "simplified_deadline_risk", "deadline_risk_table", "milestone_risk"]
 
 
 def _nodes_q(G, P, theta):
@@ -36,12 +36,12 @@ def expected_critical_failures(G, H, P, yearly=True):
     return float(sum(1 - pass_prob(G, v, P['p_exam'], P['p_cont'], P['p_elec']) for v in crit))
 
 
-def critical_failure_probability(G, H, P, ability_sd=1.0, yearly=True):
+def critical_failure_probability(G, H, P, ability_sd=1.0, yearly=True, deadlines=None):
     """Probability that at least one critical item fails at its first enrolment,
     integrated over ability: E_theta[1 - prod_{v in C_H} (1 - q_v(theta))]. In the
     simplified model this is a lower bound on Pr(T > H), exact when no pair of
     non-critical failures can delay completion beyond H."""
-    crit = set(critical_items(G, H, yearly))
+    crit = set(critical_items(G, H, yearly, deadlines))
     th, w = _gauss_hermite(ability_sd)
     order, q = _nodes_q(G, P, th)
     idx = [j for j, v in enumerate(order) if v in crit]
@@ -65,7 +65,7 @@ def order2_union_bound(G, H, P, ability_sd=1.0, yearly=True, vectors=None):
     return float(np.sum(w * tot))
 
 
-def simplified_deadline_risk(G, H, P, ability_sd=1.0, n=200000, seed=0, yearly=True):
+def simplified_deadline_risk(G, H, P, ability_sd=1.0, n=200000, seed=0, yearly=True, deadlines=None):
     """Monte Carlo estimate of Pr(T(k) > H) in the simplified model (exact up to
     sampling error): abilities from N(0, sd^2), failures before the first success
     geometric with the student's pass probability."""
@@ -73,8 +73,11 @@ def simplified_deadline_risk(G, H, P, ability_sd=1.0, n=200000, seed=0, yearly=T
     th = rng.normal(0, ability_sd, n)
     order, q = _nodes_q(G, P, th)
     K = rng.geometric(1 - q) - 1                      # failures before the first success
-    T = completion_times(G, K, yearly, order)
-    return float(np.mean(T > H)), float(np.std(T > H) / np.sqrt(n))
+    if deadlines:
+        late = late_matrix(G, K, H, yearly, deadlines, order)
+    else:
+        late = completion_times(G, K, yearly, order) > H
+    return float(np.mean(late)), float(np.std(late) / np.sqrt(n))
 
 
 def deadline_risk_table(G, N, P, ability_sd=1.0, n=200000, seed=0):
@@ -87,3 +90,26 @@ def deadline_risk_table(G, N, P, ability_sd=1.0, n=200000, seed=0):
                 n_crit_N2=len(critical_items(G, N + 2)),
                 U2_N2=order2_union_bound(G, N + 2, P, ability_sd),
                 risk_N2=r2, risk_N2_se=se2)
+
+
+def milestone_risk(G, P, milestones, ability_sd=1.0, n=200000, seed=0, yearly=True):
+    """Milestone analysis in the simplified model: tolerance of each milestone node,
+    the exact probability (Gauss-Hermite) that some milestone node fails more often
+    than it tolerates when milestone nodes have no predecessors, and the Monte Carlo
+    probability of missing any milestone (deadline H set beyond reach)."""
+    H = 10 ** 6
+    K = tolerated_failures(G, H, yearly, milestones)
+    ms = list(milestones)
+    th, w = _gauss_hermite(ability_sd)
+    order, q = _nodes_q(G, P, th)
+    col = {v: j for j, v in enumerate(order)}
+    sources = all(G.in_degree(v) == 0 for v in ms)
+    exact = None
+    if sources:
+        surv = np.ones(len(th))
+        for v in ms:
+            surv *= 1 - q[:, col[v]] ** (K[v] + 1)
+        exact = float(np.sum(w * (1 - surv)))
+    mc, se = simplified_deadline_risk(G, H, P, ability_sd, n, seed, yearly, milestones)
+    return dict(n_milestone=len(ms), min_tolerance=int(min(K[v] for v in ms)),
+                max_tolerance=int(max(K[v] for v in ms)), exact=exact, risk=mc, risk_se=se)

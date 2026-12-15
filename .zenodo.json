@@ -1,8 +1,8 @@
 {
-  "title": "curfloat: calendar-constrained reliability analysis of curriculum prerequisite networks",
+  "title": "periodnet: reliability of periodic precedence networks",
   "upload_type": "software",
-  "description": "<p><b>curfloat</b> measures how much a recommended semester plan forgives under a periodic offering calendar and a completion deadline. It computes the failure tolerance of every course (how many failed enrolments the plan can absorb before a deadline is missed), critical courses, minimal failure vectors and the deadline risk, and embeds them in a Monte Carlo student-flow model that applies attempt limits, first-semester completion rules, credit filters and maximum study duration.</p><p>The package contains the eleven public curricula of the Faculty of Information Technology, University of Pannonia (2017 and 2023 generations of five programmes), three variant experiments with clustered uncertainty and held-out prediction, recalibrated parameter sweeps, course importance as a coupled intervention, extra-offering and re-scheduling experiments, and the scripts that recompute every table and figure of the accompanying paper.</p>",
-  "notes": "Code: MIT License. Documentation: https://complexsystemsintelligence.github.io/curriculum-float. Supported by the National Research, Development and Innovation Office of Hungary (NKFIH) through the project ADVANCED_26 157695.",
+  "description": "<p><b>periodnet</b> analyses networks of interdependent tasks that can be attempted only in recurring windows, may fail and be repeated, and must meet deadlines and milestones. It computes the failure tolerance of every task, critical tasks, minimal failure vectors and the deadline and milestone risk, simulates flows through the network under rules, and estimates task importance by coupled interventions.</p><p>Course curricula are the worked application: the package contains the eleven public curricula of the Faculty of Information Technology, University of Pannonia, three variant experiments with clustered uncertainty and held-out prediction, recalibrated parameter sweeps, extra-offering and re-scheduling experiments, and the scripts that recompute every table and figure of the accompanying paper.</p>",
+  "notes": "Code: MIT License. Documentation: https://complexsystemsintelligence.github.io/periodic-precedence-networks. Supported by the National Research, Development and Innovation Office of Hungary (NKFIH) through the project ADVANCED_26 157695.",
   "creators": [
     {
       "name": "Bohár, Gábor",
@@ -23,25 +23,24 @@
   "license": "mit",
   "access_right": "open",
   "keywords": [
-    "curricular analytics",
-    "prerequisite network",
-    "student attrition",
-    "dropout",
+    "periodic precedence network",
+    "temporal network",
+    "network robustness",
+    "failure tolerance",
     "critical path method",
     "float",
     "reliability",
-    "failure tolerance",
-    "deadline risk",
-    "student flow simulation",
+    "curricular analytics",
+    "student attrition",
     "Python"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://complexsystemsintelligence.github.io/curriculum-float",
+      "identifier": "https://complexsystemsintelligence.github.io/periodic-precedence-networks",
       "relation": "isDocumentedBy"
     },
     {
-      "identifier": "https://github.com/ComplexSystemsIntelligence/curriculum-float",
+      "identifier": "https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks",
       "relation": "isSupplementTo"
     },
     {

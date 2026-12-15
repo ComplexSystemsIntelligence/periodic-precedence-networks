@@ -2,8 +2,8 @@
 
 ## 1.0.0 (2026-12-15)
 
-First public release accompanying the paper *Calendar-constrained reliability of course-prerequisite networks: failure tolerance,
-deadline risk and attrition*
+First public release accompanying the paper *Failure tolerance and deadline risk in periodic precedence networks, with an
+application to course curricula*
 (G. Bohár, L. Gadár, J. Abonyi).
 
 - Offering calendar, safety time, latest finish, float, failure tolerance, critical
@@ -19,4 +19,4 @@ deadline risk and attrition*
   budgets, greedy and random re-scheduling.
 - Eleven curricula of the Faculty of Information Technology, University of Pannonia,
   with source document and page for every course, and the PDF extractor that produced them.
-- `curfloat reproduce` recomputes all tables and figures of the paper.
+- `periodnet reproduce` recomputes all tables and figures of the paper.

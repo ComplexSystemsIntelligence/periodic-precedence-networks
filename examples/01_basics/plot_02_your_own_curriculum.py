@@ -10,7 +10,7 @@ plan, finds its critical courses and shows how moving one course changes them.
 import io
 
 import pandas as pd
-import curfloat as cf
+import periodnet as pn
 
 csv = """id,name,sem,credit,exam,prereq
 CALC1,Calculus I,1,6,V,
@@ -26,9 +26,9 @@ SEC,Security,5,5,F,NET
 THES1,Thesis I,6,5,F,ALG;SEC
 THES2,Thesis II,7,10,F,THES1
 """
-rows, N = cf.read_curriculum(io.StringIO(csv))
-G = cf.to_graph(rows)
-print("critical for on-time completion:", cf.critical_items(G, N))
+rows, N = pn.read_curriculum(io.StringIO(csv))
+G = pn.to_graph(rows)
+print("critical for on-time completion:", pn.critical_items(G, N))
 
 # %%
 # Networks (semester 4), Security (semester 5) and Thesis I (semester 6) form a chain
@@ -36,13 +36,13 @@ print("critical for on-time completion:", cf.critical_items(G, N))
 # semester 2 gives it a year of float; Security stays critical, because it sits
 # directly before the thesis. The thesis courses of the last two semesters are critical
 # in any plan with yearly offering.
-moved = cf.apply_moves(rows, [("NET", 4, 2)])
-print("after moving Networks:", cf.critical_items(cf.to_graph(moved), N))
+moved = pn.apply_moves(rows, [("NET", 4, 2)])
+print("after moving Networks:", pn.critical_items(pn.to_graph(moved), N))
 
 # %%
 # One-call report: indicators and simulated outcomes with the calibrated pass
 # probabilities of the paper. The toy plan has only 70 credits, so the 75-credit filter
 # of the University of Pannonia (a rule for full-size programmes) is switched off.
-pd.concat([cf.analyse(rows, N, n=5000, credit_filter=None), cf.analyse(moved, N, n=5000, credit_filter=None)], axis=1,
+pd.concat([pn.analyse(rows, N, n=5000, credit_filter=None), pn.analyse(moved, N, n=5000, credit_filter=None)], axis=1,
           keys=["as planned", "Networks in S2"]).loc[
     ["crit_N", "exp_crit_fail_N", "on_time", "within_N2", "attrition", "mean_time"]].round(3)

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If you use curfloat, please cite the paper and the software as below."
+message: "If you use periodnet, please cite the paper and the software as below."
 type: software
-title: "curfloat: calendar-constrained reliability analysis of curriculum prerequisite networks"
+title: "periodnet: reliability of periodic precedence networks"
 version: "1.0.0"
 date-released: 2026-12-15
 license: MIT
-repository-code: "https://github.com/ComplexSystemsIntelligence/curriculum-float"
-url: "https://complexsystemsintelligence.github.io/curriculum-float"
+repository-code: "https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks"
+url: "https://complexsystemsintelligence.github.io/periodic-precedence-networks"
 authors:
   - family-names: Bohár
     given-names: Gábor
@@ -28,7 +28,7 @@ keywords:
   - student flow simulation
 preferred-citation:
   type: article
-  title: "Calendar-constrained reliability of course-prerequisite networks: failure tolerance, deadline risk and attrition"
+  title: "Failure tolerance and deadline risk in periodic precedence networks, with an application to course curricula"
   authors:
     - family-names: Bohár
       given-names: Gábor

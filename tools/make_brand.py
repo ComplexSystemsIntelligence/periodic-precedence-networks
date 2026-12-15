@@ -39,8 +39,8 @@ def banner():
     fig = plt.figure(figsize=(16, 4), dpi=100)
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 8); ax.set_ylim(0, 2); ax.axis("off"); ax.set_aspect("equal")
     motif(ax, x0=0.25, w=3.1, h=2.0)
-    ax.text(3.85, 1.18, "curfloat", fontsize=64, fontweight="bold", color=NAVY, va="center")
-    ax.text(3.88, 0.62, "float, cut sets and attrition\nin curriculum prerequisite networks",
+    ax.text(3.85, 1.18, "periodnet", fontsize=64, fontweight="bold", color=NAVY, va="center")
+    ax.text(3.88, 0.62, "failure tolerance and deadline risk\nin periodic precedence networks",
             fontsize=21, color=BRAND, va="center", linespacing=1.3)
     ax.add_patch(Rectangle((3.88, 0.22), 0.7, 0.04, color=VERM))
     fig.savefig(os.path.join(OUT, "banner.png"), dpi=100)

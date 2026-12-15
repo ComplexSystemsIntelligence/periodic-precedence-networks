@@ -1,5 +1,5 @@
 """Bundled curricula and the indicator values reported in Table 1 of the paper."""
-import curfloat as cf
+import periodnet as pn
 
 TABLE1 = {  # courses, links, chain, complexity, width, disjoint chains, zero-float items, order-2 cut sets (N+2)
     "MI-2017": (50, 41, 5, 259, 32, 25, 7, 7), "MI-2023a": (41, 36, 5, 225, 28, 20, 10, 9),
@@ -11,7 +11,7 @@ TABLE1 = {  # courses, links, chain, complexity, width, disjoint chains, zero-fl
 
 
 def test_credit_totals():
-    lst = cf.list_curricula()
+    lst = pn.list_curricula()
     assert len(lst) == 11
     for _, r in lst.iterrows():
         assert r.credits == (180 if r.N == 6 else 210)
@@ -19,25 +19,25 @@ def test_credit_totals():
 
 def test_table1():
     for k, ref in TABLE1.items():
-        rows, N = cf.load_curriculum(k)
-        m = cf.metrics(cf.to_graph(rows), N)
+        rows, N = pn.load_curriculum(k)
+        m = pn.metrics(pn.to_graph(rows), N)
         got = (m["courses"], m["edges"], m["chain"], m["complexity"], m["width"], m["disjoint_paths"],
                m["crit_N"], m["cut2_N2"])
         assert tuple(int(x) for x in got) == ref, k
 
 
 def test_csv_roundtrip(tmp_path):
-    rows, N = cf.load_curriculum("BP-2023")
+    rows, N = pn.load_curriculum("BP-2023")
     p = tmp_path / "c.csv"
-    cf.write_curriculum(rows, p)
-    rows2, N2 = cf.read_curriculum(p)
+    pn.write_curriculum(rows, p)
+    rows2, N2 = pn.read_curriculum(p)
     assert N2 == N and [r["id"] for r in rows2] == [r["id"] for r in rows]
     assert [r["prereq"] for r in rows2] == [r["prereq"] for r in rows]
 
 
 def test_simulator_reproducible_and_sane():
-    rows, N = cf.load_curriculum("MI-2023")
-    sim = cf.Simulator(cf.to_graph(rows), N, **cf.PAPER_PARAMS)
+    rows, N = pn.load_curriculum("MI-2023")
+    sim = pn.Simulator(pn.to_graph(rows), N, **pn.PAPER_PARAMS)
     a = sim.summary(sim.run(3000, seed=4))
     assert a == sim.summary(sim.run(3000, seed=4))
     assert abs(a["graduated"] + a["attrition"] - 1) < 1e-12

@@ -2,7 +2,7 @@
 import numpy as np
 import networkx as nx
 
-from .schedule import period
+from .schedule import period, start, lag
 from .metrics import pass_prob
 
 __all__ = ["Simulator", "params", "credit_scaled", "make_sim", "calibrate"]
@@ -42,14 +42,14 @@ class Simulator:
     def __init__(self, G, N, yearly=True, p_exam=0.70, p_cont=0.85, p_elec=0.90,
                  ability_sd=1.0, credit_cap=40, max_enrol=3, credit_filter=(5, 75),
                  first_sem_deadline=3, exit_hazard=0.10, max_factor=2,
-                 p_override=None, offer_every=None):
+                 p_override=None, offer_every=None, milestones=None):
         self.G, self.N = G, N
         topo = {v: i for i, v in enumerate(nx.lexicographical_topological_sort(G))}
-        self.order = sorted(G.nodes, key=lambda v: (G.nodes[v]['sem'], topo[v]))
+        self.order = sorted(G.nodes, key=lambda v: (start(G, v), topo[v]))
         self.idx = {v: i for i, v in enumerate(self.order)}
         n = len(self.order)
-        self.sem = np.array([G.nodes[v]['sem'] for v in self.order])
-        self.credit = np.array([G.nodes[v]['credit'] for v in self.order], float)
+        self.sem = np.array([start(G, v) for v in self.order])
+        self.credit = np.array([G.nodes[v].get('credit', 1) for v in self.order], float)
         self.per = np.array([period(G, v, yearly) for v in self.order])
         if offer_every:  # items offered in every semester (extra offerings)
             for v in offer_every:
@@ -60,10 +60,18 @@ class Simulator:
                 p[self.idx[v]] = pv
         self.logit = np.log(p) - np.log1p(-p)
         self.logit[p >= 1] = 30.0
-        self.pre = [[self.idx[u] for u in G.predecessors(v) if G.edges[u, v]['kind'] == 'pre'] for v in self.order]
-        self.co = [[self.idx[u] for u in G.predecessors(v) if G.edges[u, v]['kind'] == 'co'] for v in self.order]
+        self.pre = [[self.idx[u] for u in G.predecessors(v) if lag(G, u, v) >= 1] for v in self.order]
+        self.co = [[self.idx[u] for u in G.predecessors(v) if lag(G, u, v) == 0] for v in self.order]
         self.co_items = [i for i in range(len(self.order)) if self.co[i]]
-        self.first = np.array([G.nodes[v]['sem'] == 1 and not G.nodes[v].get('elective') for v in self.order])
+        # milestone deadlines (node -> period); default: the curriculum rule that the
+        # compulsory courses of period 1 must be completed by `first_sem_deadline`
+        if milestones is None:
+            milestones = {v: first_sem_deadline for v in self.order
+                          if start(G, v) == 1 and not G.nodes[v].get('elective')}
+        self.milestones = dict(milestones)
+        self.first = np.array([v in self.milestones for v in self.order])
+        self.milestone_groups = {d: np.array([self.milestones.get(v) == d for v in self.order])
+                                 for d in sorted(set(self.milestones.values()))}
         self.total = self.credit.sum()
         self.kw = dict(ability_sd=ability_sd, credit_cap=credit_cap, max_enrol=max_enrol,
                        credit_filter=credit_filter, first_sem_deadline=first_sem_deadline,
@@ -90,7 +98,7 @@ class Simulator:
             load = np.zeros(S)
             taking = np.zeros((S, n), bool)
             for i in range(n):
-                if t < self.sem[i] or (self.per[i] == 2 and (t - self.sem[i]) % 2):
+                if t < self.sem[i] or (t - self.sem[i]) % self.per[i]:
                     continue
                 ok = active & ~passed[:, i]
                 for j in self.pre[i]:
@@ -127,8 +135,8 @@ class Simulator:
             # regulatory dismissals
             d = active & ((fail & (enrol >= kw['max_enrol'])).any(1))
             cause[d] = 'attempts'; exit_t[d] = t; active &= ~d
-            if t == kw['first_sem_deadline']:
-                d = active & ~(passed[:, self.first].all(1))
+            if t in self.milestone_groups:          # milestone deadline (first-semester rule)
+                d = active & ~(passed[:, self.milestone_groups[t]].all(1))
                 cause[d] = 'first_semester'; exit_t[d] = t; active &= ~d
             if kw['credit_filter'] and t == kw['credit_filter'][0]:
                 d = active & (earned < kw['credit_filter'][1])
@@ -188,7 +196,7 @@ def make_sim(G, N, P, first_every=False, **kw):
     first-semester courses in every semester."""
     sim = Simulator(G, N, **P, **kw)
     if first_every:
-        sim.per = np.array([1 if G.nodes[v]["sem"] == 1 else sim.per[i] for i, v in enumerate(sim.order)])
+        sim.per = np.array([1 if start(G, v) == 1 else sim.per[i] for i, v in enumerate(sim.order)])
     return sim
 
 

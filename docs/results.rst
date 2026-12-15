@@ -1,10 +1,10 @@
 Results of the paper
 ====================
 
-All numbers on this page are produced by ``curfloat reproduce``; the tables are stored in
-`results/tables <https://github.com/ComplexSystemsIntelligence/curriculum-float/tree/main/results/tables>`_
+All numbers on this page are produced by ``periodnet reproduce``; the tables are stored in
+`results/tables <https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks/tree/main/results/tables>`_
 and the figures in
-`results/figures <https://github.com/ComplexSystemsIntelligence/curriculum-float/tree/main/results/figures>`_.
+`results/figures <https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks/tree/main/results/figures>`_.
 Course pass rates are not public, so the simulation holds them fixed across curricula. The
 pass probabilities at reference ability (0.785 for examination courses, 0.899 for
 continuous assessment; 0.747 and 0.865 averaged over the ability distribution) were
@@ -28,6 +28,16 @@ anywhere on it delays graduation by a year. The 2026 edition has 12 critical ite
 on-time completion against 10, and 16 minimal failure vectors of size two for completion
 within N+2 semesters against 9. In every curriculum no item is critical for N+2, as the
 proposition predicts.
+
+The first-semester milestone
+----------------------------
+
+Under yearly offering every compulsory first-semester course tolerates exactly one failure with
+respect to the milestone "pass by semester 3". The probability of missing the milestone in the
+simplified model (``milestone_risk.csv``) ranks the eleven curricula exactly as the full simulation
+ranks dismissals under the first-semester rule (Spearman 1.0) and lies 1.3 to 2.3 percentage
+points above them. Offering these courses in every semester doubles their tolerance and roughly
+halves the risk.
 
 Deadline risk
 -------------
@@ -136,8 +146,8 @@ Recomputing the results
 
 .. code-block:: bash
 
-   pip install git+https://github.com/ComplexSystemsIntelligence/curriculum-float
-   curfloat reproduce --out results
+   pip install git+https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks
+   periodnet reproduce --out results
 
 The run calibrates the pass probabilities, computes tolerance profiles and deadline risks,
 simulates all scenarios, the three variant experiments with cluster bootstrap and held-out

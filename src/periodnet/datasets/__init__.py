@@ -2,7 +2,7 @@
 
 The bundled table ``data/mik_curricula.csv`` holds the eleven model curricula of the
 Faculty of Information Technology, University of Pannonia, extracted from the public
-curriculum documents with :mod:`curfloat.datasets.mik` (one row per course or elective
+curriculum documents with :mod:`periodnet.datasets.mik` (one row per course or elective
 credit block). Your own curriculum can be read from a CSV file with the same columns.
 """
 import os

@@ -3,16 +3,16 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "curfloat"
+name = "periodnet"
 version = "1.0.0"
-description = "Calendar-constrained reliability analysis of curriculum prerequisite networks: failure tolerance, critical courses, minimal failure vectors and deadline risk of a recommended semester plan, a rule-aware Monte Carlo student-flow model, course importance, extra-offering and re-scheduling experiments, and the curricula and analysis of the accompanying paper."
+description = "Reliability of periodic precedence networks: failure tolerance, critical tasks, minimal failure vectors, deadline and milestone risk, rule-aware flow simulation and task importance, with course curricula as the worked application."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{ name = "Gábor Bohár" }, { name = "László Gadár" }, { name = "János Abonyi", email = "janos@abonyilab.com" }]
-keywords = ["curricular analytics", "prerequisite network", "student attrition", "dropout", "critical path method",
-            "float", "reliability", "cut sets", "student flow simulation", "higher education"]
+keywords = ["precedence network", "temporal network", "network robustness", "critical path method", "float",
+            "reliability", "failure tolerance", "curricular analytics", "student attrition", "flow simulation"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Science/Research",
@@ -33,20 +33,20 @@ pdf = ["pdfplumber>=0.10"]
 docs = ["sphinx>=7", "pydata-sphinx-theme", "sphinx-gallery>=0.15", "numpydoc", "myst-parser",
         "sphinx-copybutton", "sphinx-design"]
 test = ["pytest>=7"]
-dev = ["curfloat[pdf,docs,test]", "ruff", "build"]
+dev = ["periodnet[pdf,docs,test]", "ruff", "build"]
 
 [project.scripts]
-curfloat = "curfloat.cli:main"
+periodnet = "periodnet.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/ComplexSystemsIntelligence/curriculum-float"
-Documentation = "https://complexsystemsintelligence.github.io/curriculum-float"
+Homepage = "https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks"
+Documentation = "https://complexsystemsintelligence.github.io/periodic-precedence-networks"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/curfloat"]
+packages = ["src/periodnet"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src/curfloat", "README.md", "LICENSE", "CHANGELOG.md", "tests"]
+include = ["src/periodnet", "README.md", "LICENSE", "CHANGELOG.md", "tests"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

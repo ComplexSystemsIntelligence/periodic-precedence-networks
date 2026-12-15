@@ -1,14 +1,15 @@
 API reference
 =============
 
-.. currentmodule:: curfloat
+.. currentmodule:: periodnet
 
-Curriculum graphs and structural indicators
--------------------------------------------
+Networks and structural indicators
+----------------------------------
 
 .. autosummary::
    :toctree: generated
 
+   network
    to_graph
    longest_chain
    delay_blocking
@@ -22,6 +23,9 @@ Calendar and failure tolerance
    :toctree: generated
 
    period
+   start
+   lag
+   common_period
    next_offered
    safety_times
    latest_finish
@@ -30,7 +34,10 @@ Calendar and failure tolerance
    tolerance_profile
    critical_items
    completion_time
+   finish_times
+   meets_deadlines
    completion_times
+   late_matrix
    minimal_failure_vectors
    cut_sets
    metrics
@@ -47,6 +54,7 @@ Deadline risk
    order2_union_bound
    simplified_deadline_risk
    deadline_risk_table
+   milestone_risk
 
 Student-flow simulation
 -----------------------
@@ -95,6 +103,7 @@ Experiments of the paper
    experiments.extra_offerings
    experiments.random_rescheduling
    experiments.importance_vs_centrality
+   experiments.milestone_table
 
 Data
 ----

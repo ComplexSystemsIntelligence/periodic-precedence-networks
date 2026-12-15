@@ -36,15 +36,15 @@ current documents of both generations for five programmes and the 2024 edition o
 
 .. code-block:: python
 
-   import curfloat as cf
-   cf.list_curricula()
-   rows, N = cf.load_curriculum("MI-2023")
+   import periodnet as pn
+   pn.list_curricula()
+   rows, N = pn.load_curriculum("MI-2023")
 
-The semester tables were extracted with :mod:`curfloat.datasets.mik`; the credit total
+The semester tables were extracted with :mod:`periodnet.datasets.mik`; the credit total
 of every semester matched the total printed in the document. Physical education is
 excluded, each row of elective credits becomes an elective block, and four prerequisite
 references to courses outside the compulsory tables were dropped.
-:func:`curfloat.datasets.mik.extract` repeats the extraction from the source documents.
+:func:`periodnet.datasets.mik.extract` repeats the extraction from the source documents.
 
 Your own curriculum
 -------------------
@@ -75,8 +75,8 @@ A curriculum CSV has one row per course or elective block:
 
 .. code-block:: python
 
-   rows, N = cf.read_curriculum("my_curriculum.csv")
-   cf.analyse(rows, N)
+   rows, N = pn.read_curriculum("my_curriculum.csv")
+   pn.analyse(rows, N)
 
 Study regulations
 -----------------
@@ -84,4 +84,4 @@ Study regulations
 The dismissal rules are those of the Student Requirements System (Hallgatói
 Követelményrendszer) of the University of Pannonia, version of 10 June 2026, and the
 filter conditions printed in each curriculum. All of them are arguments of
-:class:`curfloat.Simulator` and can be changed to the rules of another institution.
+:class:`periodnet.Simulator` and can be changed to the rules of another institution.

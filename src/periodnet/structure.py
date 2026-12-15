@@ -1,6 +1,7 @@
-"""Curriculum graphs and classical structural indicators.
+"""Network construction and classical structural indicators.
 
-A curriculum is a list of *items*: compulsory courses and elective credit blocks.
+:func:`network` builds a periodic precedence network from plain task and edge lists.
+:func:`to_graph` builds one from a curriculum, which is a list of *items*: compulsory courses and elective credit blocks.
 Each item is a dict with keys ``id``, ``name``, ``sem`` (recommended semester),
 ``credit``, ``exam`` (``K``/``V`` examination, ``F``/``É``/``A`` continuous
 assessment), ``elective`` (bool), ``prereq`` (strict prerequisites, passed in an
@@ -8,10 +9,37 @@ earlier semester) and ``coreq`` (may be passed in the same semester).
 """
 import networkx as nx
 
-__all__ = ["to_graph", "longest_chain", "delay_blocking", "dag_width", "vertex_disjoint_paths"]
+__all__ = ["network", "to_graph", "longest_chain", "delay_blocking", "dag_width", "vertex_disjoint_paths"]
+
+
+def network(tasks, edges, period=None):
+    """Periodic precedence network from plain data.
+
+    Parameters
+    ----------
+    tasks : dict
+        ``{task: start}`` or ``{task: {"start": s, "period": r, ...}}``; ``start`` is
+        the planned period of the task and ``period`` its availability period
+        (default ``period`` argument, or 1).
+    edges : iterable
+        ``(u, v)`` or ``(u, v, lag)``; ``v`` can be completed no earlier than ``lag``
+        periods after ``u`` (default 1).
+    """
+    G = nx.DiGraph()
+    for t, a in tasks.items():
+        attrs = dict(a) if isinstance(a, dict) else {"start": int(a)}
+        attrs.setdefault("period", period if period is not None else 1)
+        G.add_node(t, **attrs)
+    for e in edges:
+        u, v = e[0], e[1]
+        G.add_edge(u, v, lag=int(e[2]) if len(e) > 2 else 1)
+    if not nx.is_directed_acyclic_graph(G):
+        raise ValueError("the precedence network must be acyclic")
+    return G
 
 
 def to_graph(rows):
+    """Periodic precedence network of a curriculum (list of course dicts)."""
     G = nx.DiGraph()
     for r in rows:
         G.add_node(r['id'], **{k: v for k, v in r.items() if k not in ('prereq', 'coreq')})

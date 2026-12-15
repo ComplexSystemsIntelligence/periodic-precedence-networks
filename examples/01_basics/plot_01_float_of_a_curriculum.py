@@ -10,22 +10,22 @@ quantities for the computer science engineering curriculum of the University of
 Pannonia (2023 curriculum, 2026 edition).
 """
 import pandas as pd
-import curfloat as cf
+import periodnet as pn
 
-rows, N = cf.load_curriculum("MI-2023")
-G = cf.to_graph(rows)
+rows, N = pn.load_curriculum("MI-2023")
+G = pn.to_graph(rows)
 print(f"{G.number_of_nodes()} items, {G.number_of_edges()} prerequisite links, {N} semesters")
 
 # %%
 # Safety time of the prerequisite edges: semesters between the two courses that the
 # precedence does not need. A yearly retake fits only if the safety time is at least 2.
-st = cf.safety_times(G)
+st = pn.safety_times(G)
 pd.Series(st).value_counts().sort_index().rename("edges").to_frame()
 
 # %%
 # Float for on-time completion (horizon N) and the critical courses.
-F = cf.floats(G, N)
-crit = cf.critical_items(G, N)
+F = pn.floats(G, N)
+crit = pn.critical_items(G, N)
 pd.DataFrame([dict(course=G.nodes[v]["name"][:45], semester=G.nodes[v]["sem"], float=F[v]) for v in crit]
              ).sort_values("semester")
 
@@ -33,14 +33,14 @@ pd.DataFrame([dict(course=G.nodes[v]["name"][:45], semester=G.nodes[v]["sem"], f
 # The critical set is exactly the set of minimal cut sets of order one for the event
 # "degree completed by semester N". Pairs of non-critical courses whose joint failure
 # delays graduation beyond N+2 semesters are the cut sets of order two.
-cs = cf.cut_sets(G, N + 2)
+cs = pn.cut_sets(G, N + 2)
 print("order-1 cut sets (N+2):", len(cs[1]), " order-2 cut sets:", len(cs[2]) + len(cs["2x"]))
 
 # %%
 # The network drawn by recommended semester; orange courses have zero float.
-cf.viz.set_style()
-fig = cf.viz.plot_network(G, N)
+pn.viz.set_style()
+fig = pn.viz.plot_network(G, N)
 
 # %%
 # All indicators of the paper in one call.
-pd.Series(cf.metrics(G, N)).round(3).to_frame("value")
+pd.Series(pn.metrics(G, N)).round(3).to_frame("value")

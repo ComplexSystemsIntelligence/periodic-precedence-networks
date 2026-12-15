@@ -1,4 +1,4 @@
-"""Sphinx configuration of the curfloat documentation."""
+"""Sphinx configuration of the periodnet documentation."""
 
 import os
 import sys
@@ -6,12 +6,12 @@ from datetime import date
 
 sys.path.insert(0, os.path.abspath("../src"))
 
-import curfloat  # noqa: E402
+import periodnet  # noqa: E402
 
-project = "curfloat"
+project = "periodnet"
 author = "Gábor Bohár, László Gadár, János Abonyi"
 copyright = f"{date.today().year}, {author}"
-release = curfloat.__version__
+release = periodnet.__version__
 version = release
 
 extensions = [
@@ -56,11 +56,11 @@ sphinx_gallery_conf = {
     "remove_config_comments": True,
     "image_scrapers": ("matplotlib",),
     "capture_repr": ("_repr_html_", "__repr__"),
-    "reference_url": {"curfloat": None},
+    "reference_url": {"periodnet": None},
     "backreferences_dir": os.path.join("api", "generated"),
-    "doc_module": ("curfloat",),
+    "doc_module": ("periodnet",),
     "inspect_global_variables": False,
-    "first_notebook_cell": "%pip install -q git+https://github.com/ComplexSystemsIntelligence/curriculum-float",
+    "first_notebook_cell": "%pip install -q git+https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks",
     "default_thumb_file": os.path.join(os.path.dirname(__file__), "_static", "logo.png"),
 }
 from sphinx_gallery.sorting import ExplicitOrder  # noqa: E402
@@ -74,10 +74,10 @@ html_css_files = ["custom.css"]
 html_js_files = ["new-tab.js"]
 html_logo = "_static/logo.png"
 html_favicon = "_static/favicon.png"
-html_title = "curfloat"
+html_title = "periodnet"
 html_theme_options = {
-    "github_url": "https://github.com/ComplexSystemsIntelligence/curriculum-float",
-    "logo": {"text": "curfloat"},
+    "github_url": "https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks",
+    "logo": {"text": "periodnet"},
     "external_links": [
         {"name": "Complex Systems Intelligence", "url": "https://complexsystemsintelligence.github.io/"},
     ],
@@ -88,7 +88,7 @@ html_theme_options = {
     "footer_start": ["copyright"],
     "footer_end": ["sphinx-version"],
 }
-html_context = {"github_user": "ComplexSystemsIntelligence", "github_repo": "curriculum-float",
+html_context = {"github_user": "ComplexSystemsIntelligence", "github_repo": "periodic-precedence-networks",
                 "github_version": "main", "doc_path": "docs"}
 
 # GoatCounter page-view counter

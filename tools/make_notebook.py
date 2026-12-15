@@ -1,7 +1,7 @@
-"""Build notebooks/curfloat_tour.ipynb from the package sources and execute it.
+"""Build notebooks/periodnet_tour.ipynb from the package sources and execute it.
 
 The notebook shows the complete implementation in readable cells (the module sources
-of src/curfloat without package imports) and then applies it to the paper's curricula
+of src/periodnet without package imports) and then applies it to the paper's curricula
 with visible outputs. Cells are executed in-process with IPython; figures are stored as
 PNG outputs."""
 import base64
@@ -12,11 +12,11 @@ import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-SRC = os.path.join(ROOT, "src", "curfloat")
-OUT = os.path.join(ROOT, "notebooks", "curfloat_tour.ipynb")
-DATA_URL = ("https://raw.githubusercontent.com/ComplexSystemsIntelligence/curriculum-float/main/"
-            "src/curfloat/datasets/data/mik_curricula.csv")
-RES_URL = ("https://raw.githubusercontent.com/ComplexSystemsIntelligence/curriculum-float/main/"
+SRC = os.path.join(ROOT, "src", "periodnet")
+OUT = os.path.join(ROOT, "notebooks", "periodnet_tour.ipynb")
+DATA_URL = ("https://raw.githubusercontent.com/ComplexSystemsIntelligence/periodic-precedence-networks/main/"
+            "src/periodnet/datasets/data/mik_curricula.csv")
+RES_URL = ("https://raw.githubusercontent.com/ComplexSystemsIntelligence/periodic-precedence-networks/main/"
            "results/tables/indicator_validity_clustered.csv")
 
 
@@ -36,15 +36,15 @@ def viz_code():
 
 md, code = "markdown", "code"
 cells = [
-    (md, """# curfloat tour: failure tolerance, deadline risk and attrition in curricula
+    (md, """# periodnet tour: failure tolerance and deadline risk in periodic precedence networks
 
 This notebook contains the complete implementation of the method of the paper
-*Calendar-constrained reliability of course-prerequisite networks: failure tolerance,
-deadline risk and attrition* (G. Bohár, L. Gadár, J. Abonyi) and applies it to the public
+*Failure tolerance and deadline risk in periodic precedence networks, with an
+application to course curricula* (G. Bohár, L. Gadár, J. Abonyi) and applies it to the public
 curricula of the Faculty of Information Technology,
 University of Pannonia. The same code is available as the Python package
-[curfloat](https://github.com/ComplexSystemsIntelligence/curriculum-float)
-([documentation](https://complexsystemsintelligence.github.io/curriculum-float)).
+[periodnet](https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks)
+([documentation](https://complexsystemsintelligence.github.io/periodic-precedence-networks)).
 
 1. Curriculum graphs and classical structural indicators
 2. Failure tolerance, critical courses, minimal failure vectors and deadline risk
@@ -106,7 +106,7 @@ fewer than 75 credits by the end of semester 5, or after twice the nominal lengt
 The eleven model curricula were extracted from the faculty's public documents (2017 and 2023
 generations of five programmes, plus the 2024 edition of the 2023 computer science engineering
 curriculum)."""),
-    (code, f"""local = "../src/curfloat/datasets/data/mik_curricula.csv"
+    (code, f"""local = "../src/periodnet/datasets/data/mik_curricula.csv"
 DATA_CSV = local if os.path.exists(local) else "{DATA_URL}"
 df = pd.read_csv(DATA_CSV)
 

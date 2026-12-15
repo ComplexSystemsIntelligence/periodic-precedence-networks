@@ -1,6 +1,6 @@
 """Recompute every table and figure of the paper from the bundled curricula.
 
-``curfloat reproduce`` (or :func:`run`) writes CSV tables, PNG/PDF figures and the
+``periodnet reproduce`` (or :func:`run`) writes CSV tables, PNG/PDF figures and the
 LaTeX rows of Tables 1, 2 and 6 to an output directory. The full run takes about
 6-10 minutes on a laptop; ``quick=True`` divides all simulation sizes by ten.
 """
@@ -118,6 +118,7 @@ def run(out="results", quick=False, verbose=True):
     # schedule-aware verification: tolerance profiles and deadline risk
     E.tolerance_table(DATA).to_csv(os.path.join(tab, "tolerance_profiles.csv"), index=False)
     E.risk_table(DATA, P0, n=200000 // q).to_csv(os.path.join(tab, "deadline_risk.csv"), index=False)
+    E.milestone_table(DATA, P0, scenarios=dfS, n=200000 // q).to_csv(os.path.join(tab, "milestone_risk.csv"), index=False)
     log("tolerance profiles and deadline risk done")
 
     # variant experiments (Figure 2): schedule and prerequisites edited, schedule only, prerequisites only

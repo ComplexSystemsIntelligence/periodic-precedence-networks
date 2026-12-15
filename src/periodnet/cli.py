@@ -1,9 +1,9 @@
-"""Command line: ``curfloat reproduce`` and ``curfloat analyse curriculum.csv``."""
+"""Command line: ``periodnet reproduce`` and ``periodnet analyse curriculum.csv``."""
 import argparse
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(prog="curfloat", description="Schedule-aware reliability analysis of curricula.")
+    ap = argparse.ArgumentParser(prog="periodnet", description="Schedule-aware reliability analysis of curricula.")
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("reproduce", help="recompute all tables and figures of the paper")
     r.add_argument("--out", default="results")

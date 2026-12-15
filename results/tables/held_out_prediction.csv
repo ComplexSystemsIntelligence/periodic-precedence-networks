@@ -1,73 +1,73 @@
 scheme,features,outcome,spearman,spearman_min,mae,experiment
 leave one programme out,structural,within_N2,0.4781153020476262,0.24401338404545392,0.01187228214910242,both
-leave one programme out,pass-rate weighted,within_N2,0.4847331480141205,0.2616409741135408,0.011837260464870837,both
-leave one programme out,calendar-aware,within_N2,0.8268559184006128,0.7198377371171677,0.00740800830401146,both
+leave one programme out,pass-rate weighted,within_N2,0.4846987632824473,0.26069251823477024,0.011837260464870835,both
+leave one programme out,calendar-aware,within_N2,0.8268559184006128,0.7198377371171677,0.0074080083040114625,both
 leave one programme out,structural + calendar-aware,within_N2,0.8567601917918465,0.7256499128216196,0.006782372526085304,both
 leave one base plan out,structural,within_N2,0.48005854327695097,0.24348447240777005,0.011853147823921271,both
-leave one base plan out,pass-rate weighted,within_N2,0.48473060114855543,0.26169385758481184,0.011794497407158036,both
-leave one base plan out,calendar-aware,within_N2,0.8311490596893751,0.75188580607358,0.00730729097999949,both
-leave one base plan out,structural + calendar-aware,within_N2,0.8577611088943401,0.7579932869744983,0.006775244973924914,both
+leave one base plan out,pass-rate weighted,within_N2,0.48469623277484014,0.26074540240522054,0.011794497407158037,both
+leave one base plan out,calendar-aware,within_N2,0.8311490596893751,0.75188580607358,0.0073072909799994906,both
+leave one base plan out,structural + calendar-aware,within_N2,0.8577611088943401,0.7579932869744983,0.006775244973924913,both
 leave one programme out,structural,mean_time,0.4281206522273274,0.1404840740127518,0.10480427930594964,both
-leave one programme out,pass-rate weighted,mean_time,0.435772425209073,0.15342705467386697,0.10424995417304143,both
-leave one programme out,calendar-aware,mean_time,0.7143746021175161,0.517889451289194,0.08066852198751343,both
-leave one programme out,structural + calendar-aware,mean_time,0.7298594408593074,0.6467445976038342,0.07661592769215095,both
+leave one programme out,pass-rate weighted,mean_time,0.43565707311723234,0.15276786596977485,0.10424995417304142,both
+leave one programme out,calendar-aware,mean_time,0.7143746021175161,0.517889451289194,0.08066852198751344,both
+leave one programme out,structural + calendar-aware,mean_time,0.7298594408593074,0.6467445976038342,0.07661592769215093,both
 leave one base plan out,structural,mean_time,0.43026467839114113,0.1428118086226411,0.10472481263695159,both
-leave one base plan out,pass-rate weighted,mean_time,0.43651328529299727,0.1553842348231285,0.10426022562867787,both
+leave one base plan out,pass-rate weighted,mean_time,0.4363979815233382,0.15472507200886132,0.10426022562867787,both
 leave one base plan out,calendar-aware,mean_time,0.7141041423572667,0.519583111221872,0.07956046776600131,both
 leave one base plan out,structural + calendar-aware,mean_time,0.7418538231643841,0.6778441906191315,0.07580408972703859,both
 leave one programme out,structural,attrition,0.2222282846620439,-0.10887736808381099,0.004614348763675753,both
-leave one programme out,pass-rate weighted,attrition,0.24863595509643374,-0.10764490745639009,0.004602073091064343,both
-leave one programme out,calendar-aware,attrition,0.27591693146151147,0.051628986697744655,0.004487342060420405,both
+leave one programme out,pass-rate weighted,attrition,0.24833628326911708,-0.10742151643965951,0.0046020730910643435,both
+leave one programme out,calendar-aware,attrition,0.27591693146151147,0.051628986697744655,0.004487342060420403,both
 leave one programme out,structural + calendar-aware,attrition,0.3128249791589627,0.09000264795079706,0.004501317024970005,both
 leave one base plan out,structural,attrition,0.2333674332316869,-0.14371495160333944,0.004536669502423039,both
-leave one base plan out,pass-rate weighted,attrition,0.2532096570536422,-0.12695222500999323,0.004546799893562955,both
+leave one base plan out,pass-rate weighted,attrition,0.2532997515404683,-0.1267290892578182,0.004546799893562955,both
 leave one base plan out,calendar-aware,attrition,0.2834601394189512,0.0510729822256151,0.004443110179921626,both
 leave one base plan out,structural + calendar-aware,attrition,0.32215177164148556,0.05294895715471516,0.004417151578930069,both
 leave one programme out,structural,within_N2,,,0.01277794141359849,schedule
 leave one programme out,pass-rate weighted,within_N2,,,0.01277794141359849,schedule
-leave one programme out,calendar-aware,within_N2,0.84852220570983,0.7383295023995085,0.006493956302578541,schedule
-leave one programme out,structural + calendar-aware,within_N2,0.84852220570983,0.7383295023995085,0.006493956302578543,schedule
+leave one programme out,calendar-aware,within_N2,0.84852220570983,0.7383295023995085,0.0064939563025785425,schedule
+leave one programme out,structural + calendar-aware,within_N2,0.84852220570983,0.7383295023995085,0.0064939563025785425,schedule
 leave one base plan out,structural,within_N2,,,0.012777941413598493,schedule
 leave one base plan out,pass-rate weighted,within_N2,,,0.012777941413598493,schedule
-leave one base plan out,calendar-aware,within_N2,0.83802258370078,0.679263013603507,0.006576803992620728,schedule
+leave one base plan out,calendar-aware,within_N2,0.83802258370078,0.679263013603507,0.0065768039926207295,schedule
 leave one base plan out,structural + calendar-aware,within_N2,0.83802258370078,0.679263013603507,0.0065768039926207295,schedule
 leave one programme out,structural,mean_time,,,0.11089390718657204,schedule
 leave one programme out,pass-rate weighted,mean_time,,,0.11089390718657204,schedule
-leave one programme out,calendar-aware,mean_time,0.6864624089259637,0.4114776940445036,0.0845858552230505,schedule
-leave one programme out,structural + calendar-aware,mean_time,0.6864624089259637,0.4114776940445036,0.08458585522305054,schedule
+leave one programme out,calendar-aware,mean_time,0.6864624089259637,0.4114776940445036,0.08458585522305058,schedule
+leave one programme out,structural + calendar-aware,mean_time,0.6864624089259637,0.4114776940445036,0.0845858552230506,schedule
 leave one base plan out,structural,mean_time,,,0.11089390718657204,schedule
 leave one base plan out,pass-rate weighted,mean_time,,,0.11089390718657204,schedule
-leave one base plan out,calendar-aware,mean_time,0.6898130250406176,0.40169256988508034,0.08226852772432976,schedule
-leave one base plan out,structural + calendar-aware,mean_time,0.6898130250406176,0.40169256988508034,0.08226852772432976,schedule
+leave one base plan out,calendar-aware,mean_time,0.6898130250406176,0.40169256988508034,0.08226852772432974,schedule
+leave one base plan out,structural + calendar-aware,mean_time,0.6898130250406176,0.40169256988508034,0.08226852772432974,schedule
 leave one programme out,structural,attrition,,,0.005972410642300456,schedule
 leave one programme out,pass-rate weighted,attrition,,,0.005972410642300456,schedule
 leave one programme out,calendar-aware,attrition,0.337524608224672,0.07087405635227403,0.005747997083382211,schedule
 leave one programme out,structural + calendar-aware,attrition,0.337524608224672,0.07087405635227403,0.005747997083382211,schedule
 leave one base plan out,structural,attrition,,,0.005972410642300456,schedule
-leave one base plan out,pass-rate weighted,attrition,,,0.005972410642300458,schedule
-leave one base plan out,calendar-aware,attrition,0.34959379653794687,0.1016475928776133,0.005718466283980319,schedule
+leave one base plan out,pass-rate weighted,attrition,,,0.005972410642300456,schedule
+leave one base plan out,calendar-aware,attrition,0.34959379653794687,0.1016475928776133,0.005718466283980317,schedule
 leave one base plan out,structural + calendar-aware,attrition,0.34959379653794687,0.1016475928776133,0.005718466283980317,schedule
 leave one programme out,structural,within_N2,0.7632156129449441,0.6671250264438333,0.010309424915727464,edges
-leave one programme out,pass-rate weighted,within_N2,0.762663925473787,0.6621094525310685,0.010379422951909854,edges
-leave one programme out,calendar-aware,within_N2,0.8364224501929559,0.679958680561635,0.007492716298472398,edges
-leave one programme out,structural + calendar-aware,within_N2,0.9185359318824127,0.8453361545619666,0.00596925562976956,edges
+leave one programme out,pass-rate weighted,within_N2,0.7626555842347276,0.6613822375001311,0.01037942295190986,edges
+leave one programme out,calendar-aware,within_N2,0.8364224501929559,0.679958680561635,0.0074927162984724,edges
+leave one programme out,structural + calendar-aware,within_N2,0.9185359318824127,0.8453361545619666,0.005969255629769563,edges
 leave one base plan out,structural,within_N2,0.7644347776591689,0.6660672731119105,0.010211724655348687,edges
-leave one base plan out,pass-rate weighted,within_N2,0.7644128332976816,0.6621094525310685,0.010259976112227112,edges
-leave one base plan out,calendar-aware,within_N2,0.8381776160626856,0.691111434947156,0.007330328074448229,edges
-leave one base plan out,structural + calendar-aware,within_N2,0.9163755575847622,0.8476366768087686,0.005786715951756065,edges
+leave one base plan out,pass-rate weighted,within_N2,0.7644696078462566,0.6613822375001311,0.01025997611222711,edges
+leave one base plan out,calendar-aware,within_N2,0.8381776160626856,0.691111434947156,0.007330328074448227,edges
+leave one base plan out,structural + calendar-aware,within_N2,0.9163755575847622,0.8476366768087686,0.005786715951756062,edges
 leave one programme out,structural,mean_time,0.821958196000687,0.731573172435775,0.06531636371518476,edges
-leave one programme out,pass-rate weighted,mean_time,0.8235342450873743,0.7358011634056054,0.0640406929583145,edges
-leave one programme out,calendar-aware,mean_time,0.7811380453059943,0.5667450597698869,0.06817989073784149,edges
+leave one programme out,pass-rate weighted,mean_time,0.823307054542328,0.7358011634056054,0.06404069295831452,edges
+leave one programme out,calendar-aware,mean_time,0.7811380453059943,0.5667450597698869,0.0681798907378415,edges
 leave one programme out,structural + calendar-aware,mean_time,0.8968630417282879,0.8378592770829477,0.04997465193419852,edges
 leave one base plan out,structural,mean_time,0.8227382970214118,0.7330539292094188,0.06506437985757971,edges
-leave one base plan out,pass-rate weighted,mean_time,0.8237668965631103,0.73590692755156,0.06384577164456683,edges
+leave one base plan out,pass-rate weighted,mean_time,0.8236455168691462,0.73590692755156,0.06384577164456684,edges
 leave one base plan out,calendar-aware,mean_time,0.7798543876472546,0.5671176907207525,0.06771117166649196,edges
-leave one base plan out,structural + calendar-aware,mean_time,0.8976616083658087,0.8410851688304819,0.04939239987989097,edges
+leave one base plan out,structural + calendar-aware,mean_time,0.8976616083658087,0.8410851688304819,0.049392399879890955,edges
 leave one programme out,structural,attrition,0.6758147678266664,0.3609402921831199,0.0022408998595369084,edges
-leave one programme out,pass-rate weighted,attrition,0.6683454373795394,0.4131217509478709,0.0021939816607781356,edges
+leave one programme out,pass-rate weighted,attrition,0.6682652299491204,0.4131217509478709,0.002193981660778137,edges
 leave one programme out,calendar-aware,attrition,0.5797026286781922,0.1442402267580849,0.002039161925028868,edges
-leave one programme out,structural + calendar-aware,attrition,0.7144723741585465,0.4568504085595225,0.0020079175884954135,edges
+leave one programme out,structural + calendar-aware,attrition,0.7144723741585465,0.4568504085595225,0.002007917588495412,edges
 leave one base plan out,structural,attrition,0.6815048559465888,0.3854386217705691,0.0022318542664422772,edges
-leave one base plan out,pass-rate weighted,attrition,0.6741910585840236,0.4198148735778538,0.0021599107752376103,edges
-leave one base plan out,calendar-aware,attrition,0.602174258538952,0.1393191678460986,0.0020208362027900914,edges
+leave one base plan out,pass-rate weighted,attrition,0.6741108700029811,0.4198148735778538,0.0021599107752376103,edges
+leave one base plan out,calendar-aware,attrition,0.602174258538952,0.1393191678460986,0.0020208362027900923,edges
 leave one base plan out,structural + calendar-aware,attrition,0.7234419100912223,0.48870376543982197,0.001958490440369683,edges
